@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-11-29T21:46:10.195Z",
+  "updated": "2026-11-30T15:27:25.553Z",
   "location": {
     "id": 2,
     "name": "Sıhhiye"
@@ -185,7 +185,7 @@
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1285,
+          "totalKcal": 1450,
           "items": [
             {
               "category": "ÇORBA",
@@ -196,8 +196,8 @@
             },
             {
               "category": "VEGAN",
-              "name": "Etsiz Mantar Sote",
-              "kcal": 155,
+              "name": "Etsiz Barbunya",
+              "kcal": 320,
               "description": null,
               "allergens": [
                 {
