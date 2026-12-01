@@ -3,41 +3,41 @@
   "source": "sksbasvuru.ankara.edu.tr",
   "sourceUrl": "https://sksbasvuru.ankara.edu.tr/kayit/moduller/yemeklistesi/aylikmenu.php",
   "officialPage": "https://sks.ankara.edu.tr/yemek-hizmetleri-2/",
-  "updated": "2026-11-17T15:49:27.508Z",
-  "month": "2026-11",
-  "title": "KASIM 2026 YEMEK MENÜSÜ",
+  "updated": "2026-12-01T06:53:25.599Z",
+  "month": "2026-12",
+  "title": "ARALIK 2026 YEMEK MENÜSÜ",
   "days": {
-    "2026-11-02": {
-      "date": "2026-11-02",
+    "2026-12-01": {
+      "date": "2026-12-01",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 1364,
+          "totalKcal": 1249,
           "items": [
             {
-              "name": "Yeşil Mercimek Çorba",
-              "kcal": 200,
+              "name": "Yayla Çorba",
+              "kcal": 168,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Barbekü Soslu Tavuk",
-              "kcal": 601,
+              "name": "Hamburger / Turşu",
+              "kcal": 525,
               "category": "ANA YEMEK",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Soslu Makarna",
-              "kcal": 456,
+              "name": "Patates Kroket / Ketçap-Mayonez",
+              "kcal": 476,
               "category": "YARDIMCI YEMEK",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Coleslaw",
-              "kcal": 107,
+              "name": "Meyve",
+              "kcal": 80,
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": []
@@ -47,216 +47,16 @@
         }
       }
     },
-    "2026-11-03": {
-      "date": "2026-11-03",
+    "2026-12-02": {
+      "date": "2026-12-02",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 1458,
+          "totalKcal": 1509,
           "items": [
             {
-              "name": "Şehriye Çorba",
-              "kcal": 161,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Rosto Köfte / Patates Kızartması",
-              "kcal": 737,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Bulgur Pilavı",
-              "kcal": 373,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Havuç Tarator",
-              "kcal": 187,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-04": {
-      "date": "2026-11-04",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1475,
-          "items": [
-            {
-              "name": "Kırmızı Mercimek Çorba",
-              "kcal": 204,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Tavuk Sote",
-              "kcal": 480,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Bahar Pilavı",
-              "kcal": 416,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Trileçe",
-              "kcal": 375,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-05": {
-      "date": "2026-11-05",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 840,
-          "items": [
-            {
-              "name": "Düğürcük Çorba",
-              "kcal": 196,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Pilav Üstü Et Döner",
-              "kcal": 500,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Menekşe Salata",
-              "kcal": 84,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Ayran",
-              "kcal": 60,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-06": {
-      "date": "2026-11-06",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1302,
-          "items": [
-            {
-              "name": "Sebze Çorba",
-              "kcal": 150,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Etli Kuru Fasulye",
-              "kcal": 410,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Şehriyeli Pirinç Pilavı / Turşu",
-              "kcal": 440,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Frambuaz Rüyası",
-              "kcal": 302,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-09": {
-      "date": "2026-11-09",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1516,
-          "items": [
-            {
-              "name": "Kırmızı Mercimek Çorba",
-              "kcal": 204,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Çökertme Kebap",
-              "kcal": 885,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Bulgur Pilavı",
-              "kcal": 373,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Mısırlı Aysberg Salata",
-              "kcal": 54,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-10": {
-      "date": "2026-11-10",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1494,
-          "items": [
-            {
-              "name": "Şehriye Çorba",
-              "kcal": 161,
+              "name": "Beypazarı Tarhana Çorba",
+              "kcal": 176,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
@@ -287,30 +87,230 @@
         }
       }
     },
-    "2026-11-11": {
-      "date": "2026-11-11",
+    "2026-12-03": {
+      "date": "2026-12-03",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 1087,
+          "totalKcal": 1066,
           "items": [
             {
-              "name": "Köylüm Çorba",
-              "kcal": 206,
+              "name": "Kırmızı Mercimek Çorba",
+              "kcal": 204,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
             },
             {
-              "name": "İçli Köfte",
-              "kcal": 465,
+              "name": "Ankara Tava",
+              "kcal": 718,
               "category": "ANA YEMEK",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Sebze Graten",
-              "kcal": 336,
+              "name": "Menekşe Salata",
+              "kcal": 84,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Ayran",
+              "kcal": 60,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1444,
+          "items": [
+            {
+              "name": "Yeşil Mercimek Çorba",
+              "kcal": 200,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Barbekü Soslu Tavuk",
+              "kcal": 601,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Makarna",
+              "kcal": 456,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Havuç Tarator",
+              "kcal": 187,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 838,
+          "items": [
+            {
+              "name": "Alaca Çorba",
+              "kcal": 194,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Pilav Üstü Et Döner",
+              "kcal": 500,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Menekşe Salata",
+              "kcal": 84,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Ayran",
+              "kcal": 60,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1207,
+          "items": [
+            {
+              "name": "Mahluta Çorba",
+              "kcal": 204,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Tavuk Sote",
+              "kcal": 480,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Makarna",
+              "kcal": 456,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Coleslaw",
+              "kcal": 107,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1356,
+          "items": [
+            {
+              "name": "Mantar Çorba",
+              "kcal": 136,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Etli Nohut",
+              "kcal": 422,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Bulgur Pilavı / Turşu",
+              "kcal": 378,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Beypazarı Baklavası 420 Kkal)",
+              "kcal": null,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1586,
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "kcal": 204,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Tavuklu Çökertme Kebap",
+              "kcal": 969,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Ispanaklı Gül Böreği",
+              "kcal": 333,
               "category": "YARDIMCI YEMEK",
               "description": null,
               "allergens": []
@@ -327,16 +327,456 @@
         }
       }
     },
-    "2026-11-12": {
-      "date": "2026-11-12",
+    "2026-12-11": {
+      "date": "2026-12-11",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 1089,
+          "totalKcal": 1538,
           "items": [
             {
-              "name": "Mantar Çorba",
-              "kcal": 136,
+              "name": "Ezogelin Çorba",
+              "kcal": 262,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Köfte / Sebze Garnitür",
+              "kcal": 462,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Spagetti",
+              "kcal": 456,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Fındıklı Keşkül",
+              "kcal": 358,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1400,
+          "items": [
+            {
+              "name": "Domates Çorba",
+              "kcal": 248,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Tavuk Taleks",
+              "kcal": 656,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Cevizli Erişte",
+              "kcal": 412,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Menekşe Salata",
+              "kcal": 84,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1285,
+          "items": [
+            {
+              "name": "Akyurt Tutmaç Aşı Çorba",
+              "kcal": 206,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Mitit Köfteli Bezelye",
+              "kcal": 376,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Şehriyeli Pirinç Pilavı",
+              "kcal": 435,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Tiramisu",
+              "kcal": 268,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 870,
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "kcal": 204,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Pilav Üstü Tavuk Döner",
+              "kcal": 522,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Menekşe Salata",
+              "kcal": 84,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Ayran",
+              "kcal": 60,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1416,
+          "items": [
+            {
+              "name": "Alaca Çorba",
+              "kcal": 194,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "İzmir Köfte",
+              "kcal": 712,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Sade Pirinç Pilavı",
+              "kcal": 430,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Meyve",
+              "kcal": 80,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1262,
+          "items": [
+            {
+              "name": "Şehriye Çorba",
+              "kcal": 161,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "İskender Kebap",
+              "kcal": 567,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Zeytinyağlı Taze Fasulye",
+              "kcal": 159,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Trileçe",
+              "kcal": 375,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1303,
+          "items": [
+            {
+              "name": "Sebze Çorba",
+              "kcal": 150,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Etli Kuru Fasulye",
+              "kcal": 410,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Şehriyeli Pirinç Pilavı / Turşu",
+              "kcal": 440,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Frambuaz Soslu Muhallebi",
+              "kcal": 303,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1279,
+          "items": [
+            {
+              "name": "Kırmızı Mercimek Çorba",
+              "kcal": 204,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Sebzeli Tavuk",
+              "kcal": 521,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Soslu Makarna",
+              "kcal": 456,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Pembe Sultan",
+              "kcal": 98,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1181,
+          "items": [
+            {
+              "name": "Şehriye Çorba",
+              "kcal": 161,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Pideli Köfte",
+              "kcal": 512,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Sebze Buketi",
+              "kcal": 68,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Çikolatalı Brownie",
+              "kcal": 440,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1351,
+          "items": [
+            {
+              "name": "Ezogelin Çorba",
+              "kcal": 262,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Et Tantuni / Lavaş / Turşu",
+              "kcal": 599,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Sade Pirinç Pilavı",
+              "kcal": 430,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Ayran",
+              "kcal": 60,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1142,
+          "items": [
+            {
+              "name": "Akyurt Toyga Çorba",
+              "kcal": 256,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Izgara Tavuk Biftek / Patates Salata",
+              "kcal": 397,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Cevizli Erişte",
+              "kcal": 412,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Meyve",
+              "kcal": 80,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1176,
+          "items": [
+            {
+              "name": "Yeşil Mercimek Çorba",
+              "kcal": 200,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
@@ -356,8 +796,8 @@
               "allergens": []
             },
             {
-              "name": "Menekşe Salata",
-              "kcal": 84,
+              "name": "Coleslaw",
+              "kcal": 107,
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": []
@@ -367,56 +807,16 @@
         }
       }
     },
-    "2026-11-13": {
-      "date": "2026-11-13",
+    "2026-12-29": {
+      "date": "2026-12-29",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 1346,
+          "totalKcal": 1416,
           "items": [
             {
-              "name": "Mahluta Çorba",
-              "kcal": 204,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "İsveç Köfte / Sebze Garnitür",
-              "kcal": 462,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Cevizli Erişte",
-              "kcal": 412,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Tiramisu",
-              "kcal": 268,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-16": {
-      "date": "2026-11-16",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1387,
-          "items": [
-            {
-              "name": "Sebze Çorba",
-              "kcal": 150,
+              "name": "Beypazarı Tarhana Çorba",
+              "kcal": 176,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
@@ -429,328 +829,8 @@
               "allergens": []
             },
             {
-              "name": "Şehriyeli Pirinç Pilavı / Turşu",
-              "kcal": 440,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Trileçe",
-              "kcal": 375,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-17": {
-      "date": "2026-11-17",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 904,
-          "items": [
-            {
-              "name": "Hanım Ağa Çorba",
-              "kcal": 189,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "İskender Kebap",
-              "kcal": 567,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Sebze Buketi",
-              "kcal": 68,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Meyve",
-              "kcal": 80,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-18": {
-      "date": "2026-11-18",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1698,
-          "items": [
-            {
-              "name": "Fesleğenli Domates Çorba",
-              "kcal": 198,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Tavuklu Çökertme",
-              "kcal": 969,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Cevizli Erişte",
-              "kcal": 412,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Pancar Salata",
-              "kcal": 119,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-19": {
-      "date": "2026-11-19",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1373,
-          "items": [
-            {
-              "name": "Kırmızı Mercimek Çorba",
-              "kcal": 204,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Pideli Köfte",
-              "kcal": 512,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Zeytinyağlı Barbunya",
-              "kcal": 310,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Halka Tatlı",
-              "kcal": 347,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-20": {
-      "date": "2026-11-20",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1534,
-          "items": [
-            {
-              "name": "Ezogelin Çorba",
-              "kcal": 262,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Izgara Tavuk Kanat / Patates Garnitür",
-              "kcal": 756,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Soslu Makarna",
-              "kcal": 456,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Ayran",
-              "kcal": 60,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-23": {
-      "date": "2026-11-23",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1239,
-          "items": [
-            {
-              "name": "Alaca Çorba",
-              "kcal": 194,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Tavuk Döner / Lavaş / Turşu",
-              "kcal": 550,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Şehriyeli Pirinç Pilavı",
-              "kcal": 435,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Ayran",
-              "kcal": 60,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-24": {
-      "date": "2026-11-24",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1461,
-          "items": [
-            {
-              "name": "Ezogelin Çorba",
-              "kcal": 262,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Mitit Köfteli Bezelye",
-              "kcal": 376,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Mısırlı Pirinç Pilavı",
-              "kcal": 403,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Soğuk Baklava",
-              "kcal": 420,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-25": {
-      "date": "2026-11-25",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1398,
-          "items": [
-            {
-              "name": "Yayla Çorba",
-              "kcal": 168,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Tavuk Taleks",
-              "kcal": 656,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Patatesli Kol Böreği",
-              "kcal": 494,
-              "category": "YARDIMCI YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Meyve",
-              "kcal": 80,
-              "category": "TATLI / YANINDA",
-              "description": null,
-              "allergens": []
-            }
-          ],
-          "text": null
-        }
-      }
-    },
-    "2026-11-26": {
-      "date": "2026-11-26",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 2142,
-          "items": [
-            {
-              "name": "Sebze Çorba",
-              "kcal": 150,
-              "category": "ÇORBA",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Kadınbudu Köfte / Patates Salata",
-              "kcal": 1127,
-              "category": "ANA YEMEK",
-              "description": null,
-              "allergens": []
-            },
-            {
-              "name": "Yoğurtlu Makarna",
-              "kcal": 425,
+              "name": "Bulgur Pilavı / Turşu",
+              "kcal": 378,
               "category": "YARDIMCI YEMEK",
               "description": null,
               "allergens": []
@@ -767,37 +847,77 @@
         }
       }
     },
-    "2026-11-27": {
-      "date": "2026-11-27",
+    "2026-12-30": {
+      "date": "2026-12-30",
       "meals": {
         "ogle": {
           "time": null,
-          "totalKcal": 936,
+          "totalKcal": 1451,
           "items": [
             {
-              "name": "Şehriye Çorba",
-              "kcal": 161,
+              "name": "Kırmızı Mercimek Çorba",
+              "kcal": 204,
               "category": "ÇORBA",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Adana Kebap / Bulgur Pilavı",
-              "kcal": 542,
+              "name": "Orman Kebap",
+              "kcal": 732,
               "category": "ANA YEMEK",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Menekşe Salata",
-              "kcal": 84,
+              "name": "Şehriyeli Pirinç Pilavı",
+              "kcal": 435,
               "category": "YARDIMCI YEMEK",
               "description": null,
               "allergens": []
             },
             {
-              "name": "Haydari",
-              "kcal": 149,
+              "name": "Meyve",
+              "kcal": 80,
+              "category": "TATLI / YANINDA",
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1712,
+          "items": [
+            {
+              "name": "Mantar Çorba",
+              "kcal": 136,
+              "category": "ÇORBA",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Kemiksiz Tavuk Pirzola / Patates Garnitür",
+              "kcal": 756,
+              "category": "ANA YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "İç Pilav",
+              "kcal": 455,
+              "category": "YARDIMCI YEMEK",
+              "description": null,
+              "allergens": []
+            },
+            {
+              "name": "Love Bombıng",
+              "kcal": 365,
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": []
@@ -808,7 +928,5 @@
       }
     }
   },
-  "issues": [
-    "Satır 29: 2026-10-30 tarihi \"KASIM 2026 YEMEK MENÜSÜ\" ayına ait değil, atlandı"
-  ]
+  "issues": []
 }
