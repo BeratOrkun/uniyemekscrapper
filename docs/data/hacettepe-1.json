@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-04T05:57:12.030Z",
+  "updated": "2026-12-04T14:50:23.667Z",
   "location": {
     "id": 1,
     "name": "Beytepe"
@@ -118,7 +118,12 @@
               "name": "Şehriyeli Pirinç Pilavı",
               "kcal": 345,
               "description": null,
-              "allergens": []
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ]
             },
             {
               "category": "MEYVE",
@@ -163,7 +168,12 @@
               "name": "Şehriyeli Pirinç Pilavı",
               "kcal": 345,
               "description": null,
-              "allergens": []
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ]
             },
             {
               "category": "MEYVE",
@@ -203,7 +213,12 @@
               "name": "Şehriyeli Pirinç Pilavı",
               "kcal": 345,
               "description": null,
-              "allergens": []
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ]
             },
             {
               "category": "MEYVE",
@@ -776,12 +791,7 @@
               "name": "Pirinç Pilavı",
               "kcal": 343,
               "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ]
+              "allergens": []
             },
             {
               "category": "CACIK",
@@ -826,12 +836,7 @@
               "name": "Pirinç Pilavı",
               "kcal": 343,
               "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ]
+              "allergens": []
             },
             {
               "category": "CACIK",
@@ -876,12 +881,7 @@
               "name": "Pirinç Pilavı",
               "kcal": 343,
               "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ]
+              "allergens": []
             },
             {
               "category": "SALATA",
