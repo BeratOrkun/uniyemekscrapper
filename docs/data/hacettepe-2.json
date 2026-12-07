@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-06T21:52:55.168Z",
+  "updated": "2026-12-07T15:20:11.570Z",
   "location": {
     "id": 2,
     "name": "Sıhhiye"
@@ -528,7 +528,7 @@
         },
         "ogle": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1070,
+          "totalKcal": 1042,
           "items": [
             {
               "category": "ÇORBA",
@@ -583,23 +583,18 @@
               ]
             },
             {
-              "category": "HOŞAF",
-              "name": "Hoşaf",
-              "kcal": 211,
+              "category": "Diğer",
+              "name": "Komposto",
+              "kcal": 183,
               "description": null,
-              "allergens": [
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ]
+              "allergens": []
             }
           ],
           "text": null
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 1070,
+          "totalKcal": 1042,
           "items": [
             {
               "category": "ÇORBA",
@@ -654,23 +649,18 @@
               ]
             },
             {
-              "category": "HOŞAF",
-              "name": "Hoşaf",
-              "kcal": 211,
+              "category": "Diğer",
+              "name": "Komposto",
+              "kcal": 183,
               "description": null,
-              "allergens": [
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ]
+              "allergens": []
             }
           ],
           "text": null
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1169,
+          "totalKcal": 1141,
           "items": [
             {
               "category": "ÇORBA",
@@ -708,16 +698,11 @@
               "allergens": []
             },
             {
-              "category": "HOŞAF",
-              "name": "Hoşaf",
-              "kcal": 211,
+              "category": "Diğer",
+              "name": "Komposto",
+              "kcal": 183,
               "description": null,
-              "allergens": [
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ]
+              "allergens": []
             }
           ],
           "text": null
