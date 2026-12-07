@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "source": "Gazi Üniversitesi yemek listesi (Google Sheets)",
+  "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-11-17T16:06:56.005Z",
+  "updated": "2026-12-07T21:48:21.897Z",
   "days": {
     "2026-11-02": {
       "date": "2026-11-02",
@@ -1163,6 +1163,1141 @@
             {
               "category": "YARDIMCI YEMEK",
               "name": "Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Tarhana Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Şehriyeli Güveç",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Şehriye Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Nohut Salatası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Baklava",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Mantar Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Püreli Tavuk Kavurması",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kabak Yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Mercimek Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Kıymalı Pırasa",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Pırasa Yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Fırın Makarna",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Keşkül",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1100,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Sebze Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Dalyan Köfte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Mantar Kavurma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Salata",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1150,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ezogelin Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "KıymalıBezelye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Bezelye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Yoğurt",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1100,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Yarma Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Etli Kuru fasülye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kuru Fasülye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Turşu",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1150,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ezogelin Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Kıymalı Ispanak-yoğurt",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Mantar Kavurma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1150,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Mercimek Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Fırın Tavuk But/Pat. Kızartma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kabak",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Erişte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Ayran",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Anadolu Çorba",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Mevsim Türlü",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Türlü",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Melek Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Vişneli Kup",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Yeşil Mercimek Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "İzmir Köfte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kabak Yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Peynirli Makarna",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Salata",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Kış Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Tas Kebabı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Patates",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Tahin Helvası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Hanımağa Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Tavuk Baget/Brokoli Garnili",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Mantar Kavurma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Yoğurtlu Kereviz",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Şehriye Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Bahar Köfte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kuru fasülye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Makarna",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Baklava",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ezogelin Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Et Tantuni",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Mantar Kavurma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Salata",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Ayran",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Domates Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Beşamelli Karnabahar",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Beşamelli Sebze",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ezogelin Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Etsiz Bezelye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Patatesli Kol Böreği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Kıymalı Kol Böreği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Yoğurt",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Domates Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Özbek Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Kuru fasülye Piyazı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Limonlu İrmik Tatlısı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Tarhana Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Tepsi Köfte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Türlü",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Mercimekli Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Salata",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Kafkas Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Körili Tavuk/ Patates Kızartması",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kabak",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Soslu Makarna",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "meals": {},
+      "holiday": {
+        "text": "Tatil"
+      }
+    },
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Mercimek Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Etli Nohut",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Nohut yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Yoğurtlu Pancar",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2027-01-05": {
+      "date": "2027-01-05",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ispanak Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Çoban Kavurma",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Patates yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Bulgur Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Meyve",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2027-01-06": {
+      "date": "2027-01-06",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Şehriye Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Mantar Soslu Sahan Köfte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Mantar Sote",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Erişte",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Sup",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2027-01-07": {
+      "date": "2027-01-07",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1250,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Ezogelin Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Tabuk Baget/Patates Kızartması",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Kuru Fasülye yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Pirinç Pilavı",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "TATLI / YANINDA",
+              "name": "Aşure",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2027-01-08": {
+      "date": "2027-01-08",
+      "meals": {
+        "ogle": {
+          "time": null,
+          "totalKcal": 1200,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Peskütan Çorbası",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ANA YEMEK",
+              "name": "Etli Taze Fasülye",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "ETSİZ ALTERNATİF",
+              "name": "Etsiz Taze Fasülye yemeği",
+              "kcal": null,
+              "description": null,
+              "allergens": []
+            },
+            {
+              "category": "YARDIMCI YEMEK",
+              "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
               "allergens": []
