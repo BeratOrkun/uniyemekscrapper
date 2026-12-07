@@ -6,7 +6,7 @@
 //    (site ?date= parametresini yok sayarsa yanlış menü yazılmaz).
 //  • Bir gün çekilemezse eski dosyadaki aynı gün korunur; hiçbir şey çekilemezse dosyaya dokunulmaz.
 //  • Ankü: yalnızca gerçek XLSX kabul edilir; ay başlığıyla uyuşmayan / çakışan tarihler atılır.
-//  • Gazi: Google Sheet CSV'si; tatil günleri işaretlenir, gün adı uyuşmayan / çakışan
+//  • Gazi: resmi sayfadaki tablo (yedek: eski Google Sheet CSV'si); tatil günleri işaretlenir, gün adı uyuşmayan / çakışan
 //    tarihler "invalid" olarak yayımlanır (menüsü gösterilmez).
 //  • Yazmadan önce şema doğrulaması; geçersiz veri asla yazılmaz.
 //  • İçerik değişmediyse dosya yeniden yazılmaz (gereksiz commit yok).
@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { parseHacettepe, parseAnkuXlsx, dayHasMenu } from "../src/parsers.mjs";
 import { isZip } from "../src/xlsx.mjs";
-import { parseGaziCsv } from "../src/gazi.mjs";
+import { parseGaziCsv, parseGaziHtml } from "../src/gazi.mjs";
 import { validateDays } from "../src/validate.mjs";
 
 const OUT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "docs", "data");
@@ -23,6 +23,7 @@ const DAYS_AHEAD = Math.min(Math.max(Number(process.env.DAYS_AHEAD || 7), 1), 21
 const LOCATIONS = (process.env.HACETTEPE_LOCATIONS || "1,2").split(",").map((s) => s.trim()).filter(Boolean);
 const HACETTEPE = "https://beslenme.hacettepe.edu.tr/";
 const ANKU = "https://sksbasvuru.ankara.edu.tr/kayit/moduller/yemeklistesi/aylikmenu.php";
+const GAZI_PAGE = "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi";
 const GAZI_SHEET_ID = process.env.GAZI_SHEET_ID || "1koCBOca2hgdGno3NJ0vR_VJ0wqLxXpXR5fpJQDAjTGM";
 const GAZI_KEEP_PAST_DAYS = 42; // geçmiş haftalar en fazla 6 hafta tutulur
 const UA = "Mozilla/5.0 (compatible; uniyemekscrapper/2.0; +https://github.com/BeratOrkun/uniyemekscrapper)";
@@ -205,33 +206,47 @@ async function anku() {
 
 async function gazi() {
   const file = "gazi.json";
-  const urls = [
-    `https://docs.google.com/spreadsheets/d/${GAZI_SHEET_ID}/export?format=csv`,
-    `https://docs.google.com/spreadsheets/d/${GAZI_SHEET_ID}/gviz/tq?tqx=out:csv&headers=0`,
+  // Önce resmi sayfa (Aralık 2026'dan beri menü burada), olmazsa eski Google Sheet.
+  const sources = [
+    { url: GAZI_PAGE, accept: "text/html,*/*", parse: parseGaziHtml, label: "Gazi Üniversitesi resmi yemek listesi sayfası" },
+    { url: `https://docs.google.com/spreadsheets/d/${GAZI_SHEET_ID}/export?format=csv`, accept: "text/csv,*/*", parse: parseGaziCsv, label: "Gazi Üniversitesi yemek listesi (Google Sheets)" },
+    { url: `https://docs.google.com/spreadsheets/d/${GAZI_SHEET_ID}/gviz/tq?tqx=out:csv&headers=0`, accept: "text/csv,*/*", parse: parseGaziCsv, label: "Gazi Üniversitesi yemek listesi (Google Sheets)" },
   ];
+  const today = istanbulToday();
   try {
     let parsed = null;
+    let source = null;
     let lastErr = null;
-    for (const url of urls) {
+    for (const s of sources) {
       try {
-        const { buf } = await fetchWithRetry(url, "text/csv,*/*");
-        parsed = parseGaziCsv(buf.toString("utf8"));
+        const { buf } = await fetchWithRetry(s.url, s.accept);
+        const p = s.parse(buf.toString("utf8"));
+        // Kaynak yalnızca geçmiş haftaları içeriyorsa (eski sheet gibi) sıradakini dene
+        if (!Object.keys(p.days).some((d) => d >= addDays(today, -3))) throw new Error("güncel hafta yok");
+        parsed = p;
+        source = s;
         break;
       } catch (e) {
-        lastErr = e;
+        lastErr = new Error(`${s.label}: ${e.message}`);
+        console.warn(`::warning::Gazi kaynağı atlandı — ${lastErr.message}`);
       }
     }
-    if (!parsed) throw lastErr || new Error("sheet okunamadı");
+    if (!parsed) throw lastErr || new Error("kaynak okunamadı");
     parsed.issues.forEach((m) => console.warn(`::warning::Gazi: ${m}`));
 
+    // Resmi sayfa yalnızca güncel haftaları gösteriyor: yeni kaynağın ilk gününden önceki
+    // geçmiş günler eski dosyadan korunur (uygulamada geçmiş günlere bakılabilsin).
+    const firstNew = Object.keys(parsed.days).sort()[0];
+    const old = await readOld(file);
+    const kept = Object.entries(old?.days || {}).filter(([d]) => d < firstNew);
     // Çok eski haftaları at (dosya şişmesin)
-    const oldest = addDays(istanbulToday(), -GAZI_KEEP_PAST_DAYS);
-    const days = Object.fromEntries(Object.entries(parsed.days).filter(([d]) => d >= oldest).sort());
+    const oldest = addDays(today, -GAZI_KEEP_PAST_DAYS);
+    const days = Object.fromEntries([...kept, ...Object.entries(parsed.days)].filter(([d]) => d >= oldest).sort(([a], [b]) => a.localeCompare(b)));
     if (!Object.keys(days).length) throw new Error("güncel tarihli gün yok");
 
     await writeIfChanged(file, {
       schemaVersion: SCHEMA_VERSION,
-      source: "Gazi Üniversitesi yemek listesi (Google Sheets)",
+      source: source.label,
       officialPage: "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
       updated: new Date().toISOString(),
       days,

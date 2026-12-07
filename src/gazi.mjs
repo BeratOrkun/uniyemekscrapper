@@ -195,6 +195,42 @@ export function parseGaziRows(rows) {
   return { days, issues };
 }
 
+/* ------------------------------- Resmi sayfa (HTML) ------------------------------- */
+// Aralık 2026'dan beri Gazi menüyü Google Sheet yerine resmi sayfada (mediko.gazi.edu.tr)
+// Excel'den yapıştırılmış tablo olarak yayımlıyor. Düzen sheet ile aynı (tarih satırı,
+// 5 yemek satırı, kalori satırı), bu yüzden satırlar aynı parseGaziRows'a verilir.
+// Excel yapıştırması bozuk HTML üretiyor (<tr>'ler <table> dışında kalabiliyor):
+// tablo yapısına değil, belgedeki <tr>/<td> sırasına bakılır.
+
+const ENTITIES = {
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ",
+  Ccedil: "Ç", ccedil: "ç", Ouml: "Ö", ouml: "ö", Uuml: "Ü", uuml: "ü",
+  Scedil: "Ş", scedil: "ş", Gbreve: "Ğ", gbreve: "ğ", Idot: "İ", imath: "ı", inodot: "ı",
+  Acirc: "Â", acirc: "â", Icirc: "Î", icirc: "î", Ucirc: "Û", ucirc: "û",
+};
+export function decodeHtml(s) {
+  return String(s ?? "")
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n] ?? m);
+}
+
+// Belgedeki her <tr> → hücre metinleri dizisi (etiketler atılır, boşluklar sadeleşir)
+export function htmlTableRows(html) {
+  const src = String(html || "").replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, "");
+  return [...src.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((tr) =>
+    [...tr[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((td) =>
+      clean(decodeHtml(td[1].replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, " ")))
+    )
+  );
+}
+
+export function parseGaziHtml(html) {
+  const result = parseGaziRows(htmlTableRows(html));
+  if (!Object.keys(result.days).length) throw new Error("resmi sayfada menü tablosu bulunamadı (format değişmiş olabilir)");
+  return result;
+}
+
 export function parseGaziCsv(text) {
   const t = String(text || "");
   if (/^\s*</.test(t)) throw new Error("CSV yerine HTML geldi (sheet erişime kapatılmış olabilir)");

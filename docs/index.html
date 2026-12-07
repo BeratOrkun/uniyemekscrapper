@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Üniversite Yemek Verisi</title>
+<meta name="description" content="ÖğrenciYemek için Gazi, Hacettepe ve Ankara Üniversitesi yemek listesi verisi (JSON). Saatlik güncellenir.">
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg: #f7f7f9; --card: #fff; --text: #16151d; --muted: #6b6a75; --line: #e4e3ea; --ok: #15803d; --warn: #b45309; --bad: #b91c1c; --link: #c2410c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e0b1d; --card: #18142c; --text: #f1eff8; --muted: #a29fb4; --line: #2b2645; --ok: #4ade80; --warn: #fbbf24; --bad: #f87171; --link: #fb923c; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  p { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--link); }
+  .list { display: grid; gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .name { font-weight: 700; }
+  .st { font-size: .9rem; font-weight: 600; }
+  .ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+  .meta { color: var(--muted); font-size: .9rem; margin-top: 6px; overflow-wrap: anywhere; }
+  .today { margin-top: 8px; font-size: .95rem; }
+  code { font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Üniversite Yemek Verisi</h1>
+  <p>Bu site bir API'dir: <a href="https://ogrenciyemek.com/">ÖğrenciYemek</a> uygulamasının okuduğu JSON dosyalarını yayımlar. Veriler GitHub Actions ile saatlik güncellenir.</p>
+  <div class="list" id="list"></div>
+</main>
+<script>
+(function () {
+  var FILES = [
+    { file: "gazi.json", name: "Gazi Üniversitesi" },
+    { file: "hacettepe-1.json", name: "Hacettepe — Beytepe" },
+    { file: "hacettepe-2.json", name: "Hacettepe — Sıhhiye" },
+    { file: "anku.json", name: "Ankara Üniversitesi" }
+  ];
+  var today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Istanbul" });
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var fmt = function (iso) { try { return new Date(iso).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }); } catch (e) { return iso; } };
+  var list = document.getElementById("list");
+  FILES.forEach(function (f) {
+    var card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = '<div class="row"><span class="name">' + esc(f.name) + '</span><span class="st">yükleniyor…</span></div>';
+    list.appendChild(card);
+    fetch("data/" + f.file, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      var days = Object.keys(d.days || {}).sort();
+      var future = days.filter(function (x) { return x >= today; });
+      var t = (d.days || {})[today];
+      var st, cls, todayText = "";
+      if (!future.length) { st = "Güncel menü yok"; cls = "warn"; }
+      else { st = "Güncel"; cls = "ok"; }
+      if (t && t.holiday) todayText = "Bugün: tatil";
+      else if (t && t.meals) {
+        var meal = t.meals.ogle || t.meals.aksam || t.meals.sabah;
+        if (meal && meal.items) todayText = "Bugün: " + meal.items.slice(0, 3).map(function (i) { return i.name; }).join(", ");
+      }
+      card.innerHTML = '<div class="row"><span class="name">' + esc(f.name) + '</span><span class="st ' + cls + '">' + st + '</span></div>' +
+        '<div class="meta">' + days.length + " gün" + (days.length ? " (" + esc(days[0]) + " → " + esc(days[days.length - 1]) + ")" : "") +
+        " · son değişiklik " + esc(fmt(d.updated)) + ' · <a href="data/' + esc(f.file) + '"><code>' + esc(f.file) + "</code></a></div>" +
+        (todayText ? '<div class="today">' + esc(todayText) + "</div>" : "");
+    }).catch(function (e) {
+      card.innerHTML = '<div class="row"><span class="name">' + esc(f.name) + '</span><span class="st bad">Okunamadı</span></div><div class="meta">' + esc(e.message) + "</div>";
+    });
+  });
+})();
+</script>
+</body>
+</html>
