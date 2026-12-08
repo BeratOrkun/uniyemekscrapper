@@ -1,0 +1,1970 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-08T20:28:00.984Z",
+  "items": {
+    "ankara tava": {
+      "name": "Ankara Tava",
+      "file": "ankara-tava.webp",
+      "source": "wikimedia",
+      "commons": "File:Ankara tava (dill on the rice).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ankara_tava_(dill_on_the_rice).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6036443",
+      "kind": "tam",
+      "matched": "ankara tava",
+      "bytes": 5050,
+      "at": "2026-12-08"
+    },
+    "aşure": {
+      "name": "Aşure",
+      "file": "asure.webp",
+      "source": "wikimedia",
+      "commons": "File:Aşure (1) (cropped).JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A%C5%9Fure_(1)_(cropped).JPG",
+      "author": "Maderibeyza",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q136922",
+      "kind": "tam",
+      "matched": "aşure",
+      "bytes": 4408,
+      "at": "2026-12-08"
+    },
+    "ayran": {
+      "name": "Ayran",
+      "file": "ayran.webp",
+      "source": "wikimedia",
+      "commons": "File:Fresh ayran.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg",
+      "author": "Mavigogun",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q192892",
+      "kind": "tam",
+      "matched": "ayran",
+      "bytes": 4330,
+      "at": "2026-12-08"
+    },
+    "bahar köfte": {
+      "name": "Bahar Köfte",
+      "file": "bahar-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "baklava": {
+      "name": "Baklava",
+      "file": "baklava.webp",
+      "source": "wikimedia",
+      "commons": "File:Baklava(1).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Baklava(1).png",
+      "author": "Sakaman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q187495",
+      "kind": "tam",
+      "matched": "baklava",
+      "bytes": 5164,
+      "at": "2026-12-08"
+    },
+    "barbunya piyazı": {
+      "name": "Barbunya Piyazı",
+      "file": "barbunya-piyazi.webp",
+      "source": "wikimedia",
+      "commons": "File:Piyaz 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piyaz_01.jpg",
+      "author": "Chapultepec",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "via": "wikidata:Q2916235",
+      "kind": "genel",
+      "matched": "piyaz",
+      "bytes": 5164,
+      "at": "2026-12-08"
+    },
+    "beyaz peynir": {
+      "name": "Beyaz Peynir",
+      "file": "beyaz-peynir.webp",
+      "source": "wikimedia",
+      "commons": "File:Feta Greece 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Feta_Greece_2.jpg",
+      "author": "Dominik Hundhammer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q182760",
+      "kind": "tam",
+      "matched": "beyaz peynir",
+      "bytes": 5590,
+      "at": "2026-12-08"
+    },
+    "brokoli çorbası": {
+      "name": "Brokoli Çorbası",
+      "file": "brokoli-corbasi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Cream of broccoli soup.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cream_of_broccoli_soup.jpg",
+      "author": "Alpha from Melbourne, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "elle",
+      "bytes": 2634,
+      "at": "2026-12-08"
+    },
+    "bulgur pilavı": {
+      "name": "Bulgur Pilavı",
+      "file": "bulgur-pilavi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuk bulgur ve ayran.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuk_bulgur_ve_ayran.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q86240778",
+      "kind": "tam",
+      "matched": "bulgur pilavı",
+      "bytes": 6658,
+      "at": "2026-12-08"
+    },
+    "bulgur pilavı turşu": {
+      "name": "Bulgur Pilavı / Turşu",
+      "file": "bulgur-pilavi-tursu.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuk bulgur ve ayran.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuk_bulgur_ve_ayran.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q86240778",
+      "kind": "tam",
+      "matched": "bulgur pilavı",
+      "bytes": 6658,
+      "at": "2026-12-08"
+    },
+    "cevizli erişte": {
+      "name": "Cevizli Erişte",
+      "file": "cevizli-eriste.webp",
+      "source": "wikimedia",
+      "commons": "File:Noodles 2.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Noodles_2.png",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q192874",
+      "kind": "genel",
+      "matched": "erişte",
+      "bytes": 15162,
+      "at": "2026-12-08"
+    },
+    "coleslaw": {
+      "name": "Coleslaw",
+      "file": "coleslaw.webp",
+      "source": "wikimedia",
+      "commons": "File:Bowl'o'Coleslaw modified.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
+      "author": "Bilinmiyor",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q945475",
+      "kind": "tam",
+      "matched": "coleslaw",
+      "bytes": 6070,
+      "at": "2026-12-08"
+    },
+    "çay": {
+      "name": "Çay",
+      "file": "cay.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Turkish tea glass.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_tea_glass.jpg",
+      "author": "Maasaak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 6040,
+      "at": "2026-12-08"
+    },
+    "çiftlik köfte": {
+      "name": "Çiftlik Köfte",
+      "file": "ciftlik-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "çoban kavurma": {
+      "name": "Çoban Kavurma",
+      "file": "coban-kavurma.webp",
+      "source": "wikimedia",
+      "commons": "File:Çoban kavurma in a sahan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87oban_kavurma_in_a_sahan.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q18755741",
+      "kind": "tam",
+      "matched": "çoban kavurma",
+      "bytes": 7520,
+      "at": "2026-12-08"
+    },
+    "dalyan köfte": {
+      "name": "Dalyan Köfte",
+      "file": "dalyan-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Dalyan köfte with pilav.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dalyan_k%C3%B6fte_with_pilav.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "dalyan köfte",
+      "bytes": 7154,
+      "at": "2026-12-08"
+    },
+    "domates çorba": {
+      "name": "Domates Çorba",
+      "file": "domates-corba.webp",
+      "source": "wikimedia",
+      "commons": "File:Domates çorba.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Domates_%C3%A7orba.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "domates çorba",
+      "bytes": 2366,
+      "at": "2026-12-08"
+    },
+    "domates çorbası": {
+      "name": "Domates Çorbası",
+      "file": "domates-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tomato soup.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tomato_soup.jpg",
+      "author": "Bilinmiyor",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q1066260",
+      "kind": "tam",
+      "matched": "domates çorbası",
+      "bytes": 3890,
+      "at": "2026-12-08"
+    },
+    "ekmek": {
+      "name": "Ekmek (50 gr)",
+      "file": "ekmek.webp",
+      "source": "wikimedia",
+      "commons": "File:Assorted bread.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Assorted_bread.jpg",
+      "author": "The original uploader was Klaus Höpfner at German Wikipedia . ( Original text: Helge Höpfner )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q7802",
+      "kind": "tam",
+      "matched": "ekmek",
+      "bytes": 11766,
+      "at": "2026-12-08"
+    },
+    "erişte": {
+      "name": "Erişte",
+      "file": "eriste.webp",
+      "source": "wikimedia",
+      "commons": "File:Noodles 2.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Noodles_2.png",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q192874",
+      "kind": "tam",
+      "matched": "erişte",
+      "bytes": 15162,
+      "at": "2026-12-08"
+    },
+    "et tantuni": {
+      "name": "Et Tantuni",
+      "file": "et-tantuni.webp",
+      "source": "wikimedia",
+      "commons": "File:Tantuni sokak yemeği.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tantuni_sokak_yeme%C4%9Fi.jpg",
+      "author": "Joquee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q382655",
+      "kind": "genel",
+      "matched": "tantuni",
+      "bytes": 5788,
+      "at": "2026-12-08"
+    },
+    "et tantuni lavaş turşu": {
+      "name": "Et Tantuni / Lavaş / Turşu",
+      "file": "et-tantuni-lavas-tursu.webp",
+      "source": "wikimedia",
+      "commons": "File:Tantuni sokak yemeği.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tantuni_sokak_yeme%C4%9Fi.jpg",
+      "author": "Joquee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q382655",
+      "kind": "genel",
+      "matched": "tantuni",
+      "bytes": 5788,
+      "at": "2026-12-08"
+    },
+    "etli kuru fasulye": {
+      "name": "Etli Kuru Fasulye",
+      "file": "etli-kuru-fasulye.webp",
+      "source": "wikimedia",
+      "commons": "File:Etli kuru fasulye.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Etli_kuru_fasulye.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q16906849",
+      "kind": "genel",
+      "matched": "kuru fasulye",
+      "bytes": 6470,
+      "at": "2026-12-08"
+    },
+    "etli türlü": {
+      "name": "Etli Türlü",
+      "file": "etli-turlu.webp",
+      "source": "wikimedia",
+      "commons": "File:Etli türlü (ingredients).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Etli_t%C3%BCrl%C3%BC_(ingredients).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "etli türlü",
+      "bytes": 5466,
+      "at": "2026-12-08"
+    },
+    "etsiz kapuska": {
+      "name": "Etsiz Kapuska",
+      "file": "etsiz-kapuska.webp",
+      "source": "wikimedia",
+      "commons": "File:Kapuska.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapuska.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q13569730",
+      "kind": "genel",
+      "matched": "kapuska",
+      "bytes": 4348,
+      "at": "2026-12-08"
+    },
+    "etsiz türlü": {
+      "name": "Etsiz Türlü",
+      "file": "etsiz-turlu.webp",
+      "source": "wikimedia",
+      "commons": "File:Etsiz türlü.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Etsiz_t%C3%BCrl%C3%BC.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "etsiz türlü",
+      "bytes": 4182,
+      "at": "2026-12-08"
+    },
+    "ezogelin çorba": {
+      "name": "Ezogelin Çorba",
+      "file": "ezogelin-corba.webp",
+      "source": "wikimedia",
+      "commons": "File:20230430 Ezogelin çorbası.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:20230430_Ezogelin_%C3%A7orbas%C4%B1.jpg",
+      "author": "Basak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "ezogelin çorba",
+      "bytes": 3036,
+      "at": "2026-12-08"
+    },
+    "ezogelin çorbası": {
+      "name": "Ezogelin Çorbası",
+      "file": "ezogelin-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Turkish soup Ezo Gelin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_soup_Ezo_Gelin.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q3677884",
+      "kind": "tam",
+      "matched": "ezogelin çorbası",
+      "bytes": 4998,
+      "at": "2026-12-08"
+    },
+    "fındıklı keşkül": {
+      "name": "Fındıklı Keşkül",
+      "file": "findikli-keskul.webp",
+      "source": "wikimedia",
+      "commons": "File:Turkish keşkül.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_ke%C5%9Fk%C3%BCl.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6398629",
+      "kind": "genel",
+      "matched": "keşkül",
+      "bytes": 4254,
+      "at": "2026-12-08"
+    },
+    "fırın makarna": {
+      "name": "Fırın Makarna",
+      "file": "makarna.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Red sauce pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_sauce_pasta.jpg",
+      "author": "YKanchan07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 7864,
+      "at": "2026-12-08",
+      "alias": "makarna"
+    },
+    "frambuaz soslu muhallebi": {
+      "name": "Frambuaz Soslu Muhallebi",
+      "file": "frambuaz-soslu-muhallebi.webp",
+      "source": "wikimedia",
+      "commons": "File:Turkish muhallebi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_muhallebi.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q11343150",
+      "kind": "genel",
+      "matched": "muhallebi",
+      "bytes": 3124,
+      "at": "2026-12-08"
+    },
+    "hamburger turşu": {
+      "name": "Hamburger / Turşu",
+      "file": "hamburger-tursu.webp",
+      "source": "wikimedia",
+      "commons": "File:Burger King double cheeseburger.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Burger_King_double_cheeseburger.jpg",
+      "author": "Luke",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "via": "wikidata:Q6663",
+      "kind": "tam",
+      "matched": "hamburger",
+      "bytes": 5902,
+      "at": "2026-12-08"
+    },
+    "hasan paşa köfte": {
+      "name": "Hasan Paşa Köfte",
+      "file": "hasan-pasa-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "havuç tarator": {
+      "name": "Havuç Tarator",
+      "file": "havuc-tarator.webp",
+      "source": "wikimedia",
+      "commons": "File:TaratorBg.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:TaratorBg.jpg",
+      "author": "Ikonact",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q57332578",
+      "kind": "genel",
+      "matched": "tarator",
+      "bytes": 5980,
+      "at": "2026-12-08"
+    },
+    "hoşaf": {
+      "name": "Hoşaf",
+      "file": "hosaf.webp",
+      "source": "wikimedia",
+      "commons": "File:Apricot, plum and raisin hoşaf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apricot,_plum_and_raisin_ho%C5%9Faf.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q23793187",
+      "kind": "tam",
+      "matched": "hoşaf",
+      "bytes": 6390,
+      "at": "2026-12-08"
+    },
+    "ıspanaklı gül böreği": {
+      "name": "Ispanaklı Gül Böreği",
+      "file": "ispanakli-gul-boregi.webp",
+      "source": "wikimedia",
+      "commons": "File:02016 0471 Börek, Türkische Küche, Krakau 2016.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:02016_0471_B%C3%B6rek,_T%C3%BCrkische_K%C3%BCche,_Krakau_2016.JPG",
+      "author": "Silar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q8196212",
+      "kind": "genel",
+      "matched": "börek",
+      "bytes": 10684,
+      "at": "2026-12-08"
+    },
+    "iç pilav": {
+      "name": "İç Pilav",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "irmik helvası": {
+      "name": "İrmik Helvası",
+      "file": "irmik-helvasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Dondurmalı irmik.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dondurmal%C4%B1_irmik.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q26212501",
+      "kind": "tam",
+      "matched": "irmik helvası",
+      "bytes": 4116,
+      "at": "2026-12-08"
+    },
+    "iskender kebap": {
+      "name": "İskender Kebap",
+      "file": "iskender-kebap.webp",
+      "source": "wikimedia",
+      "commons": "File:İskender kebap.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:%C4%B0skender_kebap.JPG",
+      "author": "Adriao",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "via": "wikidata:Q344066",
+      "kind": "tam",
+      "matched": "iskender kebap",
+      "bytes": 6706,
+      "at": "2026-12-08"
+    },
+    "izmir köfte": {
+      "name": "İzmir Köfte",
+      "file": "izmir-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Soutzoukakia smyrneika.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Soutzoukakia_smyrneika.jpg",
+      "author": "Perique des Palottes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "via": "wikidata:Q1584788",
+      "kind": "tam",
+      "matched": "izmir köfte",
+      "bytes": 5842,
+      "at": "2026-12-08"
+    },
+    "kek": {
+      "name": "Kek",
+      "file": "kek.webp",
+      "source": "wikimedia",
+      "commons": "File:Runebergintorttu.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Runebergintorttu.jpg",
+      "author": "Picture: Ville Koistinen Modified by -Majestic-",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "via": "wikidata:Q13276",
+      "kind": "tam",
+      "matched": "kek",
+      "bytes": 3288,
+      "at": "2026-12-08"
+    },
+    "kemal paşa tatlısı": {
+      "name": "Kemal Paşa Tatlısı",
+      "file": "kemal-pasa-tatlisi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Kemalpaşa.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kemalpa%C5%9Fa.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 4024,
+      "at": "2026-12-08"
+    },
+    "keşkül": {
+      "name": "Keşkül",
+      "file": "keskul.webp",
+      "source": "wikimedia",
+      "commons": "File:Turkish keşkül.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Turkish_ke%C5%9Fk%C3%BCl.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6398629",
+      "kind": "tam",
+      "matched": "keşkül",
+      "bytes": 4254,
+      "at": "2026-12-08"
+    },
+    "kol tepsi böreği": {
+      "name": "Kol/Tepsi Böreği",
+      "file": "kol-tepsi-boregi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:02016 0471 Börek, Türkische Küche, Krakau 2016.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:02016_0471_B%C3%B6rek,_T%C3%BCrkische_K%C3%BCche,_Krakau_2016.JPG",
+      "author": "Silar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 10684,
+      "at": "2026-12-08"
+    },
+    "komposto": {
+      "name": "Komposto",
+      "file": "komposto.webp",
+      "source": "wikimedia",
+      "commons": "File:Compote.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Compote.jpg",
+      "author": "Bilinmiyor",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q635999",
+      "kind": "tam",
+      "matched": "komposto",
+      "bytes": 4060,
+      "at": "2026-12-08"
+    },
+    "kremalı mantar çorbası": {
+      "name": "Kremalı Mantar Çorbası",
+      "file": "mantar-corbasi-2.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Mushroom Soup 4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mushroom_Soup_4.jpg",
+      "author": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 3158,
+      "at": "2026-12-08",
+      "alias": "mantar çorbası"
+    },
+    "kuru cacık": {
+      "name": "Kuru Cacık",
+      "file": "kuru-cacik.webp",
+      "source": "wikimedia",
+      "commons": "File:Cacik-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg",
+      "author": "Rainer Zenz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q54815990",
+      "kind": "genel",
+      "matched": "cacık",
+      "bytes": 2402,
+      "at": "2026-12-08"
+    },
+    "kuru fasülye piyazı": {
+      "name": "Kuru fasülye Piyazı",
+      "file": "kuru-fasulye-piyazi.webp",
+      "source": "wikimedia",
+      "commons": "File:Piyaz 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Piyaz_01.jpg",
+      "author": "Chapultepec",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "via": "wikidata:Q2916235",
+      "kind": "genel",
+      "matched": "piyaz",
+      "bytes": 5164,
+      "at": "2026-12-08"
+    },
+    "makarna": {
+      "name": "Makarna",
+      "file": "makarna.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Red sauce pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_sauce_pasta.jpg",
+      "author": "YKanchan07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 7864,
+      "at": "2026-12-08"
+    },
+    "mantar çorba": {
+      "name": "Mantar Çorba",
+      "file": "mantar-corbasi-2.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Mushroom Soup 4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mushroom_Soup_4.jpg",
+      "author": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 3158,
+      "at": "2026-12-08",
+      "alias": "mantar çorbası"
+    },
+    "mantar çorbası": {
+      "name": "Mantar Çorbası",
+      "file": "mantar-corbasi-2.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Mushroom Soup 4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mushroom_Soup_4.jpg",
+      "author": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 3158,
+      "at": "2026-12-08"
+    },
+    "mantar soslu sahan köfte": {
+      "name": "Mantar Soslu Sahan Köfte",
+      "file": "mantar-soslu-sahan-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "mantı": {
+      "name": "Mantı",
+      "file": "manti.webp",
+      "source": "wikimedia",
+      "commons": "File:Manty (3968046229).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Manty_(3968046229).jpg",
+      "author": "Peretz Partensky from San Francisco, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q262796",
+      "kind": "tam",
+      "matched": "mantı",
+      "bytes": 8058,
+      "at": "2026-12-08"
+    },
+    "melek pilavı": {
+      "name": "Melek Pilavı",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "mercimek çorbası": {
+      "name": "Mercimek Çorbası",
+      "file": "mercimek-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Linsensuppe mit Tomaten und Kokosmilch 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Linsensuppe_mit_Tomaten_und_Kokosmilch_2.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "via": "wikidata:Q1827035",
+      "kind": "tam",
+      "matched": "mercimek çorbası",
+      "bytes": 8298,
+      "at": "2026-12-08"
+    },
+    "mercimekli bulgur pilavı": {
+      "name": "Mercimekli Bulgur Pilavı",
+      "file": "bulgur-pilavi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuk bulgur ve ayran.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuk_bulgur_ve_ayran.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q86240778",
+      "kind": "tam",
+      "matched": "bulgur pilavı",
+      "bytes": 6658,
+      "at": "2026-12-08",
+      "alias": "bulgur pilavı"
+    },
+    "mevsim türlü": {
+      "name": "Mevsim Türlü",
+      "file": "mevsim-turlu.webp",
+      "source": "wikimedia",
+      "commons": "File:Türlü plate.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:T%C3%BCrl%C3%BC_plate.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q23034858",
+      "kind": "genel",
+      "matched": "türlü",
+      "bytes": 4822,
+      "at": "2026-12-08"
+    },
+    "meyve": {
+      "name": "Meyve",
+      "file": "meyve.webp",
+      "source": "wikimedia",
+      "commons": "File:Fruit Stall in Barcelona Market.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fruit_Stall_in_Barcelona_Market.jpg",
+      "author": "By en:User:Daderot .",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q3314483",
+      "kind": "tam",
+      "matched": "meyve",
+      "bytes": 15664,
+      "at": "2026-12-08"
+    },
+    "nohutlu pirinç pilavı": {
+      "name": "Nohutlu Pirinç Pilavı",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "orman kebap": {
+      "name": "Orman Kebap",
+      "file": "orman-kebap.webp",
+      "source": "wikimedia",
+      "commons": "File:Orman kebap.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Orman_kebap.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "orman kebap",
+      "bytes": 4426,
+      "at": "2026-12-08"
+    },
+    "özbek pilavı": {
+      "name": "Özbek Pilavı",
+      "file": "ozbek-pilavi.webp",
+      "source": "wikimedia",
+      "commons": "File:Afghan Palo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg",
+      "author": "Jost Wagner",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+      "via": "wikidata:Q6344459",
+      "kind": "tam",
+      "matched": "özbek pilavı",
+      "bytes": 10114,
+      "at": "2026-12-08"
+    },
+    "pesto soslu makarna": {
+      "name": "Pesto Soslu Makarna",
+      "file": "makarna.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Red sauce pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_sauce_pasta.jpg",
+      "author": "YKanchan07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 7864,
+      "at": "2026-12-08",
+      "alias": "soslu makarna"
+    },
+    "peynirli makarna": {
+      "name": "Peynirli Makarna",
+      "file": "makarna.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Red sauce pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_sauce_pasta.jpg",
+      "author": "YKanchan07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 7864,
+      "at": "2026-12-08",
+      "alias": "makarna"
+    },
+    "pırasalı börek": {
+      "name": "Pırasalı Börek",
+      "file": "pirasali-borek.webp",
+      "source": "wikimedia",
+      "commons": "File:02016 0471 Börek, Türkische Küche, Krakau 2016.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:02016_0471_B%C3%B6rek,_T%C3%BCrkische_K%C3%BCche,_Krakau_2016.JPG",
+      "author": "Silar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q8196212",
+      "kind": "genel",
+      "matched": "börek",
+      "bytes": 10684,
+      "at": "2026-12-08"
+    },
+    "pideli köfte": {
+      "name": "Pideli Köfte",
+      "file": "pideli-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Pideli köfte - Istanbul.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pideli_k%C3%B6fte_-_Istanbul.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6024923",
+      "kind": "tam",
+      "matched": "pideli köfte",
+      "bytes": 5988,
+      "at": "2026-12-08"
+    },
+    "pilav": {
+      "name": "pilav",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "pilav üstü et döner": {
+      "name": "Pilav Üstü Et Döner",
+      "file": "pilav-ustu-et-doner.webp",
+      "source": "wikimedia",
+      "commons": "File:Zwei Doener Kebab.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Zwei_Doener_Kebab.JPG",
+      "author": "Usien",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q20734",
+      "kind": "genel",
+      "matched": "döner",
+      "bytes": 8242,
+      "at": "2026-12-08"
+    },
+    "pilav üstü tavuk döner": {
+      "name": "Pilav Üstü Tavuk Döner",
+      "file": "pilav-ustu-tavuk-doner.webp",
+      "source": "wikimedia",
+      "commons": "File:Zwei Doener Kebab.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Zwei_Doener_Kebab.JPG",
+      "author": "Usien",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q20734",
+      "kind": "genel",
+      "matched": "döner",
+      "bytes": 8242,
+      "at": "2026-12-08"
+    },
+    "pirinç pilavı": {
+      "name": "Pirinç Pilavı",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08"
+    },
+    "poğaça": {
+      "name": "Poğaça",
+      "file": "pogaca.webp",
+      "source": "wikimedia",
+      "commons": "File:Peynirli poğaça in Ankara.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Peynirli_po%C4%9Fa%C3%A7a_in_Ankara.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q250170",
+      "kind": "tam",
+      "matched": "poğaça",
+      "bytes": 3642,
+      "at": "2026-12-08"
+    },
+    "poşet beyaz peynir": {
+      "name": "Poşet Beyaz Peynir",
+      "file": "poset-beyaz-peynir.webp",
+      "source": "wikimedia",
+      "commons": "File:Feta Greece 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Feta_Greece_2.jpg",
+      "author": "Dominik Hundhammer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q182760",
+      "kind": "genel",
+      "matched": "beyaz peynir",
+      "bytes": 5590,
+      "at": "2026-12-08"
+    },
+    "püreli tepsi kebabı": {
+      "name": "Püreli Tepsi Kebabı",
+      "file": "pureli-tepsi-kebabi.webp",
+      "source": "wikimedia",
+      "commons": "File:Şanlıurfa tray kebab served with flatbread, ayran and bostana salad.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eanl%C4%B1urfa_tray_kebab_served_with_flatbread,_ayran_and_bostana_salad.jpg",
+      "author": "Kutlusafa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q141434444",
+      "kind": "genel",
+      "matched": "tepsi kebabı",
+      "bytes": 8844,
+      "at": "2026-12-08"
+    },
+    "sade erişte": {
+      "name": "Sade Erişte",
+      "file": "eriste.webp",
+      "source": "wikimedia",
+      "commons": "File:Noodles 2.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Noodles_2.png",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q192874",
+      "kind": "tam",
+      "matched": "erişte",
+      "bytes": 15162,
+      "at": "2026-12-08",
+      "alias": "erişte"
+    },
+    "sade pirinç pilavı": {
+      "name": "Sade Pirinç Pilavı",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "sebze çorbası": {
+      "name": "Sebze Çorbası",
+      "file": "sebze-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tom jued tahoo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tom_jued_tahoo.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "via": "wikidata:Q1501244",
+      "kind": "tam",
+      "matched": "sebze çorbası",
+      "bytes": 5540,
+      "at": "2026-12-08"
+    },
+    "simit": {
+      "name": "Simit",
+      "file": "simit.webp",
+      "source": "wikimedia",
+      "commons": "File:Simit-2x.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Simit-2x.JPG",
+      "author": "Bilinmiyor",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q903997",
+      "kind": "tam",
+      "matched": "simit",
+      "bytes": 9704,
+      "at": "2026-12-08"
+    },
+    "soslu köfte sebze garnitür": {
+      "name": "Soslu Köfte / Sebze Garnitür",
+      "file": "soslu-kofte-sebze-garnitur.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "soslu makarna": {
+      "name": "Soslu Makarna",
+      "file": "makarna.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Red sauce pasta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_sauce_pasta.jpg",
+      "author": "YKanchan07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 7864,
+      "at": "2026-12-08",
+      "alias": "makarna"
+    },
+    "su böreği": {
+      "name": "Su Böreği",
+      "file": "su-boregi.webp",
+      "source": "wikimedia",
+      "commons": "File:Su böreği and tea.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Su_b%C3%B6re%C4%9Fi_and_tea.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6574446",
+      "kind": "tam",
+      "matched": "su böreği",
+      "bytes": 4914,
+      "at": "2026-12-08"
+    },
+    "sütlü irmik tatlısı": {
+      "name": "Sütlü İrmik Tatlısı",
+      "file": "sutlu-irmik-tatlisi.webp",
+      "source": "wikimedia",
+      "commons": "File:Sütlü irmik tatlısı from Turkey.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCtl%C3%BC_irmik_tatl%C4%B1s%C4%B1_from_Turkey.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "sütlü irmik tatlısı",
+      "bytes": 5118,
+      "at": "2026-12-08"
+    },
+    "şehriye çorba": {
+      "name": "Şehriye Çorba",
+      "file": "sehriye-corba.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuklu şehriye çorbası.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "şehriye çorba",
+      "bytes": 4772,
+      "at": "2026-12-08"
+    },
+    "şehriye çorbası": {
+      "name": "Şehriye Çorbası",
+      "file": "sehriye-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuklu şehriye çorbası.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "şehriye çorbası",
+      "bytes": 4772,
+      "at": "2026-12-08"
+    },
+    "şehriye pilavı": {
+      "name": "Şehriye Pilavı",
+      "file": "sehriye-pilavi.webp",
+      "source": "wikimedia",
+      "commons": "File:Cooking şehriye pilavı.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooking_%C5%9Fehriye_pilav%C4%B1.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "şehriye pilavı",
+      "bytes": 5758,
+      "at": "2026-12-08"
+    },
+    "şehriyeli pirinç pilavı": {
+      "name": "Şehriyeli Pirinç Pilavı",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "pirinç pilavı"
+    },
+    "şehriyeli pirinç pilavı turşu": {
+      "name": "Şehriyeli Pirinç Pilavı / Turşu",
+      "file": "pirinc-pilavi.webp",
+      "source": "wikimedia",
+      "kind": "tam",
+      "commons": "File:Pilav (universal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pilav_(universal).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "elle",
+      "bytes": 5124,
+      "at": "2026-12-08",
+      "alias": "şehriyeli pirinç pilavı"
+    },
+    "tahin helvası": {
+      "name": "Tahin Helvası",
+      "file": "tahin-helvasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Uzunköprü tahin helvası 6417.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Uzunk%C3%B6pr%C3%BC_tahin_helvas%C4%B1_6417.jpg",
+      "author": "Dosseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "tahin helvası",
+      "bytes": 2522,
+      "at": "2026-12-08"
+    },
+    "tahin pekmez": {
+      "name": "Tahin Pekmez",
+      "file": "tahin-pekmez.webp",
+      "source": "wikimedia",
+      "commons": "File:Tahin-pekmez.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tahin-pekmez.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q21027728",
+      "kind": "tam",
+      "matched": "tahin pekmez",
+      "bytes": 3932,
+      "at": "2026-12-08"
+    },
+    "tarhana çorbası": {
+      "name": "Tarhana Çorbası",
+      "file": "tarhana-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tarhana çorbası - Ankara.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tarhana_%C3%A7orbas%C4%B1_-_Ankara.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "tarhana çorbası",
+      "bytes": 1854,
+      "at": "2026-12-08"
+    },
+    "tas kebabı": {
+      "name": "Tas Kebabı",
+      "file": "tas-kebabi.webp",
+      "source": "wikimedia",
+      "commons": "File:Tas kebabi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tas_kebabi.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q18671599",
+      "kind": "tam",
+      "matched": "tas kebabı",
+      "bytes": 3802,
+      "at": "2026-12-08"
+    },
+    "tavuklu çökertme kebabı": {
+      "name": "Tavuklu Çökertme Kebabı",
+      "file": "tavuklu-cokertme-kebabi.webp",
+      "source": "wikimedia",
+      "commons": "File:Çökertme kebabı (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6kertme_kebab%C4%B1_(cropped).jpg",
+      "author": "Jwslubbock",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q55638285",
+      "kind": "genel",
+      "matched": "çökertme kebabı",
+      "bytes": 4668,
+      "at": "2026-12-08"
+    },
+    "tepsi köfte": {
+      "name": "Tepsi Köfte",
+      "file": "tepsi-kofte.webp",
+      "source": "wikimedia",
+      "commons": "File:Polpette in umido con piselli.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+      "author": "Myself",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q4831844",
+      "kind": "genel",
+      "matched": "köfte",
+      "bytes": 9790,
+      "at": "2026-12-08"
+    },
+    "tereyağ bal": {
+      "name": "Tereyağ-Bal",
+      "file": "tereyag-bal.webp",
+      "source": "wikimedia",
+      "commons": "File:Butter at the Borough Market.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Butter_at_the_Borough_Market.jpg",
+      "author": "Charles Haynes from Bangalore, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q34172",
+      "kind": "tam",
+      "matched": "tereyağ",
+      "bytes": 5788,
+      "at": "2026-12-08"
+    },
+    "tereyağ reçel": {
+      "name": "Tereyağ-Reçel",
+      "file": "tereyag-recel.webp",
+      "source": "wikimedia",
+      "commons": "File:Butter at the Borough Market.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Butter_at_the_Borough_Market.jpg",
+      "author": "Charles Haynes from Bangalore, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q34172",
+      "kind": "tam",
+      "matched": "tereyağ",
+      "bytes": 5788,
+      "at": "2026-12-08"
+    },
+    "tiramisu": {
+      "name": "Tiramisu",
+      "file": "tiramisu.webp",
+      "source": "wikimedia",
+      "commons": "File:Classic Italian Tiramisu-3 (29989504485).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg",
+      "author": "Sharon Chen from Austin, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "via": "wikidata:Q131582",
+      "kind": "tam",
+      "matched": "tiramisu",
+      "bytes": 8198,
+      "at": "2026-12-08"
+    },
+    "trileçe": {
+      "name": "Trileçe",
+      "file": "trilece.webp",
+      "source": "wikimedia",
+      "commons": "File:Tres leches cake.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tres_leches_cake.jpg",
+      "author": "Bilinmiyor",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "via": "wikidata:Q1579751",
+      "kind": "tam",
+      "matched": "trileçe",
+      "bytes": 6174,
+      "at": "2026-12-08"
+    },
+    "turşu": {
+      "name": "Turşu",
+      "file": "tursu.webp",
+      "source": "wikimedia",
+      "commons": "File:Pickle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pickle.jpg",
+      "author": "Renee Comet (photographer)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "via": "wikidata:Q1503784",
+      "kind": "tam",
+      "matched": "turşu",
+      "bytes": 3742,
+      "at": "2026-12-08"
+    },
+    "yarma çorbası": {
+      "name": "Yarma Çorbası",
+      "file": "yarma-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Yarma - detalle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yarma_-_detalle.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q19840502",
+      "kind": "tam",
+      "matched": "yarma çorbası",
+      "bytes": 2152,
+      "at": "2026-12-08"
+    },
+    "yayla çorba": {
+      "name": "Yayla Çorba",
+      "file": "yayla-corba.webp",
+      "source": "wikimedia",
+      "commons": "File:Yayla çorba (soup) in Ankara.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yayla_%C3%A7orba_(soup)_in_Ankara.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "yayla çorba",
+      "bytes": 1798,
+      "at": "2026-12-08"
+    },
+    "yayla çorbası": {
+      "name": "Yayla Çorbası",
+      "file": "yayla-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Yayla chorba.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yayla_chorba.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q6027777",
+      "kind": "tam",
+      "matched": "yayla çorbası",
+      "bytes": 4280,
+      "at": "2026-12-08"
+    },
+    "yeşil mercimek çorbası": {
+      "name": "Yeşil Mercimek Çorbası",
+      "file": "mercimek-corbasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Linsensuppe mit Tomaten und Kokosmilch 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Linsensuppe_mit_Tomaten_und_Kokosmilch_2.jpg",
+      "author": "Burkhard Mücke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "via": "wikidata:Q1827035",
+      "kind": "tam",
+      "matched": "mercimek çorbası",
+      "bytes": 8298,
+      "at": "2026-12-08",
+      "alias": "mercimek çorbası"
+    },
+    "yoğurt": {
+      "name": "Yoğurt",
+      "file": "yogurt.webp",
+      "source": "wikimedia",
+      "commons": "File:Joghurt.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg",
+      "author": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "via": "wikidata:Q13317",
+      "kind": "tam",
+      "matched": "yoğurt",
+      "bytes": 2190,
+      "at": "2026-12-08"
+    },
+    "zeytinyağlı taze fasulye": {
+      "name": "Zeytinyağlı Taze Fasulye",
+      "file": "zeytinyagli-taze-fasulye.webp",
+      "source": "wikimedia",
+      "commons": "File:Zeytinyağlı fasulye (restaurant).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_fasulye_(restaurant).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q119167297",
+      "kind": "genel",
+      "matched": "taze fasulye",
+      "bytes": 5764,
+      "at": "2026-12-08"
+    }
+  },
+  "missing": {
+    "akdeniz usulü hindi": {
+      "name": "Akdeniz Usulü Hindi",
+      "checked": "2026-12-08"
+    },
+    "akyurt toyga çorba": {
+      "name": "Akyurt Toyga Çorba",
+      "checked": "2026-12-08"
+    },
+    "akyurt tutmaç aşı çorba": {
+      "name": "Akyurt Tutmaç Aşı Çorba",
+      "checked": "2026-12-08"
+    },
+    "alaca çorba": {
+      "name": "Alaca Çorba",
+      "checked": "2026-12-08"
+    },
+    "anadolu çorba": {
+      "name": "Anadolu Çorba",
+      "checked": "2026-12-08"
+    },
+    "ayvalı portakallı kereviz": {
+      "name": "Ayvalı Portakallı Kereviz",
+      "checked": "2026-12-08"
+    },
+    "barbekü soslu tavuk": {
+      "name": "Barbekü Soslu Tavuk",
+      "checked": "2026-12-08"
+    },
+    "beşamel soslu kıymalı karnabahar": {
+      "name": "Beşamel Soslu Kıymalı Karnabahar",
+      "checked": "2026-12-08"
+    },
+    "beşamelli karnabahar": {
+      "name": "Beşamelli Karnabahar",
+      "checked": "2026-12-08"
+    },
+    "beşamelli kebap": {
+      "name": "Beşamelli Kebap",
+      "checked": "2026-12-08"
+    },
+    "beşamelli sebze": {
+      "name": "Beşamelli Sebze",
+      "checked": "2026-12-08"
+    },
+    "beypazarı baklavası kkal": {
+      "name": "Beypazarı Baklavası 420 Kkal)",
+      "checked": "2026-12-08"
+    },
+    "beypazarı tarhana çorba": {
+      "name": "Beypazarı Tarhana Çorba",
+      "checked": "2026-12-08"
+    },
+    "bolu kebabı": {
+      "name": "Bolu Kebabı",
+      "checked": "2026-12-08"
+    },
+    "buğday salata": {
+      "name": "Buğday Salata",
+      "checked": "2026-12-08"
+    },
+    "çerkez çorbası": {
+      "name": "Çerkez Çorbası",
+      "checked": "2026-12-08"
+    },
+    "çikolatalı brownie": {
+      "name": "Çikolatalı Brownie",
+      "checked": "2026-12-08"
+    },
+    "dana köfteli nohut tajin": {
+      "name": "Dana Köfteli Nohut Tajin",
+      "checked": "2026-12-08"
+    },
+    "domates": {
+      "name": "Domates",
+      "checked": "2026-12-08"
+    },
+    "etli kuru fasülye": {
+      "name": "Etli Kuru Fasülye",
+      "checked": "2026-12-08"
+    },
+    "etli nohut": {
+      "name": "Etli Nohut",
+      "checked": "2026-12-08"
+    },
+    "etli taze fasülye": {
+      "name": "Etli Taze Fasülye",
+      "checked": "2026-12-08"
+    },
+    "etli terbiyeli kereviz": {
+      "name": "Etli Terbiyeli Kereviz",
+      "checked": "2026-12-08"
+    },
+    "etli yeşil mercimek": {
+      "name": "Etli Yeşil Mercimek",
+      "checked": "2026-12-08"
+    },
+    "etsiz bezelye": {
+      "name": "Etsiz Bezelye",
+      "checked": "2026-12-08"
+    },
+    "etsiz ıspanak yemeği": {
+      "name": "Etsiz Ispanak Yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz kabak": {
+      "name": "Etsiz Kabak",
+      "checked": "2026-12-08"
+    },
+    "etsiz kabak yemeği": {
+      "name": "Etsiz Kabak Yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz karnabahar": {
+      "name": "Etsiz Karnabahar",
+      "checked": "2026-12-08"
+    },
+    "etsiz kereviz": {
+      "name": "Etsiz Kereviz",
+      "checked": "2026-12-08"
+    },
+    "etsiz kuru fasülye": {
+      "name": "Etsiz Kuru Fasülye",
+      "checked": "2026-12-08"
+    },
+    "etsiz kuru fasülye yemeği": {
+      "name": "Etsiz Kuru Fasülye yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz mantar sote": {
+      "name": "Etsiz Mantar Sote",
+      "checked": "2026-12-08"
+    },
+    "etsiz nohut": {
+      "name": "Etsiz Nohut",
+      "checked": "2026-12-08"
+    },
+    "etsiz nohut yemeği": {
+      "name": "Etsiz Nohut Yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz patates": {
+      "name": "Etsiz Patates",
+      "checked": "2026-12-08"
+    },
+    "etsiz patates yemeği": {
+      "name": "Etsiz Patates yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz pırasa yemeği": {
+      "name": "Etsiz Pırasa Yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz taze fasülye": {
+      "name": "Etsiz Taze Fasülye",
+      "checked": "2026-12-08"
+    },
+    "etsiz taze fasülye yemeği": {
+      "name": "Etsiz Taze Fasülye yemeği",
+      "checked": "2026-12-08"
+    },
+    "etsiz yeşil mercimek": {
+      "name": "Etsiz Yeşil Mercimek",
+      "checked": "2026-12-08"
+    },
+    "fındık ezmesi": {
+      "name": "Fındık Ezmesi",
+      "checked": "2026-12-08"
+    },
+    "fırın tavuk but pat kızartma": {
+      "name": "Fırın Tavuk But/Pat. Kızartma",
+      "checked": "2026-12-08"
+    },
+    "hanımağa çorbası": {
+      "name": "Hanımağa Çorbası",
+      "checked": "2026-12-08"
+    },
+    "haşlanmış yumurta": {
+      "name": "Haşlanmış Yumurta",
+      "checked": "2026-12-08"
+    },
+    "ıspanak çorbası": {
+      "name": "Ispanak Çorbası",
+      "checked": "2026-12-08"
+    },
+    "ıspanak yatağında tavuk": {
+      "name": "Ispanak Yatağında Tavuk",
+      "checked": "2026-12-08"
+    },
+    "ızgara tavuk biftek patates salata": {
+      "name": "Izgara Tavuk Biftek / Patates Salata",
+      "checked": "2026-12-08"
+    },
+    "kabak beğendili tavuk pirzola": {
+      "name": "Kabak Beğendili Tavuk Pirzola",
+      "checked": "2026-12-08"
+    },
+    "kafkas çorbası": {
+      "name": "Kafkas Çorbası",
+      "checked": "2026-12-08"
+    },
+    "kajun baharatlı tavuk ketçap mayonez": {
+      "name": "Kajun Baharatlı Tavuk / Ketçap-Mayonez",
+      "checked": "2026-12-08"
+    },
+    "karnabahar havuç kızartma yoğurt": {
+      "name": "Karnabahar Havuç Kızartma-yoğurt",
+      "checked": "2026-12-08"
+    },
+    "kaşar peynir": {
+      "name": "Kaşar Peynir",
+      "checked": "2026-12-08"
+    },
+    "kemiksiz tavuk pirzola patates garnitür": {
+      "name": "Kemiksiz Tavuk Pirzola / Patates Garnitür",
+      "checked": "2026-12-08"
+    },
+    "kırmızı lahana havuç salatası": {
+      "name": "Kırmızı Lahana Havuç Salatası",
+      "checked": "2026-12-08"
+    },
+    "kırmızı mercimek çorba": {
+      "name": "Kırmızı Mercimek Çorba",
+      "checked": "2026-12-08"
+    },
+    "kış çorbası": {
+      "name": "Kış Çorbası",
+      "checked": "2026-12-08"
+    },
+    "kış salatası": {
+      "name": "Kış Salatası",
+      "checked": "2026-12-08"
+    },
+    "kıymalı ıspanak yoğurt": {
+      "name": "Kıymalı Ispanak-Yoğurt",
+      "checked": "2026-12-08"
+    },
+    "kıymalı karnabahar": {
+      "name": "Kıymalı Karnabahar",
+      "checked": "2026-12-08"
+    },
+    "kıymalı kol böreği": {
+      "name": "Kıymalı Kol Böreği",
+      "checked": "2026-12-08"
+    },
+    "kıymalı pırasa": {
+      "name": "Kıymalı Pırasa",
+      "checked": "2026-12-08"
+    },
+    "kıymalıbezelye": {
+      "name": "KıymalıBezelye",
+      "checked": "2026-12-08"
+    },
+    "körili tavuk patates kızartması": {
+      "name": "Körili Tavuk/ Patates Kızartması",
+      "checked": "2026-12-08"
+    },
+    "köylü çorbası": {
+      "name": "Köylü Çorbası",
+      "checked": "2026-12-08"
+    },
+    "limonlu irmik tatlısı": {
+      "name": "Limonlu İrmik Tatlısı",
+      "checked": "2026-12-08"
+    },
+    "love bombıng": {
+      "name": "Love Bombıng",
+      "checked": "2026-12-08"
+    },
+    "magnolia": {
+      "name": "Magnolia",
+      "checked": "elle-kapali"
+    },
+    "mahluta çorba": {
+      "name": "Mahluta Çorba",
+      "checked": "2026-12-08"
+    },
+    "mantar kavurma": {
+      "name": "Mantar Kavurma",
+      "checked": "2026-12-08"
+    },
+    "mantar sote": {
+      "name": "Mantar Sote",
+      "checked": "2026-12-08"
+    },
+    "menekşe salata": {
+      "name": "Menekşe Salata",
+      "checked": "2026-12-08"
+    },
+    "mitit köfteli bezelye": {
+      "name": "Mitit Köfteli Bezelye",
+      "checked": "2026-12-08"
+    },
+    "nohut salatası": {
+      "name": "Nohut Salatası",
+      "checked": "2026-12-08"
+    },
+    "patates kroket ketçap mayonez": {
+      "name": "Patates Kroket / Ketçap-Mayonez",
+      "checked": "2026-12-08"
+    },
+    "patatesli kol böreği": {
+      "name": "Patatesli Kol Böreği",
+      "checked": "2026-12-08"
+    },
+    "pembe sultan": {
+      "name": "Pembe Sultan",
+      "checked": "2026-12-08"
+    },
+    "peskütan çorbası": {
+      "name": "Peskütan Çorbası",
+      "checked": "2026-12-08"
+    },
+    "pilav üstü et kavurması": {
+      "name": "Pilav üstü Et Kavurması",
+      "checked": "2026-12-08"
+    },
+    "püreli kebap": {
+      "name": "Püreli Kebap",
+      "checked": "2026-12-08"
+    },
+    "püreli tavuk kavurması": {
+      "name": "Püreli Tavuk Kavurması",
+      "checked": "2026-12-08"
+    },
+    "red velvet": {
+      "name": "Red Velvet",
+      "checked": "elle-kapali"
+    },
+    "salata": {
+      "name": "Salata",
+      "checked": "elle-kapali"
+    },
+    "salatalık": {
+      "name": "Salatalık",
+      "checked": "2026-12-08"
+    },
+    "sebze buketi": {
+      "name": "Sebze Buketi",
+      "checked": "2026-12-08"
+    },
+    "sebze çorba": {
+      "name": "Sebze Çorba",
+      "checked": "2026-12-08"
+    },
+    "siyah zeytin": {
+      "name": "Siyah Zeytin",
+      "checked": "2026-12-08"
+    },
+    "soslu biber tava": {
+      "name": "Soslu Biber Tava",
+      "checked": "2026-12-08"
+    },
+    "soslu sebzeli tavuk": {
+      "name": "Soslu Sebzeli Tavuk",
+      "checked": "2026-12-08"
+    },
+    "soslu spagetti": {
+      "name": "Soslu Spagetti",
+      "checked": "2026-12-08"
+    },
+    "sup": {
+      "name": "Sup",
+      "checked": "elle-kapali"
+    },
+    "şafak çorbası": {
+      "name": "Şafak Çorbası",
+      "checked": "2026-12-08"
+    },
+    "şehriyeli güveç": {
+      "name": "Şehriyeli Güveç",
+      "checked": "2026-12-08"
+    },
+    "tabuk baget patates kızartması": {
+      "name": "Tabuk Baget/Patates Kızartması",
+      "checked": "elle-kapali"
+    },
+    "tavuk baget brokoli garnili": {
+      "name": "Tavuk Baget/Brokoli Garnili",
+      "checked": "2026-12-08"
+    },
+    "tavuk baget sebze garn": {
+      "name": "Tavuk Baget -Sebze Garn.",
+      "checked": "2026-12-08"
+    },
+    "tavuk sote": {
+      "name": "Tavuk Sote",
+      "checked": "2026-12-08"
+    },
+    "tavuk şinitzel sebze garnili": {
+      "name": "Tavuk Şinitzel- sebze garnili",
+      "checked": "2026-12-08"
+    },
+    "tavuk taleks": {
+      "name": "Tavuk Taleks",
+      "checked": "2026-12-08"
+    },
+    "tavuklu çökertme kebap": {
+      "name": "Tavuklu Çökertme Kebap",
+      "checked": "2026-12-08"
+    },
+    "üçgen peynir": {
+      "name": "Üçgen Peynir",
+      "checked": "2026-12-08"
+    },
+    "vişneli kup": {
+      "name": "Vişneli Kup",
+      "checked": "2026-12-08"
+    },
+    "yeşil mercimek çorba": {
+      "name": "Yeşil Mercimek Çorba",
+      "checked": "2026-12-08"
+    },
+    "yeşil zeytin": {
+      "name": "Yeşil Zeytin",
+      "checked": "2026-12-08"
+    },
+    "yoğ lu pancar salatası": {
+      "name": "Yoğ.lu Pancar Salatası",
+      "checked": "2026-12-08"
+    },
+    "yoğurtlu kereviz": {
+      "name": "Yoğurtlu Kereviz",
+      "checked": "2026-12-08"
+    },
+    "yoğurtlu pancar": {
+      "name": "Yoğurtlu Pancar",
+      "checked": "2026-12-08"
+    },
+    "yoğurtlu tire köfte": {
+      "name": "Yoğurtlu Tire Köfte",
+      "checked": "elle-kapali"
+    },
+    "zeytinyağlı pırasa": {
+      "name": "Zeytinyağlı Pırasa",
+      "checked": "2026-12-08"
+    }
+  }
+}

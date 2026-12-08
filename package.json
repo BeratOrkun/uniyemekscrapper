@@ -6,5 +6,10 @@
   "scripts": {
     "fetch": "node scripts/fetch-menus.mjs"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
 }

@@ -12,6 +12,8 @@ on:
       - "scripts/**"
       - "src/**"
       - "test/**"
+      - "images/**"
+      - "package*.json"
       - ".github/workflows/update-menus.yml"
 
 permissions:
@@ -32,6 +34,10 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: 22
+          cache: npm
+
+      - name: Bağımlılıklar (görsel işleme için sharp)
+        run: npm ci --no-audit --no-fund
 
       # Ayrıştırıcılar gerçek sayfa örnekleriyle test edilir. Test kırılırsa
       # menü çekilmez ve hiçbir veri dosyası değişmez (bozuk veri yayımlanmaz).
@@ -41,15 +47,21 @@ jobs:
       - name: Menüleri çek
         run: node scripts/fetch-menus.mjs
 
+      # Yeni yemekler için Wikimedia'dan görsel bulunur, repoya kaydedilir.
+      # Görsel adımı hata verse bile menüler yayımlanır.
+      - name: Yemek görselleri
+        continue-on-error: true
+        run: node scripts/fetch-images.mjs
+
       - name: Değişiklik varsa commit'le
         run: |
-          if [ -z "$(git status --porcelain docs/data)" ]; then
+          if [ -z "$(git status --porcelain docs/data docs/img docs/gorseller.html)" ]; then
             echo "Değişiklik yok."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data
+          git add docs/data docs/img docs/gorseller.html
           git commit -m "Yemek listeleri güncellendi"
           # Bu sırada repoya başka bir commit gelmiş olabilir: 3 kez yeniden dene
           for i in 1 2 3; do

@@ -1,5 +1,6 @@
 // Yazmadan önce her veri dosyası bu şemadan geçer; hata varsa dosya YAZILMAZ.
 import { isValidISO } from "./parsers.mjs";
+import { IMAGE_PATH_RE } from "./images.mjs";
 
 export function validateDays(days) {
   const errors = [];
@@ -24,6 +25,9 @@ export function validateDays(days) {
         meal.items.forEach((it, i) => {
           if (typeof it?.name !== "string" || !it.name.trim() || it.name.length > 160) {
             errors.push(`${iso}/${key}[${i}]: geçersiz yemek adı`);
+          }
+          if (it && "image" in it && !IMAGE_PATH_RE.test(String(it.image))) {
+            errors.push(`${iso}/${key}[${i}]: geçersiz görsel yolu`);
           }
         });
     }

@@ -1,0 +1,23 @@
+{
+  "_aciklama": "Yanlış ya da eksik yemek görsellerini buradan düzelt. Anahtar: yemek adı (büyük/küçük harf ve '(50 gr)' gibi ekler önemsiz). {\"file\": \"File:Ad.jpg\"} = bu Wikimedia Commons dosyasını kullan, {\"alias\": \"başka yemek\"} = onun görselini kullan, {\"none\": true} = görsel gösterme (emoji kalır). İş bir sonraki çalıştırmada uygular.",
+
+  "pirinç pilavı": { "file": "File:Pilav (universal).jpg" },
+  "pilav": { "alias": "pirinç pilavı" },
+  "iç pilav": { "alias": "pirinç pilavı" },
+  "melek pilavı": { "alias": "pirinç pilavı" },
+  "makarna": { "file": "File:Red sauce pasta.jpg" },
+  "çay": { "file": "File:Turkish tea glass.jpg" },
+  "kemal paşa tatlısı": { "file": "File:Kemalpaşa.jpg" },
+  "brokoli çorbası": { "file": "File:Cream of broccoli soup.jpg" },
+  "mantar çorbası": { "file": "File:Mushroom Soup 4.jpg" },
+  "kremalı mantar çorbası": { "alias": "mantar çorbası" },
+  "mantar çorba": { "alias": "mantar çorbası" },
+  "kol tepsi böreği": { "file": "File:02016 0471 Börek, Türkische Küche, Krakau 2016.JPG" },
+
+  "salata": { "none": true },
+  "sup": { "none": true },
+  "magnolia": { "none": true },
+  "red velvet": { "none": true },
+  "yoğurtlu tire köfte": { "none": true },
+  "tabuk baget patates kızartması": { "none": true }
+}

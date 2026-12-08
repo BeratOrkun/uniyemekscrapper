@@ -17,6 +17,7 @@ import { parseHacettepe, parseAnkuXlsx, dayHasMenu } from "../src/parsers.mjs";
 import { isZip } from "../src/xlsx.mjs";
 import { parseGaziCsv, parseGaziHtml } from "../src/gazi.mjs";
 import { validateDays } from "../src/validate.mjs";
+import { loadImageIndex, attachImages } from "../src/images.mjs";
 
 const OUT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "docs", "data");
 const DAYS_AHEAD = Math.min(Math.max(Number(process.env.DAYS_AHEAD || 7), 1), 21);
@@ -83,7 +84,12 @@ async function readOld(name) {
   }
 }
 
+// Yemek görselleri (scripts/fetch-images.mjs üretir): yazmadan önce her yemeğe
+// "image" alanı işlenir; böylece karşılaştırma görsellerle birlikte yapılır.
+const imageIndex = await loadImageIndex(path.join(OUT_DIR, ".."));
+
 async function writeIfChanged(name, payload) {
+  attachImages(payload.days, imageIndex);
   const errors = validateDays(payload.days);
   if (errors.length) {
     console.error(`::error::${name} şema doğrulamasından geçmedi, YAZILMADI: ${errors.slice(0, 5).join("; ")}`);

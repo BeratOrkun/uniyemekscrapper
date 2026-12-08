@@ -16,14 +16,16 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tas Kebabı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tas-kebabi.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -37,14 +39,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
@@ -63,7 +67,8 @@
               "name": "Yayla Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yayla-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -91,7 +96,8 @@
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -110,7 +116,8 @@
               "name": "Tarhana Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tarhana-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -124,21 +131,24 @@
               "name": "Etsiz Türlü",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etsiz-turlu.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Şehriyeli Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Trileçe",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/trilece.webp"
             }
           ],
           "text": null
@@ -178,14 +188,16 @@
               "name": "Nohutlu Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -204,7 +216,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -218,21 +231,24 @@
               "name": "Peynirli Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Barbunya Piyazı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/barbunya-piyazi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Sütlü İrmik Tatlısı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sutlu-irmik-tatlisi.webp"
             }
           ],
           "text": null
@@ -272,14 +288,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Baklava",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/baklava.webp"
             }
           ],
           "text": null
@@ -305,7 +323,8 @@
               "name": "Et Tantuni",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/et-tantuni.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -326,7 +345,8 @@
               "name": "Ayran",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -345,7 +365,8 @@
               "name": "Domates Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/domates-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -366,14 +387,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -392,14 +415,16 @@
               "name": "Sebze Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sebze-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "İzmir Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/izmir-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -413,7 +438,8 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -439,7 +465,8 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -460,14 +487,16 @@
               "name": "Peynirli Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Aşure",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/asure.webp"
             }
           ],
           "text": null
@@ -486,7 +515,8 @@
               "name": "Yayla Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yayla-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -507,14 +537,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Tahin Helvası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tahin-helvasi.webp"
             }
           ],
           "text": null
@@ -533,14 +565,16 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tavuklu Çökertme Kebabı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tavuklu-cokertme-kebabi.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -554,14 +588,16 @@
               "name": "Nohutlu Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Kemal Paşa Tatlısı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kemal-pasa-tatlisi.webp"
             }
           ],
           "text": null
@@ -580,7 +616,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -601,14 +638,16 @@
               "name": "Su Böreği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/su-boregi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
@@ -627,7 +666,8 @@
               "name": "Mantar Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mantar-corbasi-2.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -641,7 +681,8 @@
               "name": "Şehriye Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sehriye-pilavi.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -655,7 +696,8 @@
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -674,14 +716,16 @@
               "name": "Brokoli Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/brokoli-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Hasan Paşa Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/hasan-pasa-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -695,7 +739,8 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -721,7 +766,8 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -742,14 +788,16 @@
               "name": "Erişte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/eriste.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -775,14 +823,16 @@
               "name": "Özbek Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ozbek-pilavi.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -796,7 +846,8 @@
               "name": "Kuru Cacık",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kuru-cacik.webp"
             }
           ],
           "text": null
@@ -815,14 +866,16 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Mantar Soslu Sahan Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mantar-soslu-sahan-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -836,14 +889,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Trileçe",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/trilece.webp"
             }
           ],
           "text": null
@@ -862,7 +917,8 @@
               "name": "Şehriye Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sehriye-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -883,14 +939,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -923,7 +981,8 @@
               "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -937,7 +996,8 @@
               "name": "İrmik Helvası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/irmik-helvasi.webp"
             }
           ],
           "text": null
@@ -956,7 +1016,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -984,7 +1045,8 @@
               "name": "Ayran",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -1024,7 +1086,8 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1050,14 +1113,16 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Çiftlik Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ciftlik-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1071,14 +1136,16 @@
               "name": "Soslu makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
@@ -1097,7 +1164,8 @@
               "name": "Mantar Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mantar-corbasi-2.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1125,7 +1193,8 @@
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1144,7 +1213,8 @@
               "name": "Tarhana Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tarhana-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1165,14 +1235,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1191,7 +1263,8 @@
               "name": "Tarhana Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tarhana-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1205,7 +1278,8 @@
               "name": "Şehriye Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sehriye-pilavi.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1219,7 +1293,8 @@
               "name": "Baklava",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/baklava.webp"
             }
           ],
           "text": null
@@ -1238,7 +1313,8 @@
               "name": "Mantar Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mantar-corbasi-2.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1259,14 +1335,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1285,7 +1363,8 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1306,14 +1385,16 @@
               "name": "Fırın Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Keşkül",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/keskul.webp"
             }
           ],
           "text": null
@@ -1332,14 +1413,16 @@
               "name": "Sebze Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sebze-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Dalyan Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/dalyan-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1353,7 +1436,8 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1379,7 +1463,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1400,14 +1485,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
@@ -1426,7 +1513,8 @@
               "name": "Yarma Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yarma-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1447,14 +1535,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Turşu",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tursu.webp"
             }
           ],
           "text": null
@@ -1473,7 +1563,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1494,14 +1585,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1520,7 +1613,8 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1541,14 +1635,16 @@
               "name": "Erişte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/eriste.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Ayran",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -1574,21 +1670,24 @@
               "name": "Mevsim Türlü",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mevsim-turlu.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Türlü",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etsiz-turlu.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Melek Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1614,14 +1713,16 @@
               "name": "Yeşil Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "İzmir Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/izmir-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1635,7 +1736,8 @@
               "name": "Peynirli Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1668,7 +1770,8 @@
               "name": "Tas Kebabı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tas-kebabi.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1682,14 +1785,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Tahin Helvası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tahin-helvasi.webp"
             }
           ],
           "text": null
@@ -1729,7 +1834,8 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1755,14 +1861,16 @@
               "name": "Şehriye Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sehriye-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Bahar Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bahar-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1776,14 +1884,16 @@
               "name": "Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Baklava",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/baklava.webp"
             }
           ],
           "text": null
@@ -1802,14 +1912,16 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Et Tantuni",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/et-tantuni.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1830,7 +1942,8 @@
               "name": "Ayran",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -1849,7 +1962,8 @@
               "name": "Domates Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/domates-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1870,14 +1984,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1896,7 +2012,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1924,7 +2041,8 @@
               "name": "Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
@@ -1943,28 +2061,32 @@
               "name": "Domates Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/domates-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Özbek Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ozbek-pilavi.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Kuru fasülye Piyazı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kuru-fasulye-piyazi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1990,28 +2112,32 @@
               "name": "Tarhana Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tarhana-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tepsi Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Türlü",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etsiz-turlu.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Mercimekli Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2058,14 +2184,16 @@
               "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -2091,7 +2219,8 @@
               "name": "Mercimek Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2112,7 +2241,8 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2145,7 +2275,8 @@
               "name": "Çoban Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/coban-kavurma.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -2159,14 +2290,16 @@
               "name": "Bulgur Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/bulgur-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -2185,14 +2318,16 @@
               "name": "Şehriye Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/sehriye-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Mantar Soslu Sahan Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/mantar-soslu-sahan-kofte.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -2206,7 +2341,8 @@
               "name": "Erişte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/eriste.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2232,7 +2368,8 @@
               "name": "Ezogelin Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/ezogelin-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2253,14 +2390,16 @@
               "name": "Pirinç Pilavı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Aşure",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/asure.webp"
             }
           ],
           "text": null
@@ -2300,14 +2439,16 @@
               "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/makarna.webp"
             },
             {
               "category": "TATLI / YANINDA",
               "name": "Meyve",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
