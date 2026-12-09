@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08T20:28:00.984Z",
+  "updated": "2026-12-09T02:37:52.952Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -1061,6 +1061,21 @@
       "bytes": 5590,
       "at": "2026-12-08"
     },
+    "puf börek": {
+      "name": "Puf Börek",
+      "file": "puf-borek.webp",
+      "source": "wikimedia",
+      "commons": "File:02016 0471 Börek, Türkische Küche, Krakau 2016.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:02016_0471_B%C3%B6rek,_T%C3%BCrkische_K%C3%BCche,_Krakau_2016.JPG",
+      "author": "Silar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q8196212",
+      "kind": "genel",
+      "matched": "börek",
+      "bytes": 10690,
+      "at": "2026-12-09"
+    },
     "püreli tepsi kebabı": {
       "name": "Püreli Tepsi Kebabı",
       "file": "pureli-tepsi-kebabi.webp",
@@ -1546,6 +1561,10 @@
       "name": "Alaca Çorba",
       "checked": "2026-12-08"
     },
+    "alaca çorbası": {
+      "name": "Alaca Çorbası",
+      "checked": "2026-12-09"
+    },
     "anadolu çorba": {
       "name": "Anadolu Çorba",
       "checked": "2026-12-08"
@@ -1629,6 +1648,10 @@
     "etsiz bezelye": {
       "name": "Etsiz Bezelye",
       "checked": "2026-12-08"
+    },
+    "etsiz ıspanak": {
+      "name": "Etsiz Ispanak",
+      "checked": "2026-12-09"
     },
     "etsiz ıspanak yemeği": {
       "name": "Etsiz Ispanak Yemeği",
@@ -1961,6 +1984,10 @@
     "yoğurtlu tire köfte": {
       "name": "Yoğurtlu Tire Köfte",
       "checked": "elle-kapali"
+    },
+    "yumurtalı ıspanak": {
+      "name": "Yumurtalı Ispanak",
+      "checked": "2026-12-09"
     },
     "zeytinyağlı pırasa": {
       "name": "Zeytinyağlı Pırasa",
