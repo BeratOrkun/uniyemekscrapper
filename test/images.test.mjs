@@ -134,5 +134,20 @@ test("categoryKey: mantar kavurma mantara, fındık ezmesi kahvaltılığa", asy
   const { categoryKey: c } = await import("../src/images.mjs");
   assert.equal(c("Mantar Kavurma"), "kategori mantar");
   assert.equal(c("Pilav üstü Et Kavurması"), "kategori et");
-  assert.equal(c("Fındık Ezmesi"), "tereyağ bal");
+  assert.equal(c("Fındık Ezmesi"), "kategori kahvaltı");
+});
+
+test("imageAlt: atıflı görselde atıfsız kategori görseli eklenir", async () => {
+  const { attachImages } = await import("../src/images.mjs");
+  const index = { items: {
+    "keşkül": { file: "keskul.webp", source: "wikimedia", license: "CC BY-SA 4.0" },
+    "kategori tatlı": { file: "kategori-tatli.webp", source: "pixabay" },
+    "ankara tava x": { file: "x.webp", source: "wikimedia", license: "CC BY 3.0" }
+  } };
+  const days = { "2026-12-08": { meals: { ogle: { items: [{ name: "Keşkül" }, { name: "Coleslaw" }] } } } };
+  attachImages(days, index);
+  const [k, c] = days["2026-12-08"].meals.ogle.items;
+  assert.equal(k.imageCredit, true);
+  assert.equal(k.imageAlt, "img/yemek/kategori-tatli.webp");
+  assert.equal("imageAlt" in c, false);
 });

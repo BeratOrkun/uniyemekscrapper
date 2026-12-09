@@ -34,7 +34,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/pogaca.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/pirasali-borek.webp"
             },
             {
               "category": "KAHVALTI",
@@ -82,8 +83,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tereyag-recel.webp",
-              "imageCredit": true
+              "image": "img/yemek/tereyag-bal.webp"
             },
             {
               "category": "KAHVALTI",
@@ -364,8 +364,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tereyag-bal.webp",
-              "imageCredit": true
+              "image": "img/yemek/kategori-kahvalti.webp"
             },
             {
               "category": "KAHVALTI",
@@ -654,8 +653,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tereyag-bal.webp",
-              "imageCredit": true
+              "image": "img/yemek/tereyag-bal.webp"
             },
             {
               "category": "KAHVALTI",
@@ -696,7 +694,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etli-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -745,7 +744,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etli-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -777,7 +777,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etsiz-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "MAKARNA",
@@ -844,7 +845,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/pogaca.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/pirasali-borek.webp"
             },
             {
               "category": "KAHVALTI",
@@ -892,8 +894,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tereyag-recel.webp",
-              "imageCredit": true
+              "image": "img/yemek/tereyag-bal.webp"
             },
             {
               "category": "KAHVALTI",
@@ -1102,7 +1103,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/pogaca.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/pirasali-borek.webp"
             },
             {
               "category": "KAHVALTI",
@@ -1151,7 +1153,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tahin-pekmez.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kahvalti.webp"
             },
             {
               "category": "KAHVALTI",
@@ -1426,7 +1429,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tahin-pekmez.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kahvalti.webp"
             },
             {
               "category": "KAHVALTI",
@@ -1669,8 +1673,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tereyag-bal.webp",
-              "imageCredit": true
+              "image": "img/yemek/tereyag-bal.webp"
             },
             {
               "category": "KAHVALTI",

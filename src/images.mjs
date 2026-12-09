@@ -118,6 +118,11 @@ export function attachImages(days, index) {
         const credit = !!img && needsCredit(entry);
         if (credit && it.imageCredit !== true) { it.imageCredit = true; changed = true; }
         else if (!credit && "imageCredit" in it) { delete it.imageCredit; changed = true; }
+        // Atıf gerektiren görselin yerine (Instagram görseli için) atıfsız kategori görseli
+        const catKey = credit ? categoryKey(it.name) : null;
+        const alt = catKey && index.items[catKey]?.file && !needsCredit(index.items[catKey]) ? `${IMG_DIR_REL}/${index.items[catKey].file}` : null;
+        if (alt && it.imageAlt !== alt) { it.imageAlt = alt; changed = true; }
+        else if (!alt && "imageAlt" in it) { delete it.imageAlt; changed = true; }
       }
     }
   }
@@ -166,8 +171,12 @@ export function pixabayTagMatch(q, tags, name = q) {
 // ---------------------------------------------------------------------------
 export const CATEGORY_RULES = [
   [/corba/, "kategori çorba"],
-  [/salata|piyaz|cacik/, "kategori salata"],
-  [/tatli|baklava|helva|muhallebi|sutlac|puding|\bkek\b|\bkup\b|pasta|brownie|trilece|tiramisu|revani|kadayif|magnolia|red velvet|cheesecake|profiterol|supangle|\bsup\b|pembe sultan|love bomb|irmik|keskul|kazandibi|tulumba/, "kategori tatlı"],
+  [/salata|piyaz|cacik|coleslaw/, "kategori salata"],
+  [/ayran/, "ayran"],
+  [/hosaf|komposto/, "komposto"],
+  [/tantuni|durum|lavas/, "kategori kebap"],
+  [/ankara tava/, "kategori et"],
+  [/tatli|baklava|helva|muhallebi|sutlac|puding|\bkek\b|\bkup\b|pasta|brownie|trilece|tiramisu|revani|kadayif|magnolia|red velvet|cheesecake|profiterol|supangle|\bsup\b|pembe sultan|love bomb|irmik|keskul|kazandibi|tulumba|asure/, "kategori tatlı"],
   [/tavuk|pilic|hindi|baget|kanat|\bbut\b|sinitzel|snitzel|nugget|taleks/, "kategori tavuk"],
   [/kebap|kebabi|kebab|doner|iskender|cokertme/, "kategori kebap"],
   [/kofte/, "tepsi köfte"],
@@ -188,7 +197,7 @@ export const CATEGORY_RULES = [
   [/zeytin/, "siyah zeytin"],
   [/yumurta|omlet|menemen/, "haşlanmış yumurta"],
   [/yogurt/, "yoğurt"],
-  [/ezme|recel|\bbal\b|tereyag|nutella/, "tereyağ bal"],
+  [/ezme|recel|\bbal\b|tereyag|nutella|pekmez|tahin/, "kategori kahvaltı"],
   [/meyve|elma|portakal|mandalina|\bmuz\b|armut|uzum/, "meyve"]
 ];
 

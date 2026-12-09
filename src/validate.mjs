@@ -32,6 +32,9 @@ export function validateDays(days) {
           if (it && "imageCredit" in it && (it.imageCredit !== true || !("image" in it))) {
             errors.push(`${iso}/${key}[${i}]: geçersiz görsel atıf işareti`);
           }
+          if (it && "imageAlt" in it && (!IMAGE_PATH_RE.test(String(it.imageAlt)) || it.imageCredit !== true)) {
+            errors.push(`${iso}/${key}[${i}]: geçersiz yedek görsel`);
+          }
         });
     }
   }

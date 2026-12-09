@@ -26,7 +26,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tas-kebabi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -71,7 +72,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/yayla-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -124,7 +126,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -141,7 +144,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etsiz-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -158,7 +162,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/trilece.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -231,7 +236,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -264,7 +270,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sutlu-irmik-tatlisi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -292,8 +299,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -301,8 +307,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -347,7 +352,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/et-tantuni.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -371,8 +377,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -529,7 +534,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/asure.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -550,7 +556,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/yayla-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -611,7 +618,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tavuklu-cokertme-kebabi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -636,7 +644,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/kemal-pasa-tatlisi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -657,7 +666,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -762,7 +772,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/brokoli-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -778,8 +789,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -900,7 +910,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/kuru-cacik.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -921,7 +932,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -954,7 +966,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/trilece.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -975,7 +988,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sehriye-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1060,7 +1074,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/irmik-helvasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -1081,7 +1096,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1113,8 +1129,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -1291,7 +1306,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1344,7 +1360,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1481,7 +1498,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/keskul.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -1554,7 +1572,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1607,7 +1626,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/yarma-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1615,8 +1635,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1624,8 +1643,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1662,7 +1680,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1746,8 +1765,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -1776,7 +1794,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/mevsim-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1785,7 +1804,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etsiz-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1882,7 +1902,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tas-kebabi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1979,7 +2000,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sehriye-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1995,8 +2017,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2033,7 +2054,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2042,7 +2064,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/et-tantuni.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -2066,8 +2089,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -2140,7 +2162,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2245,7 +2268,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2262,7 +2286,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/etsiz-turlu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2418,7 +2443,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/coban-kavurma.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-et.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -2463,7 +2489,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sehriye-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2516,7 +2543,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2532,8 +2560,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2550,7 +2577,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/asure.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null

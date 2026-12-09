@@ -21,7 +21,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/yayla-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Hamburger / Turşu",
@@ -118,7 +119,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ankara-tava.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-et.webp"
             },
             {
               "name": "Menekşe Salata",
@@ -134,8 +136,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -180,7 +181,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/havuc-tarator.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -224,8 +226,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -270,7 +271,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/coleslaw.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -314,7 +316,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-tatli.webp"
+              "image": "img/yemek/kategori-kebap.webp"
             }
           ],
           "text": null
@@ -379,7 +381,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Soslu Köfte / Sebze Garnitür",
@@ -404,7 +407,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/findikli-keskul.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -425,7 +429,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/domates-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Tavuk Taleks",
@@ -537,8 +542,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -603,7 +607,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sehriye-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "İskender Kebap",
@@ -612,7 +617,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/iskender-kebap.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "name": "Zeytinyağlı Taze Fasulye",
@@ -629,7 +635,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/trilece.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -657,8 +664,7 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp",
-              "imageCredit": true
+              "image": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "name": "Şehriyeli Pirinç Pilavı / Turşu",
@@ -675,7 +681,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/frambuaz-soslu-muhallebi.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -740,7 +747,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/sehriye-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Pideli Köfte",
@@ -785,7 +793,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/ezogelin-corba.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Et Tantuni / Lavaş / Turşu",
@@ -794,7 +803,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/et-tantuni-lavas-tursu.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "name": "Sade Pirinç Pilavı",
@@ -810,8 +820,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/ayran.webp",
-              "imageCredit": true
+              "image": "img/yemek/ayran.webp"
             }
           ],
           "text": null
@@ -900,7 +909,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/coleslaw.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -973,7 +983,8 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/orman-kebap.webp",
-              "imageCredit": true
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "name": "Şehriyeli Pirinç Pilavı",

@@ -30,6 +30,12 @@
   "şehriye çorbası": { "pixabay": false },
   "şehriye çorba": { "pixabay": false },
 
+  "etli kuru fasulye": { "pixabay": 2729708 },
+  "ayran": { "pixabay": 10085570 },
+  "tereyağ bal": { "pixabay": 752145 },
+  "tereyağ reçel": { "alias": "tereyağ bal" },
+
+  "kategori kahvaltı": { "pixabay": 752145 },
   "kategori çorba": { "pixabay": 8021569 },
   "kategori salata": { "pixabay": 791891 },
   "kategori tatlı": { "pixabay": 1850011 },
