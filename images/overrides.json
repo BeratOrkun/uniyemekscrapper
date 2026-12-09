@@ -46,7 +46,7 @@
     "alias": "mercimek çorbası"
   },
   "yeşil mercimek çorba": {
-    "alias": "mercimek çorbası"
+    "alias": "yeşil mercimek çorbası"
   },
   "dana köfteli nohut tajin": {
     "alias": "tepsi köfte"
@@ -179,5 +179,11 @@
   },
   "tahin pekmez": {
     "alias": "kategori kahvaltı"
+  },
+  "mercimek çorbası": {
+    "pixabay": 6196901
+  },
+  "yeşil mercimek çorbası": {
+    "pixabay": 3738547
   }
 }

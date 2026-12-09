@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09T10:16:35.894Z",
+  "updated": "2026-12-09T10:21:39.890Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -944,18 +944,17 @@
     },
     "kırmızı mercimek çorba": {
       "name": "Kırmızı Mercimek Çorba",
-      "file": "mercimek-corbasi-2.webp",
+      "file": "mercimek-corbasi.webp",
       "kind": "tam",
       "source": "pixabay",
-      "page": "https://pixabay.com/tr/photos/mercimek-%C3%A7orbas%C4%B1-lensler-g%C3%BCve%C3%A7-g%C4%B1da-3738547/",
-      "author": "mygraphx",
+      "page": "https://pixabay.com/photos/soup-food-dish-lemon-lentils-pita-6196901/",
+      "author": "ha11ok",
       "license": "Pixabay İçerik Lisansı",
       "licenseUrl": "https://pixabay.com/service/license-summary/",
-      "pixabayId": 3738547,
-      "via": "pixabay-arama",
-      "matched": "mercimek çorbası",
-      "bytes": 7344,
-      "at": "2026-12-08",
+      "pixabayId": 6196901,
+      "via": "elle",
+      "bytes": 4826,
+      "at": "2026-12-09",
       "alias": "mercimek çorbası"
     },
     "kıymalı kol böreği": {
@@ -1140,18 +1139,17 @@
     },
     "mercimek çorbası": {
       "name": "Mercimek Çorbası",
-      "file": "mercimek-corbasi-2.webp",
+      "file": "mercimek-corbasi.webp",
       "kind": "tam",
       "source": "pixabay",
-      "page": "https://pixabay.com/tr/photos/mercimek-%C3%A7orbas%C4%B1-lensler-g%C3%BCve%C3%A7-g%C4%B1da-3738547/",
-      "author": "mygraphx",
+      "page": "https://pixabay.com/photos/soup-food-dish-lemon-lentils-pita-6196901/",
+      "author": "ha11ok",
       "license": "Pixabay İçerik Lisansı",
       "licenseUrl": "https://pixabay.com/service/license-summary/",
-      "pixabayId": 3738547,
-      "via": "pixabay-arama",
-      "matched": "mercimek çorbası",
-      "bytes": 7344,
-      "at": "2026-12-08"
+      "pixabayId": 6196901,
+      "via": "elle",
+      "bytes": 4826,
+      "at": "2026-12-09"
     },
     "mercimekli bulgur pilavı": {
       "name": "Mercimekli Bulgur Pilavı",
@@ -1903,35 +1901,32 @@
     },
     "yeşil mercimek çorba": {
       "name": "Yeşil Mercimek Çorba",
-      "file": "mercimek-corbasi-2.webp",
+      "file": "yesil-mercimek-corbasi.webp",
       "kind": "tam",
       "source": "pixabay",
-      "page": "https://pixabay.com/tr/photos/mercimek-%C3%A7orbas%C4%B1-lensler-g%C3%BCve%C3%A7-g%C4%B1da-3738547/",
+      "page": "https://pixabay.com/photos/lentil-soup-lenses-stew-food-3738547/",
       "author": "mygraphx",
       "license": "Pixabay İçerik Lisansı",
       "licenseUrl": "https://pixabay.com/service/license-summary/",
       "pixabayId": 3738547,
-      "via": "pixabay-arama",
-      "matched": "mercimek çorbası",
+      "via": "elle",
       "bytes": 7344,
-      "at": "2026-12-08",
-      "alias": "mercimek çorbası"
+      "at": "2026-12-09",
+      "alias": "yeşil mercimek çorbası"
     },
     "yeşil mercimek çorbası": {
       "name": "Yeşil Mercimek Çorbası",
-      "file": "mercimek-corbasi-2.webp",
+      "file": "yesil-mercimek-corbasi.webp",
       "kind": "tam",
       "source": "pixabay",
-      "page": "https://pixabay.com/tr/photos/mercimek-%C3%A7orbas%C4%B1-lensler-g%C3%BCve%C3%A7-g%C4%B1da-3738547/",
+      "page": "https://pixabay.com/photos/lentil-soup-lenses-stew-food-3738547/",
       "author": "mygraphx",
       "license": "Pixabay İçerik Lisansı",
       "licenseUrl": "https://pixabay.com/service/license-summary/",
       "pixabayId": 3738547,
-      "via": "pixabay-arama",
-      "matched": "mercimek çorbası",
+      "via": "elle",
       "bytes": 7344,
-      "at": "2026-12-08",
-      "alias": "mercimek çorbası"
+      "at": "2026-12-09"
     },
     "yeşil zeytin": {
       "name": "Yeşil Zeytin",
