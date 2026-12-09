@@ -107,3 +107,32 @@ test("pixabayTagMatch: genel 'yemek/mutfak' etiketi ve çiğ malzeme etiketi", a
   assert.equal(m("kuru fasülye", "kuru fasülye, cannellini fasulyesi, fasulye tohumları, baklagil, hasat, yemek, kurutulmuş, gıda", "Etli Kuru Fasulye"), false);
   assert.equal(m("yeşil mercimek", "mercimek, yeşil mercimek, yemek pişirmek, mutfak, yemekler, gıda, bileşen", "Etsiz Yeşil Mercimek"), false);
 });
+
+test("categoryKey: görseli olmayan yemek adındaki kelimeye göre kategoriye düşer", async () => {
+  const { categoryKey: c, entryFor } = await import("../src/images.mjs");
+  assert.equal(c("Hanımağa Çorbası"), "kategori çorba");
+  assert.equal(c("Etsiz Pırasa Yemeği"), "kategori sebze");
+  assert.equal(c("Kıymalı Karnabahar"), "kategori sebze");
+  assert.equal(c("Ispanak Yatağında Tavuk"), "kategori tavuk");
+  assert.equal(c("Körili Tavuk/ Patates Kızartması"), "kategori tavuk");
+  assert.equal(c("Etli Nohut"), "kategori nohut");
+  assert.equal(c("Etsiz Kuru Fasülye"), "etli kuru fasulye");
+  assert.equal(c("Bolu Kebabı"), "kategori kebap");
+  assert.equal(c("Pilav üstü Et Kavurması"), "kategori et");
+  assert.equal(c("Red Velvet"), "kategori tatlı");
+  assert.equal(c("Yoğ.lu Pancar Salatası"), "kategori salata");
+  assert.equal(c("Mantar Sote"), "kategori mantar");
+  assert.equal(c("Love Bombıng"), "kategori tatlı");
+  // kendi görseli öncelikli
+  const index = { items: { "kategori çorba": { file: "kategori-corba.webp" }, "mercimek çorbası": { file: "m.webp" } } };
+  assert.equal(entryFor(index, "Mercimek Çorbası").file, "m.webp");
+  assert.equal(entryFor(index, "Kafkas Çorbası").file, "kategori-corba.webp");
+  assert.equal(entryFor(index, "Magnolia"), null);
+});
+
+test("categoryKey: mantar kavurma mantara, fındık ezmesi kahvaltılığa", async () => {
+  const { categoryKey: c } = await import("../src/images.mjs");
+  assert.equal(c("Mantar Kavurma"), "kategori mantar");
+  assert.equal(c("Pilav üstü Et Kavurması"), "kategori et");
+  assert.equal(c("Fındık Ezmesi"), "tereyağ bal");
+});

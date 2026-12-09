@@ -33,7 +33,8 @@
               "name": "Etsiz Patates",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-patates.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -130,7 +131,8 @@
               "name": "Bolu Kebabı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -175,21 +177,24 @@
               "name": "Kafkas Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tavuk Baget -Sebze Garn.",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -233,7 +238,8 @@
               "name": "Yoğurtlu Tire Köfte",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tepsi-kofte-2.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -277,21 +283,26 @@
               "name": "Şafak Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Etli Kuru Fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kuru Fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -326,7 +337,8 @@
               "name": "Köylü Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -342,14 +354,16 @@
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Salata",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -385,14 +399,16 @@
               "name": "Kabak Beğendili Tavuk Pirzola",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kabak",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -443,7 +459,8 @@
               "name": "Etsiz Nohut",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -458,7 +475,8 @@
               "name": "Yoğ.lu Pancar Salatası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -485,14 +503,16 @@
               "name": "Kıymalı Karnabahar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Karnabahar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -537,14 +557,16 @@
               "name": "Beşamelli Kebap",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Beşamelli Sebze",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -596,7 +618,8 @@
               "name": "Etsiz Kabak Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -641,14 +664,16 @@
               "name": "Kıymalı Pırasa",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Pırasa Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -691,7 +716,8 @@
               "name": "Şehriyeli Güveç",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -706,7 +732,8 @@
               "name": "Karnabahar Havuç Kızartma-yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -750,7 +777,9 @@
               "name": "Etsiz Kuru Fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -765,7 +794,8 @@
               "name": "Sup",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -792,14 +822,16 @@
               "name": "Kıymalı Ispanak-Yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Ispanak Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -834,7 +866,8 @@
               "name": "Kafkas Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -857,7 +890,8 @@
               "name": "Nohut Salatası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -902,7 +936,8 @@
               "name": "Mantar Sote",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -947,14 +982,16 @@
               "name": "Tavuk Şinitzel- sebze garnili",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kabak yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -989,14 +1026,16 @@
               "name": "Peskütan Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Püreli Kebap",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1011,7 +1050,8 @@
               "name": "Ayvalı Portakallı Kereviz",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1048,7 +1088,8 @@
               "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1092,14 +1133,16 @@
               "name": "Hanımağa Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tavuk Baget -Sebze Garn.",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1122,7 +1165,8 @@
               "name": "Vişneli Kup",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -1157,7 +1201,8 @@
               "name": "Etsiz Kabak yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1200,21 +1245,24 @@
               "name": "Pilav üstü Et Kavurması",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-et.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Nohut Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Zeytinyağlı Pırasa",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1250,14 +1298,16 @@
               "name": "Beşamel Soslu Kıymalı Karnabahar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Beşamelli Karnabahar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1301,7 +1351,8 @@
               "name": "Şehriyeli Güveç",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -1316,7 +1367,8 @@
               "name": "Nohut Salatası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -1351,14 +1403,16 @@
               "name": "Püreli Tavuk Kavurması",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kabak Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1401,14 +1455,16 @@
               "name": "Kıymalı Pırasa",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Pırasa Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1460,7 +1516,8 @@
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1475,7 +1532,8 @@
               "name": "Salata",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -1503,14 +1561,16 @@
               "name": "KıymalıBezelye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1554,14 +1614,18 @@
               "name": "Etli Kuru fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kuru Fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1605,14 +1669,16 @@
               "name": "Kıymalı Ispanak-yoğurt",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1655,14 +1721,16 @@
               "name": "Fırın Tavuk But/Pat. Kızartma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kabak",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1698,7 +1766,8 @@
               "name": "Anadolu Çorba",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1731,7 +1800,8 @@
               "name": "Vişneli Kup",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -1766,7 +1836,8 @@
               "name": "Etsiz Kabak Yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1781,7 +1852,8 @@
               "name": "Salata",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -1800,7 +1872,8 @@
               "name": "Kış Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -1816,7 +1889,8 @@
               "name": "Etsiz Patates",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-patates.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1851,21 +1925,24 @@
               "name": "Hanımağa Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Tavuk Baget/Brokoli Garnili",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1880,7 +1957,8 @@
               "name": "Yoğurtlu Kereviz",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -1916,7 +1994,9 @@
               "name": "Etsiz Kuru fasülye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1969,14 +2049,16 @@
               "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
               "name": "Salata",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2012,14 +2094,16 @@
               "name": "Beşamelli Karnabahar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Beşamelli Sebze",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-guvec.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2063,7 +2147,8 @@
               "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
@@ -2138,7 +2223,8 @@
               "name": "Limonlu İrmik Tatlısı",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -2191,7 +2277,8 @@
               "name": "Salata",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
@@ -2210,21 +2297,24 @@
               "name": "Kafkas Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
               "name": "Körili Tavuk/ Patates Kızartması",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kabak",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2274,14 +2364,16 @@
               "name": "Etli Nohut",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Nohut yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2296,7 +2388,8 @@
               "name": "Yoğurtlu Pancar",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -2332,7 +2425,8 @@
               "name": "Etsiz Patates yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-patates.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2384,7 +2478,8 @@
               "name": "Mantar Sote",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2399,7 +2494,8 @@
               "name": "Sup",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -2427,14 +2523,17 @@
               "name": "Tabuk Baget/Patates Kızartması",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
               "name": "Etsiz Kuru Fasülye yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/etli-kuru-fasulye.webp",
+              "imageCredit": true
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2470,7 +2569,8 @@
               "name": "Peskütan Çorbası",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2485,7 +2585,8 @@
               "name": "Etsiz Taze Fasülye yemeği",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/zeytinyagli-taze-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",

@@ -49,7 +49,8 @@
               "name": "Üçgen Peynir",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/beyaz-peynir.webp"
             },
             {
               "category": "KAHVALTI",
@@ -109,7 +110,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -129,7 +131,8 @@
                   "code": "İ",
                   "description": "Kereviz ve kereviz ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "BÖREK",
@@ -177,7 +180,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -197,7 +201,8 @@
                   "code": "İ",
                   "description": "Kereviz ve kereviz ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "BÖREK",
@@ -245,7 +250,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "VEGAN",
@@ -261,7 +267,8 @@
                   "code": "İ",
                   "description": "Kereviz ve kereviz ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "MAKARNA",
@@ -356,7 +363,9 @@
               "name": "Fındık Ezmesi",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/tereyag-bal.webp",
+              "imageCredit": true
             },
             {
               "category": "KAHVALTI",
@@ -400,7 +409,8 @@
                   "code": "L",
                   "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "PİLAV",
@@ -433,7 +443,8 @@
                   "code": "D",
                   "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -469,7 +480,8 @@
                   "code": "L",
                   "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-tavuk.webp"
             },
             {
               "category": "PİLAV",
@@ -502,7 +514,8 @@
                   "code": "D",
                   "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -521,7 +534,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "PİLAV",
@@ -845,7 +859,8 @@
               "name": "Üçgen Peynir",
               "kcal": null,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/beyaz-peynir.webp"
             },
             {
               "category": "KAHVALTI",
@@ -913,7 +928,8 @@
                   "code": "D",
                   "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -933,7 +949,8 @@
               "name": "Kış Salatası",
               "kcal": 123,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI",
@@ -973,7 +990,8 @@
                   "code": "D",
                   "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -993,7 +1011,8 @@
               "name": "Kış Salatası",
               "kcal": 123,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI",
@@ -1020,14 +1039,16 @@
               "name": "Etsiz Nohut",
               "kcal": 300,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
             },
             {
               "category": "SALATA",
               "name": "Kış Salatası",
               "kcal": 123,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-salata.webp"
             },
             {
               "category": "TATLI",
@@ -1165,7 +1186,8 @@
                   "code": "İ",
                   "description": "Kereviz ve kereviz ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -1177,7 +1199,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/mercimek-corbasi-2.webp"
             },
             {
               "category": "MAKARNA",
@@ -1229,7 +1252,8 @@
                   "code": "İ",
                   "description": "Kereviz ve kereviz ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
@@ -1241,7 +1265,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/mercimek-corbasi-2.webp"
             },
             {
               "category": "MAKARNA",
@@ -1285,7 +1310,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/mercimek-corbasi-2.webp"
             },
             {
               "category": "MAKARNA",
@@ -1460,7 +1486,8 @@
               "name": "Soslu Biber Tava",
               "kcal": 376,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -1512,7 +1539,8 @@
               "name": "Soslu Biber Tava",
               "kcal": 376,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -1544,7 +1572,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "MEYVE",
@@ -1559,7 +1588,8 @@
               "name": "Soslu Biber Tava",
               "kcal": 376,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             }
           ],
           "text": null
@@ -1667,14 +1697,16 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
               "name": "Yumurtalı Ispanak",
               "kcal": 219,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "BÖREK",
@@ -1714,14 +1746,16 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "ANAYEMEK",
               "name": "Yumurtalı Ispanak",
               "kcal": 219,
               "description": null,
-              "allergens": []
+              "allergens": [],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "BÖREK",
@@ -1761,7 +1795,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-corba.webp"
             },
             {
               "category": "VEGAN",
@@ -1773,7 +1808,8 @@
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
-              ]
+              ],
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "MAKARNA",

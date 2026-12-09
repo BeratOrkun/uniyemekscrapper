@@ -109,11 +109,13 @@ export function attachImages(days, index) {
   for (const day of Object.values(days || {})) {
     for (const meal of Object.values(day?.meals || {})) {
       for (const it of meal?.items || []) {
-        const img = imageFor(index, it.name);
+        // Yemeğin kendi görseli yoksa adındaki anahtar kelimeye göre kategori görseli
+        const entry = entryFor(index, it.name);
+        const img = entry ? `${IMG_DIR_REL}/${entry.file}` : null;
         if (img && it.image !== img) { it.image = img; changed = true; }
         else if (!img && "image" in it) { delete it.image; changed = true; }
         // Atıf gerektiren görsel işaretlenir: uygulama Instagram görselinde bunları kullanmaz
-        const credit = !!img && needsCredit(index.items[dishKey(it.name)]);
+        const credit = !!img && needsCredit(entry);
         if (credit && it.imageCredit !== true) { it.imageCredit = true; changed = true; }
         else if (!credit && "imageCredit" in it) { delete it.imageCredit; changed = true; }
       }
@@ -154,4 +156,61 @@ export function pixabayTagMatch(q, tags, name = q) {
   if (COOKED_NAME.test(fname) && (!list.some((t) => !/pisirme/.test(t) && COOKED_TAG.test(t)) || list.some((t) => RAW_TAG.test(t)))) return false;
   if (SAVORY.test(fname) && list.slice(0, 3).some((t) => SWEET.test(t))) return false;
   return true;
+}
+
+// ---------------------------------------------------------------------------
+// Kategori yedeği: yemeğin kendi görseli bulunamadıysa adındaki anahtar
+// kelimeye göre genel bir görsel ("Etsiz Pırasa Yemeği" → sebze yemeği,
+// "Hanımağa Çorbası" → çorba). Sıra önemlidir: ilk eşleşen kural kazanır.
+// Hedef, index'teki bir yemek ya da images/overrides.json'daki "kategori …" kaydı.
+// ---------------------------------------------------------------------------
+export const CATEGORY_RULES = [
+  [/corba/, "kategori çorba"],
+  [/salata|piyaz|cacik/, "kategori salata"],
+  [/tatli|baklava|helva|muhallebi|sutlac|puding|\bkek\b|\bkup\b|pasta|brownie|trilece|tiramisu|revani|kadayif|magnolia|red velvet|cheesecake|profiterol|supangle|\bsup\b|pembe sultan|love bomb|irmik|keskul|kazandibi|tulumba/, "kategori tatlı"],
+  [/tavuk|pilic|hindi|baget|kanat|\bbut\b|sinitzel|snitzel|nugget|taleks/, "kategori tavuk"],
+  [/kebap|kebabi|kebab|doner|iskender|cokertme/, "kategori kebap"],
+  [/kofte/, "tepsi köfte"],
+  [/mantar/, "kategori mantar"],
+  [/kavurma|rosto|biftek|pirzola|haslama|kuzu|dana|et sote|et yemegi|tas kebab/, "kategori et"],
+  [/mercimek/, "mercimek çorbası"],
+  [/kuru fasul/, "etli kuru fasulye"],
+  [/fasul/, "zeytinyağlı taze fasulye"],
+  [/nohut/, "kategori nohut"],
+  [/patates/, "kategori patates"],
+  [/bulgur/, "bulgur pilavı"],
+  [/pilav/, "pirinç pilavı"],
+  [/guvec|besamel/, "kategori güveç"],
+  [/makarna|spagetti|eriste|manti|noodle/, "makarna"],
+  [/borek|pogaca|pide|gozleme/, "pırasalı börek"],
+  [/ispanak|pirasa|kabak|bezelye|karnabahar|karnibahar|kereviz|biber|patlican|turlu|sebze|brokoli|lahana|pancar|bamya|enginar|havuc/, "kategori sebze"],
+  [/peynir/, "beyaz peynir"],
+  [/zeytin/, "siyah zeytin"],
+  [/yumurta|omlet|menemen/, "haşlanmış yumurta"],
+  [/yogurt/, "yoğurt"],
+  [/ezme|recel|\bbal\b|tereyag|nutella/, "tereyağ bal"],
+  [/meyve|elma|portakal|mandalina|\bmuz\b|armut|uzum/, "meyve"]
+];
+
+function foldName(s) {
+  return String(s || "").toLocaleLowerCase("tr")
+    .replace(/ı/g, "i").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ş/g, "s").replace(/ç/g, "c").replace(/ğ/g, "g")
+    .replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+}
+
+// Kural eşleşmesi: önce ana yemek ("Körili Tavuk / Patates…" → "Körili Tavuk"), sonra tam ad
+export function categoryKey(name) {
+  for (const text of [foldName(mainDish(name)), foldName(name)]) {
+    for (const [re, target] of CATEGORY_RULES) if (re.test(text)) return dishKey(target);
+  }
+  return null;
+}
+
+// Yemeğin görsel kaydı: kendi görseli, yoksa kategori görseli
+export function entryFor(index, name) {
+  const own = index?.items?.[dishKey(name)];
+  if (own && own.file) return own;
+  const cat = categoryKey(name);
+  const e = cat && index?.items?.[cat];
+  return e && e.file ? e : null;
 }

@@ -33,7 +33,7 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import sharp from "sharp";
-import { dishKey, slugify, searchVariants, mainDish, loadImageIndex, attachImages, needsCredit, pixabayTagMatch, IMG_DIR_REL } from "../src/images.mjs";
+import { dishKey, slugify, searchVariants, mainDish, loadImageIndex, attachImages, needsCredit, pixabayTagMatch, entryFor, IMG_DIR_REL } from "../src/images.mjs";
 import { validateDays } from "../src/validate.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -495,11 +495,12 @@ for (const f of dataFiles) {
 
 const total = names.size;
 const withImg = [...names.keys()].filter((k) => index.items[k]?.file).length;
-const summaryLine = `Görseller: ${withImg}/${total} yemekte görsel var · yeni ${stats.yeni}, elle ${stats.elle}, bulunamadı ${stats.bulunamadi}, ertelendi ${stats.atlandi}, hata ${stats.hata} · ${touched} menü dosyası güncellendi`;
+const withCat = [...names].filter(([k, n]) => !index.items[k]?.file && entryFor(index, n)).length;
+const summaryLine = `Görseller: ${withImg}/${total} yemekte kendi görseli, ${withCat} yemekte kategori görseli, ${total - withImg - withCat} görselsiz · yeni ${stats.yeni}, elle ${stats.elle}, bulunamadı ${stats.bulunamadi}, ertelendi ${stats.atlandi}, hata ${stats.hata} · ${touched} menü dosyası güncellendi`;
 console.log(log.join("\n"));
 console.log(summaryLine);
 if (process.env.GITHUB_STEP_SUMMARY) {
-  const missingNow = [...names].filter(([k]) => !index.items[k]?.file).map(([, n]) => n);
+  const missingNow = [...names].filter(([k, n]) => !entryFor(index, n)).map(([, n]) => n);
   await appendFile(process.env.GITHUB_STEP_SUMMARY, [
     "### Yemek görselleri", "", summaryLine, "",
     ...(log.length ? ["<details><summary>Ayrıntı</summary>", "", ...log.map((l) => `- ${l}`), "", "</details>", ""] : []),

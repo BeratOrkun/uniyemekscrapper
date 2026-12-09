@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Yanlış ya da eksik yemek görsellerini buradan düzelt. Anahtar: yemek adı (büyük/küçük harf ve '(50 gr)' gibi ekler önemsiz). {\"pixabay\": 123456} = bu Pixabay görselini kullan (sayfa adresindeki numara), {\"pixabay\": false} = Pixabay sonucunu kullanma, {\"file\": \"File:Ad.jpg\"} = Pixabay'de yoksa bu Wikimedia Commons dosyasını kullan, {\"alias\": \"başka yemek\"} = onun görselini kullan, {\"none\": true} = görsel gösterme (emoji kalır). İş bir sonraki çalıştırmada uygular.",
+  "_aciklama": "Yanlış ya da eksik yemek görsellerini buradan düzelt. Anahtar: yemek adı (büyük/küçük harf ve '(50 gr)' gibi ekler önemsiz). {\"pixabay\": 123456} = bu Pixabay görselini kullan (sayfa adresindeki numara), {\"pixabay\": false} = Pixabay sonucunu kullanma, {\"file\": \"File:Ad.jpg\"} = Pixabay'de yoksa bu Wikimedia Commons dosyasını kullan, {\"alias\": \"başka yemek\"} = onun görselini kullan, {\"none\": true} = bu yemek için görsel aranmaz (adındaki kelimeye göre kategori görseli yine gösterilir). \"kategori …\" kayıtları: görseli bulunamayan yemeklerde adındaki kelimeye göre gösterilen genel görseller (kurallar src/images.mjs CATEGORY_RULES). İş bir sonraki çalıştırmada uygular.",
 
   "pirinç pilavı": { "pixabay": 2098037 },
   "pilav": { "alias": "pirinç pilavı" },
@@ -29,6 +29,18 @@
   "irmik helvası": { "pixabay": false },
   "şehriye çorbası": { "pixabay": false },
   "şehriye çorba": { "pixabay": false },
+
+  "kategori çorba": { "pixabay": 8021569 },
+  "kategori salata": { "pixabay": 791891 },
+  "kategori tatlı": { "pixabay": 1850011 },
+  "kategori tavuk": { "pixabay": 4387514 },
+  "kategori kebap": { "pixabay": 1155132 },
+  "kategori et": { "pixabay": 7556613 },
+  "kategori mantar": { "pixabay": 6541140 },
+  "kategori nohut": { "pixabay": 1992656 },
+  "kategori patates": { "pixabay": 2652561 },
+  "kategori güveç": { "pixabay": 3586488 },
+  "kategori sebze": { "pixabay": 8274421 },
 
   "salata": { "none": true },
   "sup": { "none": true },
