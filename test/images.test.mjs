@@ -151,3 +151,13 @@ test("imageAlt: atıflı görselde atıfsız kategori görseli eklenir", async (
   assert.equal(k.imageAlt, "img/yemek/kategori-tatli.webp");
   assert.equal("imageAlt" in c, false);
 });
+
+test("entryFor: ad ipucu vermezse menüdeki türe göre (yalnızca net türler)", async () => {
+  const { entryFor } = await import("../src/images.mjs");
+  const index = { items: { "kategori çorba": { file: "c.webp" }, "kategori tatlı": { file: "t.webp" } } };
+  assert.equal(entryFor(index, "Kat", "ÇORBA").file, "c.webp");
+  assert.equal(entryFor(index, "Kat", "TATLI").file, "t.webp");
+  assert.equal(entryFor(index, "Kat", "TATLI / YANINDA"), null);
+  assert.equal(entryFor(index, "Kat", "ANA YEMEK"), null);
+  assert.equal(entryFor(index, "Kat"), null);
+});

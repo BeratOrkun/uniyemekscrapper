@@ -110,7 +110,7 @@ export function attachImages(days, index) {
     for (const meal of Object.values(day?.meals || {})) {
       for (const it of meal?.items || []) {
         // Yemeğin kendi görseli yoksa adındaki anahtar kelimeye göre kategori görseli
-        const entry = entryFor(index, it.name);
+        const entry = entryFor(index, it.name, it.category);
         const img = entry ? `${IMG_DIR_REL}/${entry.file}` : null;
         if (img && it.image !== img) { it.image = img; changed = true; }
         else if (!img && "image" in it) { delete it.image; changed = true; }
@@ -119,7 +119,7 @@ export function attachImages(days, index) {
         if (credit && it.imageCredit !== true) { it.imageCredit = true; changed = true; }
         else if (!credit && "imageCredit" in it) { delete it.imageCredit; changed = true; }
         // Atıf gerektiren görselin yerine (Instagram görseli için) atıfsız kategori görseli
-        const catKey = credit ? categoryKey(it.name) : null;
+        const catKey = credit ? (categoryKey(it.name) || menuCategoryKey(it.category)) : null;
         const alt = catKey && index.items[catKey]?.file && !needsCredit(index.items[catKey]) ? `${IMG_DIR_REL}/${index.items[catKey].file}` : null;
         if (alt && it.imageAlt !== alt) { it.imageAlt = alt; changed = true; }
         else if (!alt && "imageAlt" in it) { delete it.imageAlt; changed = true; }
@@ -215,11 +215,32 @@ export function categoryKey(name) {
   return null;
 }
 
-// Yemeğin görsel kaydı: kendi görseli, yoksa kategori görseli
-export function entryFor(index, name) {
+// Menüdeki tür alanı (yalnızca anlamı net olanlar). "ANA YEMEK", "YARDIMCI YEMEK",
+// "TATLI / YANINDA" (ayran/meyve de olabilir) gibi belirsiz türlerde görsel tahmin edilmez.
+const MENU_CATEGORY = [
+  [/^corba$/, "kategori çorba"],
+  [/^tatli$/, "kategori tatlı"],
+  [/^salata$/, "kategori salata"],
+  [/^meyve$/, "meyve"],
+  [/^borek$/, "pırasalı börek"],
+  [/^makarna$/, "makarna"],
+  [/^pilav$/, "pirinç pilavı"],
+  [/^(hosaf|komposto)$/, "komposto"],
+  [/^yogurt$/, "yoğurt"]
+];
+export function menuCategoryKey(category) {
+  const c = foldName(category);
+  for (const [re, target] of MENU_CATEGORY) if (re.test(c)) return dishKey(target);
+  return null;
+}
+
+// Yemeğin görsel kaydı: kendi görseli → adındaki kelimeye göre → menüdeki türüne göre
+export function entryFor(index, name, category) {
   const own = index?.items?.[dishKey(name)];
   if (own && own.file) return own;
-  const cat = categoryKey(name);
-  const e = cat && index?.items?.[cat];
-  return e && e.file ? e : null;
+  for (const cat of [categoryKey(name), menuCategoryKey(category)]) {
+    const e = cat && index?.items?.[cat];
+    if (e && e.file) return e;
+  }
+  return null;
 }
