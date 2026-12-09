@@ -98,7 +98,12 @@ export function imageFor(index, name) {
   return e && e.file ? `${IMG_DIR_REL}/${e.file}` : null;
 }
 
-// Menü günlerine "image" alanını ekler/kaldırır. Değişiklik olduysa true döner.
+// Lisansı atıf (yazar/lisans adı) gerektiren görsel mi? Pixabay, CC0 ve kamu malı gerektirmez.
+export function needsCredit(entry) {
+  if (!entry || entry.source !== "wikimedia") return false;
+  return !/^(cc0|public domain|pd\b|pd-)/i.test(String(entry.license || "").trim());
+}
+
 export function attachImages(days, index) {
   let changed = false;
   for (const day of Object.values(days || {})) {
@@ -107,8 +112,46 @@ export function attachImages(days, index) {
         const img = imageFor(index, it.name);
         if (img && it.image !== img) { it.image = img; changed = true; }
         else if (!img && "image" in it) { delete it.image; changed = true; }
+        // Atıf gerektiren görsel işaretlenir: uygulama Instagram görselinde bunları kullanmaz
+        const credit = !!img && needsCredit(index.items[dishKey(it.name)]);
+        if (credit && it.imageCredit !== true) { it.imageCredit = true; changed = true; }
+        else if (!credit && "imageCredit" in it) { delete it.imageCredit; changed = true; }
       }
     }
   }
   return changed;
+}
+
+// ---------------------------------------------------------------------------
+// Pixabay etiket eşleşmesi (sıkı). Pixabay etiketleri ilgili kelimeleri de
+// içerdiği için ("kol" → kol/el fotoğrafı, "köfte" → kayısılı köfte tatlısı,
+// "kuru fasulye" → çiğ fasulye tanesi) gevşek eşleşme yanlış görsel getiriyordu.
+//  • Çok kelimeli ad: ilk 6 etiketten biri adın kendisi olmalı.
+//  • Tek kelimeli ad: ilk 2 etiketten biri olmalı (çoğul eki serbest).
+//  • Pişmiş yemek adı (etli/etsiz/yemeği/zeytinyağlı…): etiketlerde pişmiş yemek
+//    işareti de olmalı (çiğ sebze/bakliyat fotoğrafı elenir).
+//  • Tuzlu yemekte (köfte, çorba, pilav…) ilk etiketler tatlıysa elenir.
+// ---------------------------------------------------------------------------
+const fold = (s) => String(s || "").toLocaleLowerCase("tr")
+  .replace(/ı/g, "i").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ş/g, "s").replace(/ç/g, "c").replace(/ğ/g, "g")
+  .replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+const COOKED_NAME = /\b(etli|etsiz|yemegi|zeytinyagli|kavurma|sote|haslama|guvec|tava|firin|firinda|kiymali)\b/;
+// "yemek", "mutfak" Pixabay'de genel "gıda/mutfak" çevirisi → pişmiş yemek kanıtı sayılmaz
+const COOKED_TAG = /\b(yemegi|pismis|guvec|tencere|corba|corbasi|tabak|plaka|kase|kasesi|aksam yemegi|ogle yemegi|turk mutfagi|sote|kavurma|haslama|firinda|izgara|kizartilmis|sicak yemek)\b/;
+const RAW_TAG = /\b(kurutulmus|kuru taneler|hasat|tohum|tohumlar|tohumlari|cig|bilesen|malzeme|malzemeler|taneler)\b/;
+const SAVORY = /\b(kofte|kofteli|kebap|kebabi|corba|corbasi|pilav|pilavi|borek|boregi|yemegi|tavuk|et|etli|etsiz|sote|kavurma|tava|guvec|dolma|sarma|makarna|manti|pide|doner)\b/;
+const SWEET = /\b(tatli|tatlisi|tatlilar|pasta|kek|kurabiye|dondurma|seker|cikolata|tart|turta)\b/;
+
+export function pixabayTagMatch(q, tags, name = q) {
+  const list = String(tags || "").split(",").map(fold).filter(Boolean);
+  const fq = fold(q);
+  if (!fq || !list.length) return false;
+  const plural = (t) => t === fq || t === `${fq}ler` || t === `${fq}lar`;
+  const ok = fq.includes(" ") ? list.slice(0, 6).some(plural) : list.slice(0, 2).some(plural);
+  if (!ok) return false;
+  const fname = fold(name);
+  // "yemek pişirmek" (pişirme) etiketi çiğ malzeme fotoğraflarında da var → sayılmaz
+  if (COOKED_NAME.test(fname) && (!list.some((t) => !/pisirme/.test(t) && COOKED_TAG.test(t)) || list.some((t) => RAW_TAG.test(t)))) return false;
+  if (SAVORY.test(fname) && list.slice(0, 3).some((t) => SWEET.test(t))) return false;
+  return true;
 }

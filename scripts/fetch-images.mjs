@@ -4,9 +4,18 @@
 //   MAX_NEW=300 node scripts/fetch-images.mjs   ilk doldurma
 //   RETRY_MISSING=1 ...                     bulunamayanları beklemeden yeniden dene
 //
-// Kaynak: Wikimedia (önce Wikidata'daki yemek maddesinin resmi, yoksa Commons
-// dosya araması). Yalnızca serbest lisanslar (CC0, kamu malı, CC BY, CC BY-SA)
-// kabul edilir; yazar ve lisans index.json'a ve docs/gorseller.html'e yazılır.
+// Kaynaklar (sırayla):
+//  1) Pixabay (PIXABAY_KEY varsa) — Pixabay İçerik Lisansı, atıf gerekmez.
+//     API kuralları: görsel Pixabay'den gösterilmez (hotlink yok), bir kez
+//     indirilip repoda saklanır; bulunan/bulunamayan sonuç index.json'da
+//     tutulur (24 saat önbellek kuralını fazlasıyla karşılar); toplu indirme yok,
+//     istekler aralıklı (dakikada 100 sınırının altında).
+//  2) Wikimedia (önce Wikidata'daki yemek maddesinin resmi, yoksa Commons
+//     dosya araması). Yalnızca serbest lisanslar (CC0, kamu malı, CC BY, CC BY-SA);
+//     yazar ve lisans index.json'a ve docs/gorseller.html'e yazılır.
+//
+// Anahtar: ortam değişkeni PIXABAY_KEY ya da repo kökündeki .env (git'e girmez).
+//   REFRESH_PIXABAY=1 → Wikimedia görseli olan yemekleri Pixabay'de yeniden ara
 //
 // Kurallar (Wikimedia kullanım politikası):
 //  • Kimliği belli User-Agent, istekler sıralı ve aralıklı.
@@ -15,7 +24,8 @@
 //  • Bulunamayan yemek 30 gün boyunca yeniden aranmaz.
 //
 // Elle düzeltme: images/overrides.json
-//   { "soslu makarna": { "file": "File:Spaghetti.jpg" },   ← bu dosyayı kullan
+//   { "mercimek çorbası": { "pixabay": 1234567 },        ← bu Pixabay görselini kullan
+//     "soslu makarna": { "file": "File:Spaghetti.jpg" },   ← Pixabay'de yoksa bu Wikimedia dosyası
 //     "meyve":         { "alias": "elma" },                ← başka yemeğin görseli
 //     "coleslaw":      { "none": true } }                  ← görsel gösterme
 import { mkdir, readFile, writeFile, readdir, unlink, appendFile } from "node:fs/promises";
@@ -23,7 +33,7 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import sharp from "sharp";
-import { dishKey, slugify, searchVariants, mainDish, loadImageIndex, attachImages, IMG_DIR_REL } from "../src/images.mjs";
+import { dishKey, slugify, searchVariants, mainDish, loadImageIndex, attachImages, needsCredit, pixabayTagMatch, IMG_DIR_REL } from "../src/images.mjs";
 import { validateDays } from "../src/validate.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -32,28 +42,44 @@ const DATA_DIR = path.join(DOCS, "data");
 const IMG_DIR = path.join(DOCS, IMG_DIR_REL);
 const OVERRIDES = path.join(ROOT, "images", "overrides.json");
 
-const UA = "uniyemekscrapper-images/1.0 (https://github.com/BeratOrkun/uniyemekscrapper; menü görselleri, tek seferlik indirme)";
+// Yalnızca ASCII: Pixabay, User-Agent'ta Türkçe karakter olunca 403 döndürüyor
+const UA = "uniyemekscrapper-images/1.0 (https://github.com/BeratOrkun/uniyemekscrapper; menu gorselleri, tek seferlik indirme)";
 const MAX_NEW = Math.max(0, Number(process.env.MAX_NEW || 40));
 const RETRY_MISSING = process.env.RETRY_MISSING === "1";
+const REFRESH_PIXABAY = process.env.REFRESH_PIXABAY === "1";
 const MISSING_TTL_DAYS = 30;
 const API_GAP_MS = 350;
 const THUMB_W = 500; // Wikimedia'nın standart küçük resim genişliklerinden biri
 const OUT_PX = 192;
 
+const PIXABAY_GAP_MS = 750; // dakikada en fazla ~80 istek (sınır 100)
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function pixabayKey() {
+  if (process.env.PIXABAY_KEY) return process.env.PIXABAY_KEY.trim();
+  try {
+    const env = await readFile(path.join(ROOT, ".env"), "utf8");
+    const m = env.match(/^\s*PIXABAY_KEY\s*=\s*"?([^"\s]+)"?\s*$/m);
+    return m ? m[1] : null;
+  } catch { return null; }
+}
+const PIXABAY_KEY = await pixabayKey();
 const log = [];
 
 /* ------------------------------ HTTP ------------------------------ */
 
-let lastCall = 0;
-async function getJson(url) {
-  const wait = lastCall + API_GAP_MS - Date.now();
+const lastCall = {};
+async function getJson(url, gap = API_GAP_MS) {
+  const host = new URL(url).host;
+  const wait = (lastCall[host] || 0) + gap - Date.now();
   if (wait > 0) await sleep(wait);
-  lastCall = Date.now();
+  lastCall[host] = Date.now();
   for (let i = 1; i <= 3; i++) {
     try {
       const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(20000) });
-      if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
+      if (res.status === 429) { await sleep(20000 * i); throw new Error("HTTP 429"); }
+      if (res.status >= 500) throw new Error(`HTTP ${res.status}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return await res.json();
     } catch (e) {
@@ -145,7 +171,7 @@ async function wikidataImage(q) {
 const GENERIC_BLOCK = new Set(["çorba", "kebap", "tatlı", "kavurma", "sebze", "tava", "mercimek", "patates",
   "pirzola", "kızartma", "baget", "güveç", "spagetti", "salata", "kabak", "sup", "yemek", "et", "tavuk",
   "hindi", "balık", "garnitür", "sos", "kereviz", "karnabahar", "pırasa", "ıspanak", "bezelye", "nohut",
-  "fasulye", "pancar", "biber", "patlıcan", "brokoli", "havuç", "lahana", "mantar", "sote", "tire köfte"]);
+  "fasulye", "fasülye", "pancar", "biber", "patlıcan", "brokoli", "havuç", "lahana", "mantar", "sote", "tire köfte"]);
 
 // Commons dosya araması yalnızca yemek olduğu belli çok kelimeli adlarda yapılır
 // ("Magnolia", "Red Velvet", "Kol" gibi tek/yabancı adlar çiçek, müzik grubu… getiriyordu)
@@ -165,9 +191,73 @@ async function commonsSearch(q) {
     .map((t) => ({ file: t, via: "commons-arama" }));
 }
 
+/* ------------------------------ Pixabay ------------------------------ */
+
+const PIXABAY = "https://pixabay.com/api/";
+
+function pixabayHit(h) {
+  return {
+    source: "pixabay",
+    thumb: h.webformatURL,
+    page: h.pageURL,
+    author: String(h.user || "").slice(0, 80) || "Pixabay",
+    license: "Pixabay İçerik Lisansı",
+    licenseUrl: "https://pixabay.com/service/license-summary/",
+    pixabayId: h.id
+  };
+}
+
+// Etiketleri yemek adıyla sıkı eşleşen en popüler yemek fotoğrafı (bkz. pixabayTagMatch)
+async function pixabaySearch(q, name = q) {
+  if (!PIXABAY_KEY) return null;
+  if (q.length < 3) return null;
+  const params = new URLSearchParams({
+    key: PIXABAY_KEY, q, lang: "tr", image_type: "photo", category: "food",
+    safesearch: "true", per_page: "30", min_width: "500", min_height: "400"
+  });
+  const j = await getJson(`${PIXABAY}?${params}`, PIXABAY_GAP_MS);
+  for (const h of j?.hits || []) {
+    if (pixabayTagMatch(q, h.tags, name)) return { ...pixabayHit(h), via: "pixabay-arama", tags: h.tags };
+  }
+  return null;
+}
+
+async function pixabayById(id) {
+  if (!PIXABAY_KEY) throw new Error("PIXABAY_KEY yok");
+  const j = await getJson(`${PIXABAY}?${new URLSearchParams({ key: PIXABAY_KEY, id: String(id) })}`, PIXABAY_GAP_MS);
+  const h = j?.hits?.[0];
+  if (!h) throw new Error(`Pixabay ${id} bulunamadı`);
+  return { ...pixabayHit(h), via: "elle" };
+}
+
+async function resolvePixabay(name) {
+  if (ovr[dishKey(name)]?.pixabay === false) return null; // elle: Pixabay sonucu uygun değil
+  const variants = searchVariants(mainDish(name));
+  // Hata yukarı iletilir: Pixabay'e ulaşılamadıysa yemek "bulunamadı" sayılmaz, sonra yeniden denenir
+  const full = await pixabaySearch(variants[0].q, name);
+  if (full) return { ...full, kind: "tam", matched: variants[0].q };
+  for (const v of variants.slice(1)) {
+    if (GENERIC_BLOCK.has(v.q)) continue;
+    if (index.items[v.q]?.file && index.items[v.q].source === "pixabay") return { reuse: v.q };
+    const g = await pixabaySearch(v.q, name);
+    if (g) return { ...g, kind: "genel", matched: v.q };
+  }
+  return null;
+}
+
 async function resolve(name) {
   const main = dishKey(mainDish(name));
   if (main !== dishKey(name) && index.items[main]?.file) return { reuse: main };
+  // 1) Pixabay
+  const px = await resolvePixabay(name);
+  if (px) return px;
+  // 2) Elle seçilmiş Wikimedia dosyası
+  const o = ovr[dishKey(name)];
+  if (o?.file) {
+    const info = await fileInfo(o.file).catch(() => null);
+    if (info) return { ...info, source: "wikimedia", via: "elle", kind: o.kind || "tam" };
+  }
+  // 3) Wikimedia otomatik
   const variants = searchVariants(mainDish(name));
   // 1) Tam ad: Wikidata → Commons araması
   const full = variants[0];
@@ -185,7 +275,7 @@ async function resolve(name) {
   }
   for (const c of cands.slice(0, 6)) {
     const info = await fileInfo(c.file).catch(() => null);
-    if (info) return { ...info, via: c.via, kind: c.kind, matched: c.q || full.q };
+    if (info) return { ...info, source: "wikimedia", via: c.via, kind: c.kind, matched: c.q || full.q };
   }
   return null;
 }
@@ -212,7 +302,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<
 
 function creditsHtml(index) {
   const rows = Object.entries(index.items)
-    .filter(([, v]) => v.file && v.source === "wikimedia")
+    .filter(([, v]) => v.file && needsCredit(v))
     .sort(([a], [b]) => a.localeCompare(b, "tr"))
     .map(([k, v]) => `<tr><td><img src="${IMG_DIR_REL}/${esc(v.file)}" alt="" width="48" height="48" loading="lazy"></td>`
       + `<td>${esc(v.name || k)}${v.kind === "genel" ? ' <small>(genel görsel)</small>' : ""}</td>`
@@ -226,8 +316,9 @@ table{border-collapse:collapse;width:100%}td{border-bottom:1px solid #eee;paddin
 img{border-radius:8px;object-fit:cover;display:block}small{color:#888}</style></head><body>
 <h1>Yemek görselleri</h1>
 <p>Menülerdeki görseller <strong>temsilidir</strong>; yemekhanede sunulan tabağın fotoğrafı değildir.
-Görseller <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>'tan serbest lisanslarla alınmış,
-192×192 boyutuna kırpılıp küçültülmüştür. Yazar ve lisans bilgileri aşağıdadır.</p>
+Görsellerin çoğu atıf gerektirmeyen lisanslıdır (Pixabay İçerik Lisansı, CC0). Atıf gerektiren
+görseller <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>'tan serbest lisanslarla alınmış,
+192×192 boyutuna kırpılıp küçültülmüştür; yazar ve lisans bilgileri aşağıdadır.</p>
 <table><tbody>
 ${rows}
 </tbody></table>
@@ -262,13 +353,11 @@ const now = new Date();
 const stats = { yeni: 0, bulunamadi: 0, elle: 0, atlandi: 0, hata: 0 };
 let budget = MAX_NEW;
 
-async function setFromFile(key, name, fileTitle, extra = {}) {
-  const info = await fileInfo(fileTitle);
-  if (!info) throw new Error(`${fileTitle}: dosya yok ya da lisansı uygun değil`);
+async function store(key, name, info) {
   const slug = uniqueSlug(key, index);
   const bytes = await saveImage(info, slug);
-  const { thumb, ...meta } = info;
-  index.items[key] = { name, file: `${slug}.webp`, source: "wikimedia", kind: "tam", ...meta, via: "elle", ...extra, bytes, at: now.toISOString().slice(0, 10) };
+  const { thumb, tags, ...meta } = info;
+  index.items[key] = { name, file: `${slug}.webp`, kind: "tam", ...meta, bytes, at: now.toISOString().slice(0, 10) };
   delete index.missing[key];
 }
 
@@ -286,9 +375,30 @@ for (const [key, o] of Object.entries(ovr)) {
         delete index.missing[key];
         stats.elle++;
       }
-    } else if (o.file && index.items[key]?.commons !== (o.file.startsWith("File:") ? o.file : `File:${o.file}`)) {
-      await setFromFile(key, name, o.file, { kind: o.kind || "tam" });
-      stats.elle++;
+    } else if (o.pixabay) {
+      if (index.items[key]?.pixabayId !== Number(o.pixabay)) {
+        await store(key, name, { ...(await pixabayById(o.pixabay)), kind: o.kind || "tam" });
+        stats.elle++;
+      }
+    } else if (o.file) {
+      // Önce Pixabay denenir; yoksa (ya da anahtar yoksa) elle seçilen Wikimedia dosyası
+      const fileTitle = o.file.startsWith("File:") ? o.file : `File:${o.file}`;
+      const cur = index.items[key];
+      const tryPx = PIXABAY_KEY && (!cur || (REFRESH_PIXABAY && cur.source !== "pixabay"));
+      const px = tryPx ? await resolvePixabay(name) : null;
+      if (px?.reuse) {
+        index.items[key] = { ...index.items[px.reuse], name, alias: px.reuse, kind: "genel" };
+        stats.elle++;
+      } else if (px) {
+        await store(key, name, px);
+        stats.elle++;
+        log.push(`+ ${name} → Pixabay ${px.pixabayId} (${px.kind}, etiketler: ${px.tags})`);
+      } else if (cur?.source !== "pixabay" && cur?.commons !== fileTitle) {
+        const info = await fileInfo(fileTitle);
+        if (!info) throw new Error(`${fileTitle}: dosya yok ya da lisansı uygun değil`);
+        await store(key, name, { ...info, source: "wikimedia", via: "elle", kind: o.kind || "tam" });
+        stats.elle++;
+      }
     }
   } catch (e) {
     stats.hata++;
@@ -298,9 +408,12 @@ for (const [key, o] of Object.entries(ovr)) {
 
 // 2) Yeni yemekler
 for (const [key, name] of names) {
-  if (ovr[key]) continue;
+  const o = ovr[key];
+  if (o && !(o.pixabay === false && !o.file)) continue; // pixabay:false → normal arama (Pixabay atlanır)
+  if (o?.pixabay === false && index.items[key]?.source === "pixabay") delete index.items[key];
   const have = index.items[key];
-  if (have?.file && existsSync(path.join(IMG_DIR, have.file))) continue;
+  const refresh = REFRESH_PIXABAY && PIXABAY_KEY && have?.file && have.source !== "pixabay" && !have.alias && o?.pixabay !== false;
+  if (have?.file && existsSync(path.join(IMG_DIR, have.file)) && !refresh) continue;
   const miss = index.missing[key];
   if (miss && !RETRY_MISSING) {
     const age = (now - new Date(miss.checked)) / 86400000;
@@ -309,6 +422,20 @@ for (const [key, name] of names) {
   if (budget <= 0) { stats.atlandi++; continue; }
   budget--;
   try {
+    if (refresh) {
+      // Mevcut Wikimedia görseli yalnızca Pixabay'de karşılığı varsa değişir
+      const px = await resolvePixabay(name);
+      if (px && !px.reuse) {
+        await store(key, name, px);
+        stats.yeni++;
+        log.push(`↻ ${name} → Pixabay ${px.pixabayId} (${px.kind}, etiketler: ${px.tags})`);
+      } else if (px?.reuse) {
+        index.items[key] = { ...index.items[px.reuse], name, alias: px.reuse, kind: "genel" };
+        stats.yeni++;
+        log.push(`↻ ${name} → ${px.reuse} görseli (genel)`);
+      }
+      continue;
+    }
     const found = await resolve(name);
     if (found?.reuse) {
       index.items[key] = { ...index.items[found.reuse], name, alias: found.reuse, kind: "genel" };
@@ -324,13 +451,11 @@ for (const [key, name] of names) {
       log.push(`· bulunamadı: ${name}`);
       continue;
     }
-    const slug = uniqueSlug(key, index);
-    const bytes = await saveImage(found, slug);
-    const { thumb, ...meta } = found;
-    index.items[key] = { name, file: `${slug}.webp`, source: "wikimedia", ...meta, bytes, at: now.toISOString().slice(0, 10) };
-    delete index.missing[key];
+    await store(key, name, found);
     stats.yeni++;
-    log.push(`+ ${name} → ${found.commons} (${found.kind}${found.kind === "genel" ? `: ${found.matched}` : ""}, ${found.license})`);
+    log.push(found.source === "pixabay"
+      ? `+ ${name} → Pixabay ${found.pixabayId} (${found.kind}${found.kind === "genel" ? `: ${found.matched}` : ""}, etiketler: ${found.tags})`
+      : `+ ${name} → ${found.commons} (${found.kind}${found.kind === "genel" ? `: ${found.matched}` : ""}, ${found.license})`);
   } catch (e) {
     stats.hata++;
     log.push(`⚠️ ${name}: ${e.message}`);

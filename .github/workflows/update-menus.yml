@@ -51,6 +51,8 @@ jobs:
       # Görsel adımı hata verse bile menüler yayımlanır.
       - name: Yemek görselleri
         continue-on-error: true
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: node scripts/fetch-images.mjs
 
       - name: Değişiklik varsa commit'le

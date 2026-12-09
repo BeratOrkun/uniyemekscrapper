@@ -29,6 +29,9 @@ export function validateDays(days) {
           if (it && "image" in it && !IMAGE_PATH_RE.test(String(it.image))) {
             errors.push(`${iso}/${key}[${i}]: geçersiz görsel yolu`);
           }
+          if (it && "imageCredit" in it && (it.imageCredit !== true || !("image" in it))) {
+            errors.push(`${iso}/${key}[${i}]: geçersiz görsel atıf işareti`);
+          }
         });
     }
   }

@@ -54,3 +54,56 @@ test("mainDish: kombinasyonlarda asıl yemek ilk parçadır", async () => {
   assert.equal(mainDish("Tavuk Izgara +Patates Püresi"), "Tavuk Izgara");
   assert.equal(mainDish("Mercimek Çorbası"), "Mercimek Çorbası");
 });
+
+test("imageCredit: yalnızca atıf gerektiren lisansta işaretlenir", async () => {
+  const { attachImages, needsCredit } = await import("../src/images.mjs");
+  const index = { items: {
+    "mercimek çorbası": { file: "mercimek-corbasi.webp", source: "pixabay", license: "Pixabay İçerik Lisansı" },
+    "ayran": { file: "ayran.webp", source: "wikimedia", license: "CC BY-SA 3.0" },
+    "çay": { file: "cay.webp", source: "wikimedia", license: "CC0" }
+  } };
+  assert.equal(needsCredit(index.items.ayran), true);
+  assert.equal(needsCredit(index.items["çay"]), false);
+  assert.equal(needsCredit(index.items["mercimek çorbası"]), false);
+  const days = { "2026-12-08": { meals: { ogle: { items: [
+    { name: "Mercimek Çorbası" }, { name: "Ayran" }, { name: "Çay" }, { name: "Yok" , imageCredit: true }
+  ] } } } };
+  attachImages(days, index);
+  const it = days["2026-12-08"].meals.ogle.items;
+  assert.equal(it[0].imageCredit, undefined);
+  assert.equal(it[1].imageCredit, true);
+  assert.equal(it[2].imageCredit, undefined);
+  assert.equal("imageCredit" in it[3], false);
+  assert.equal("image" in it[3], false);
+});
+
+test("pixabayTagMatch: incelemede yanlış çıkan eşleşmeler elenir", async () => {
+  const { pixabayTagMatch: m } = await import("../src/images.mjs");
+  // doğru
+  assert.equal(m("mercimek çorbası", "mercimek çorbası, lensler, güveç, gıda"), true);
+  assert.equal(m("domates", "çeri domatesler, domates, taze sebze"), true);
+  assert.equal(m("salatalık", "yemek, salatalıklar, salata"), true);
+  assert.equal(m("sütlaç", "sütlaç, tatlı, pirinç"), true);
+  // yanlış
+  assert.equal(m("kol tepsi böreği", "adam, kol, el, kas"), false);
+  assert.equal(m("turşu", "adam, kas, fitness, turşu"), false);
+  assert.equal(m("çay", "çay plantasyonu, yeşil tepeler, peyzaj"), false);
+  assert.equal(m("makarna", "italyan mutfağı, duvar kağıdı 4k, makarna"), false);
+  assert.equal(m("köfte", "kayısılı köfte, kayısılı hamur tatlısı, köfte", "Tepsi Köfte"), false);
+  assert.equal(m("kuru fasulye", "fasulye, kuru fasülye, baklagiller, gıda", "Etli Kuru Fasulye"), false);
+  assert.equal(m("bezelye", "bezelye, sebzeler, yeşil", "Etsiz Bezelye"), false);
+  assert.equal(m("kabak", "balkabağı çorbası, çorba, kabak", "Etsiz Kabak"), false);
+  // pişmiş yemek etiketi varsa kabul
+  assert.equal(m("kuru fasulye", "kuru fasulye, yemek, türk mutfağı", "Etli Kuru Fasulye"), true);
+});
+
+test("pixabayTagMatch: 'yemek pişirmek' etiketi pişmiş yemek sayılmaz", async () => {
+  const { pixabayTagMatch: m } = await import("../src/images.mjs");
+  assert.equal(m("yeşil mercimek", "mercimek, yeşil mercimek, yemek pişirmek, baklagiller", "Etli Yeşil Mercimek"), false);
+});
+
+test("pixabayTagMatch: genel 'yemek/mutfak' etiketi ve çiğ malzeme etiketi", async () => {
+  const { pixabayTagMatch: m } = await import("../src/images.mjs");
+  assert.equal(m("kuru fasülye", "kuru fasülye, cannellini fasulyesi, fasulye tohumları, baklagil, hasat, yemek, kurutulmuş, gıda", "Etli Kuru Fasulye"), false);
+  assert.equal(m("yeşil mercimek", "mercimek, yeşil mercimek, yemek pişirmek, mutfak, yemekler, gıda, bileşen", "Etsiz Yeşil Mercimek"), false);
+});
