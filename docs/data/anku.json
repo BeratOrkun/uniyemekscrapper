@@ -66,7 +66,9 @@
               "category": "ÇORBA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/tarhana-corbasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Ispanak Yatağında Tavuk",
@@ -316,7 +318,7 @@
               "category": "TATLI / YANINDA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-kebap.webp"
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
@@ -344,7 +346,9 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-tavuk.webp"
+              "image": "img/yemek/tavuklu-cokertme-kebabi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tavuk.webp"
             },
             {
               "name": "Ispanaklı Gül Böreği",
@@ -390,7 +394,7 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/soslu-kofte-sebze-garnitur.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "name": "Soslu Spagetti",
@@ -482,7 +486,7 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tepsi-kofte-2.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "name": "Şehriyeli Pirinç Pilavı",
@@ -570,7 +574,7 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/izmir-kofte.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "name": "Sade Pirinç Pilavı",
@@ -656,7 +660,7 @@
               "category": "ÇORBA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/sebze-corbasi.webp"
             },
             {
               "name": "Etli Kuru Fasulye",
@@ -756,7 +760,7 @@
               "category": "ANA YEMEK",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/pideli-kofte.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "name": "Sebze Buketi",
@@ -930,7 +934,9 @@
               "category": "ÇORBA",
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/tarhana-corbasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
             },
             {
               "name": "Etli Nohut",

@@ -174,7 +174,7 @@ export const CATEGORY_RULES = [
   [/salata|piyaz|cacik|coleslaw/, "kategori salata"],
   [/ayran/, "ayran"],
   [/hosaf|komposto/, "komposto"],
-  [/tantuni|durum|lavas/, "kategori kebap"],
+  [/tantuni|\bdurum|\blavas/, "kategori kebap"], // "baklavası" içindeki "lavas" eşleşmesin
   [/ankara tava/, "kategori et"],
   [/tatli|baklava|helva|muhallebi|sutlac|puding|\bkek\b|\bkup\b|pasta|brownie|trilece|tiramisu|revani|kadayif|magnolia|red velvet|cheesecake|profiterol|supangle|\bsup\b|pembe sultan|love bomb|irmik|keskul|kazandibi|tulumba|asure/, "kategori tatlı"],
   [/tavuk|pilic|hindi|baget|kanat|\bbut\b|sinitzel|snitzel|nugget|taleks/, "kategori tavuk"],
@@ -234,10 +234,63 @@ export function menuCategoryKey(category) {
   return null;
 }
 
-// Yemeğin görsel kaydı: kendi görseli → adındaki kelimeye göre → menüdeki türüne göre
+// Yazım farklarını yok sayan anahtar: "Mercimek Çorba" = "Mercimek Çorbası",
+// "Kuru Fasülye" = "Kuru Fasulye", "KıymalıBezelye" = "Kıymalı Bezelye", "Kebabı" = "Kebap"
+export function looseKey(name) {
+  const words = foldName(dishKey(name)).split(" ").filter(Boolean);
+  if (!words.length) return "";
+  let last = words[words.length - 1];
+  if (last.length > 5) last = last.replace(/(si|su)$/, "");
+  if (last.length > 4) last = last.replace(/[iu]$/, "");
+  last = last.replace(/b$/, "p").replace(/g$/, "k");
+  words[words.length - 1] = last;
+  return words.join("");
+}
+
+// index → { gevşek anahtar → kayıt } (kendi fotoğrafımız, sonra atıfsız, sonra diğerleri öncelikli)
+const LOOSE_CACHE = new WeakMap();
+function looseMap(index) {
+  const items = index?.items;
+  if (!items) return new Map();
+  let m = LOOSE_CACHE.get(items);
+  if (m) return m;
+  m = new Map();
+  const rank = (e) => (e.source === "kendi" ? 0 : needsCredit(e) ? 2 : 1) + (e.alias ? 0.5 : 0);
+  for (const [k, e] of Object.entries(items)) {
+    if (!e?.file || k.startsWith("kategori ")) continue;
+    const lk = looseKey(k);
+    const cur = m.get(lk);
+    if (!cur || rank(e) < rank(cur)) m.set(lk, e);
+  }
+  LOOSE_CACHE.set(items, m);
+  return m;
+}
+
+// Adın sonundaki bilinen yemek: "Beypazarı Tarhana Çorba" → "tarhana çorbası", "Fındıklı Keşkül" → "keşkül"
+function suffixMatch(index, name) {
+  const words = foldName(dishKey(name)).split(" ").filter(Boolean);
+  const m = looseMap(index);
+  for (let i = 1; i < words.length; i++) {
+    const e = m.get(looseKey(words.slice(i).join(" ")));
+    if (e) return e;
+  }
+  return null;
+}
+
+// Yemeğin görsel kaydı:
+//  1) kendi fotoğrafımız (images/fotograflar) — yazım farkı olsa da
+//  2) yemeğin kayıtlı görseli
+//  3) aynı yemeğin farklı yazılışının daha önce kaydedilmiş görseli
+//  4) adının sonundaki bilinen yemeğin görseli ("Beypazarı Tarhana Çorbası" → tarhana çorbası)
+//  5) adındaki kelimeye göre kategori, 6) menüdeki türüne göre kategori
 export function entryFor(index, name, category) {
   const own = index?.items?.[dishKey(name)];
+  const loose = looseMap(index).get(looseKey(name));
+  if (loose && loose.source === "kendi") return loose;
   if (own && own.file) return own;
+  if (loose) return loose;
+  const tail = suffixMatch(index, name);
+  if (tail) return tail;
   for (const cat of [categoryKey(name), menuCategoryKey(category)]) {
     const e = cat && index?.items?.[cat];
     if (e && e.file) return e;

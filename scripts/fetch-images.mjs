@@ -29,6 +29,7 @@
 //     "meyve":         { "alias": "elma" },                ← başka yemeğin görseli
 //     "coleslaw":      { "none": true } }                  ← görsel gösterme
 import { mkdir, readFile, writeFile, readdir, unlink, appendFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -41,6 +42,7 @@ const DOCS = path.join(ROOT, "docs");
 const DATA_DIR = path.join(DOCS, "data");
 const IMG_DIR = path.join(DOCS, IMG_DIR_REL);
 const OVERRIDES = path.join(ROOT, "images", "overrides.json");
+const PHOTO_DIR = path.join(ROOT, "images", "fotograflar"); // kendi fotoğraflarımız: "Mercimek Çorbası.jpg"
 
 // Yalnızca ASCII: Pixabay, User-Agent'ta Türkçe karakter olunca 403 döndürüyor
 const UA = "uniyemekscrapper-images/1.0 (https://github.com/BeratOrkun/uniyemekscrapper; menu gorselleri, tek seferlik indirme)";
@@ -168,7 +170,7 @@ async function wikidataImage(q) {
 // Genel (kısaltılmış) eşlemede yanıltıcı sonuç veren baş kelimeler: tüm çorbalara aynı
 // çorba, Bolu kebabına şiş kebap, "kavurma"ya kahve kavurucu, "patates"e çiğ patates…
 // Bunlar için görsel ya tam adla bulunur ya da elle (images/overrides.json) verilir.
-const GENERIC_BLOCK = new Set(["çorba", "kebap", "tatlı", "kavurma", "sebze", "tava", "mercimek", "patates",
+const GENERIC_BLOCK = new Set(["köfte", "çorba", "kebap", "tatlı", "kavurma", "sebze", "tava", "mercimek", "patates",
   "pirzola", "kızartma", "baget", "güveç", "spagetti", "salata", "kabak", "sup", "yemek", "et", "tavuk",
   "hindi", "balık", "garnitür", "sos", "kereviz", "karnabahar", "pırasa", "ıspanak", "bezelye", "nohut",
   "fasulye", "fasülye", "pancar", "biber", "patlıcan", "brokoli", "havuç", "lahana", "mantar", "sote", "tire köfte"]);
@@ -361,8 +363,49 @@ async function store(key, name, info) {
   delete index.missing[key];
 }
 
+// 0) Kendi fotoğraflarımız (images/fotograflar): her şeyden önce gelir
+const photoKeys = new Set();
+const PHOTO_EXT = /\.(jpe?g|png|webp|avif)$/i;
+for (const f of existsSync(PHOTO_DIR) ? (await readdir(PHOTO_DIR)).filter((f) => PHOTO_EXT.test(f)) : []) {
+  const key = dishKey(f.replace(PHOTO_EXT, ""));
+  if (!key) continue;
+  photoKeys.add(key);
+  try {
+    const buf = await readFile(path.join(PHOTO_DIR, f));
+    const hash = createHash("sha1").update(buf).digest("hex").slice(0, 12);
+    const cur = index.items[key];
+    if (cur?.source === "kendi" && cur.hash === hash && existsSync(path.join(IMG_DIR, cur.file))) continue;
+    const out = await sharp(buf).rotate().resize(OUT_PX, OUT_PX, { fit: "cover", position: "attention" })
+      .webp({ quality: 75, effort: 5 }).toBuffer();
+    const slug = uniqueSlug(`${key} foto`, index); // önceki görselin dosyasının üzerine yazılmaz
+    await writeFile(path.join(IMG_DIR, `${slug}.webp`), out);
+    if (cur?.source === "kendi" && cur.file !== `${slug}.webp`) await unlink(path.join(IMG_DIR, cur.file)).catch(() => {});
+    // Önceki (Pixabay/Wikimedia) görsel yedek olarak saklanır; fotoğraf silinirse geri gelir
+    const prev = cur?.source === "kendi" ? cur.prev : (cur?.file ? cur : undefined);
+    index.items[key] = {
+      name: names.get(key) || f.replace(PHOTO_EXT, ""), file: `${slug}.webp`, source: "kendi", kind: "tam", prev,
+      license: "ÖğrenciYemek", via: "fotograflar", photo: f, hash, bytes: out.length, at: now.toISOString().slice(0, 10)
+    };
+    delete index.missing[key];
+    stats.elle++;
+    log.push(`📷 ${f} → ${key}`);
+  } catch (e) {
+    stats.hata++;
+    log.push(`⚠️ fotoğraf işlenemedi (${f}): ${e.message}`);
+  }
+}
+// Klasörden silinen fotoğrafın kaydı kalkar (yemek yeniden aranır)
+for (const [k, v] of Object.entries(index.items)) {
+  if (v.source === "kendi" && !v.alias && !photoKeys.has(k)) {
+    if (v.prev?.file) index.items[k] = v.prev; else delete index.items[k];
+    delete index.missing[k];
+    stats.elle++;
+  }
+}
+
 // 1) Elle düzeltmeler her çalıştırmada uygulanır
 for (const [key, o] of Object.entries(ovr)) {
+  if (photoKeys.has(key)) continue;
   const name = names.get(key) || index.items[key]?.name || key;
   try {
     if (o.none) {
@@ -408,6 +451,7 @@ for (const [key, o] of Object.entries(ovr)) {
 
 // 2) Yeni yemekler
 for (const [key, name] of names) {
+  if (photoKeys.has(key)) continue;
   const o = ovr[key];
   if (o && !(o.pixabay === false && !o.file)) continue; // pixabay:false → normal arama (Pixabay atlanır)
   if (o?.pixabay === false && index.items[key]?.source === "pixabay") delete index.items[key];
@@ -468,7 +512,7 @@ for (const [k, v] of Object.entries(index.items)) {
 }
 
 // Kayıtsız (artık kullanılmayan) dosyaları temizle
-const used = new Set(Object.values(index.items).map((v) => v.file));
+const used = new Set(Object.values(index.items).flatMap((v) => [v.file, v.prev?.file]).filter(Boolean));
 for (const f of await readdir(IMG_DIR)) {
   if (f.endsWith(".webp") && !used.has(f)) await unlink(path.join(IMG_DIR, f)).catch(() => {});
 }

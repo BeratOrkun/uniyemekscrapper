@@ -943,7 +943,7 @@
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/tepsi-kofte-2.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "category": "SALATA",
@@ -1005,7 +1005,7 @@
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/tepsi-kofte-2.webp"
+              "image": "img/yemek/tepsi-kofte.webp"
             },
             {
               "category": "SALATA",
@@ -1152,9 +1152,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tahin-pekmez.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-kahvalti.webp"
+              "image": "img/yemek/kategori-kahvalti.webp"
             },
             {
               "category": "KAHVALTI",
@@ -1428,9 +1426,7 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/tahin-pekmez.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-kahvalti.webp"
+              "image": "img/yemek/kategori-kahvalti.webp"
             },
             {
               "category": "KAHVALTI",

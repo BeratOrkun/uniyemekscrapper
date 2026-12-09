@@ -161,3 +161,23 @@ test("entryFor: ad ipucu vermezse menüdeki türe göre (yalnızca net türler)"
   assert.equal(entryFor(index, "Kat", "ANA YEMEK"), null);
   assert.equal(entryFor(index, "Kat"), null);
 });
+
+test("looseKey ve entryFor: yazım farkında önceki görsel, kendi fotoğrafı önce", async () => {
+  const { looseKey: l, entryFor } = await import("../src/images.mjs");
+  assert.equal(l("Mercimek Çorba"), l("Mercimek Çorbası"));
+  assert.equal(l("Etli Kuru fasülye"), l("Etli Kuru Fasulye"));
+  assert.equal(l("KıymalıBezelye"), l("Kıymalı Bezelye"));
+  assert.equal(l("Bolu Kebabı"), l("Bolu Kebap"));
+  assert.notEqual(l("Mercimek Çorbası"), l("Ezogelin Çorbası"));
+  const index = { items: {
+    "mercimek çorbası": { file: "m.webp", source: "pixabay" },
+    "mercimek çorba": { file: "m.webp", source: "pixabay", alias: "mercimek çorbası" },
+    "domates çorbası": { file: "d.webp", source: "pixabay" },
+    "kategori çorba": { file: "c.webp", source: "pixabay" }
+  } };
+  assert.equal(entryFor(index, "Domates Çorba").file, "d.webp");          // önceki görsel
+  assert.equal(entryFor(index, "Hanımağa Çorbası").file, "c.webp");       // kategori
+  index.items["mercimek corbasi foto"] = undefined;
+  const idx2 = { items: { ...index.items, "mercimek çorbası": { file: "k.webp", source: "kendi" } } };
+  assert.equal(entryFor(idx2, "Mercimek Çorba").file, "k.webp");          // kendi fotoğrafı yazım farkında da
+});

@@ -1,57 +1,183 @@
 {
   "_aciklama": "Yanlış ya da eksik yemek görsellerini buradan düzelt. Anahtar: yemek adı (büyük/küçük harf ve '(50 gr)' gibi ekler önemsiz). {\"pixabay\": 123456} = bu Pixabay görselini kullan (sayfa adresindeki numara), {\"pixabay\": false} = Pixabay sonucunu kullanma, {\"file\": \"File:Ad.jpg\"} = Pixabay'de yoksa bu Wikimedia Commons dosyasını kullan, {\"alias\": \"başka yemek\"} = onun görselini kullan, {\"none\": true} = bu yemek için görsel aranmaz (adındaki kelimeye göre kategori görseli yine gösterilir). \"kategori …\" kayıtları: görseli bulunamayan yemeklerde adındaki kelimeye göre gösterilen genel görseller (kurallar src/images.mjs CATEGORY_RULES). İş bir sonraki çalıştırmada uygular.",
-
-  "pirinç pilavı": { "pixabay": 2098037 },
-  "pilav": { "alias": "pirinç pilavı" },
-  "iç pilav": { "alias": "pirinç pilavı" },
-  "melek pilavı": { "alias": "pirinç pilavı" },
-  "makarna": { "pixabay": 1987454 },
-  "soslu spagetti": { "alias": "makarna" },
-  "çay": { "pixabay": 1284366 },
-  "beyaz peynir": { "pixabay": 7825564 },
-  "poşet beyaz peynir": { "alias": "beyaz peynir" },
-  "kaşar peynir": { "pixabay": 650029 },
-  "zeytinyağlı taze fasulye": { "pixabay": 8274421 },
-  "etli taze fasülye": { "alias": "zeytinyağlı taze fasulye" },
-  "etsiz taze fasülye": { "alias": "zeytinyağlı taze fasulye" },
-  "kol tepsi böreği": { "pixabay": 1379215 },
-  "kırmızı mercimek çorba": { "alias": "mercimek çorbası" },
-  "yeşil mercimek çorba": { "alias": "mercimek çorbası" },
-  "dana köfteli nohut tajin": { "alias": "tepsi köfte" },
-
-  "kemal paşa tatlısı": { "file": "File:Kemalpaşa.jpg" },
-  "brokoli çorbası": { "file": "File:Cream of broccoli soup.jpg" },
-  "mantar çorbası": { "file": "File:Mushroom Soup 4.jpg" },
-  "kremalı mantar çorbası": { "alias": "mantar çorbası" },
-  "mantar çorba": { "alias": "mantar çorbası" },
-
-  "üçgen peynir": { "pixabay": false },
-  "irmik helvası": { "pixabay": false },
-  "şehriye çorbası": { "pixabay": false },
-  "şehriye çorba": { "pixabay": false },
-
-  "etli kuru fasulye": { "pixabay": 2729708 },
-  "ayran": { "pixabay": 10085570 },
-  "tereyağ bal": { "pixabay": 752145 },
-  "tereyağ reçel": { "alias": "tereyağ bal" },
-
-  "kategori kahvaltı": { "pixabay": 752145 },
-  "kategori çorba": { "pixabay": 8021569 },
-  "kategori salata": { "pixabay": 791891 },
-  "kategori tatlı": { "pixabay": 1850011 },
-  "kategori tavuk": { "pixabay": 4387514 },
-  "kategori kebap": { "pixabay": 1155132 },
-  "kategori et": { "pixabay": 7556613 },
-  "kategori mantar": { "pixabay": 6541140 },
-  "kategori nohut": { "pixabay": 1992656 },
-  "kategori patates": { "pixabay": 2652561 },
-  "kategori güveç": { "pixabay": 3586488 },
-  "kategori sebze": { "pixabay": 8274421 },
-
-  "salata": { "none": true },
-  "sup": { "none": true },
-  "magnolia": { "none": true },
-  "red velvet": { "none": true },
-  "yoğurtlu tire köfte": { "none": true },
-  "tabuk baget patates kızartması": { "none": true }
+  "pirinç pilavı": {
+    "pixabay": 2098037
+  },
+  "pilav": {
+    "alias": "pirinç pilavı"
+  },
+  "iç pilav": {
+    "alias": "pirinç pilavı"
+  },
+  "melek pilavı": {
+    "alias": "pirinç pilavı"
+  },
+  "makarna": {
+    "pixabay": 1987454
+  },
+  "soslu spagetti": {
+    "alias": "makarna"
+  },
+  "çay": {
+    "pixabay": 1284366
+  },
+  "beyaz peynir": {
+    "pixabay": 7825564
+  },
+  "poşet beyaz peynir": {
+    "alias": "beyaz peynir"
+  },
+  "kaşar peynir": {
+    "pixabay": 650029
+  },
+  "zeytinyağlı taze fasulye": {
+    "pixabay": 8274421
+  },
+  "etli taze fasülye": {
+    "alias": "zeytinyağlı taze fasulye"
+  },
+  "etsiz taze fasülye": {
+    "alias": "zeytinyağlı taze fasulye"
+  },
+  "kol tepsi böreği": {
+    "pixabay": 1379215
+  },
+  "kırmızı mercimek çorba": {
+    "alias": "mercimek çorbası"
+  },
+  "yeşil mercimek çorba": {
+    "alias": "mercimek çorbası"
+  },
+  "dana köfteli nohut tajin": {
+    "alias": "tepsi köfte"
+  },
+  "kemal paşa tatlısı": {
+    "file": "File:Kemalpaşa.jpg"
+  },
+  "brokoli çorbası": {
+    "file": "File:Cream of broccoli soup.jpg"
+  },
+  "mantar çorbası": {
+    "file": "File:Mushroom Soup 4.jpg"
+  },
+  "kremalı mantar çorbası": {
+    "alias": "mantar çorbası"
+  },
+  "mantar çorba": {
+    "alias": "mantar çorbası"
+  },
+  "üçgen peynir": {
+    "pixabay": false
+  },
+  "irmik helvası": {
+    "pixabay": false
+  },
+  "şehriye çorbası": {
+    "pixabay": false
+  },
+  "şehriye çorba": {
+    "pixabay": false
+  },
+  "etli kuru fasulye": {
+    "pixabay": 2729708
+  },
+  "ayran": {
+    "pixabay": 10085570
+  },
+  "tereyağ bal": {
+    "pixabay": 752145
+  },
+  "tereyağ reçel": {
+    "alias": "tereyağ bal"
+  },
+  "kategori kahvaltı": {
+    "pixabay": 752145
+  },
+  "kategori çorba": {
+    "pixabay": 8021569
+  },
+  "kategori salata": {
+    "pixabay": 791891
+  },
+  "kategori tatlı": {
+    "pixabay": 1850011
+  },
+  "kategori tavuk": {
+    "pixabay": 1001754
+  },
+  "kategori kebap": {
+    "pixabay": 1155132
+  },
+  "kategori et": {
+    "pixabay": 7556613
+  },
+  "kategori mantar": {
+    "pixabay": 6541140
+  },
+  "kategori nohut": {
+    "pixabay": 1992656
+  },
+  "kategori patates": {
+    "pixabay": 2652561
+  },
+  "kategori güveç": {
+    "pixabay": 3586488
+  },
+  "kategori sebze": {
+    "pixabay": 8274421
+  },
+  "salata": {
+    "none": true
+  },
+  "sup": {
+    "none": true
+  },
+  "magnolia": {
+    "none": true
+  },
+  "red velvet": {
+    "none": true
+  },
+  "yoğurtlu tire köfte": {
+    "none": true
+  },
+  "tabuk baget patates kızartması": {
+    "none": true
+  },
+  "tepsi köfte": {
+    "pixabay": 1351068
+  },
+  "bahar köfte": {
+    "alias": "tepsi köfte"
+  },
+  "çiftlik köfte": {
+    "alias": "tepsi köfte"
+  },
+  "hasan paşa köfte": {
+    "alias": "tepsi köfte"
+  },
+  "izmir köfte": {
+    "alias": "tepsi köfte"
+  },
+  "mantar soslu sahan köfte": {
+    "alias": "tepsi köfte"
+  },
+  "pideli köfte": {
+    "alias": "tepsi köfte"
+  },
+  "soslu köfte sebze garnitür": {
+    "alias": "tepsi köfte"
+  },
+  "turşu": {
+    "pixabay": 1799731
+  },
+  "domates çorbası": {
+    "pixabay": 622737
+  },
+  "yeşil zeytin": {
+    "pixabay": 2431689
+  },
+  "tahin pekmez": {
+    "alias": "kategori kahvaltı"
+  }
 }
