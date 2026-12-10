@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09T10:21:39.890Z",
+  "updated": "2026-12-10T06:53:25.954Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -581,6 +581,21 @@
       "bytes": 5980,
       "at": "2026-12-08"
     },
+    "hindi fileto": {
+      "name": "Hindi Fileto",
+      "file": "hindi-fileto.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/bal%C4%B1k-fileto-sebzeler-k%C4%B1rm%C4%B1z%C4%B1-bal%C4%B1k-8031138/",
+      "author": "eatde",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 8031138,
+      "via": "pixabay-arama",
+      "matched": "fileto",
+      "bytes": 11228,
+      "at": "2026-12-10"
+    },
     "hoşaf": {
       "name": "Hoşaf",
       "file": "hosaf.webp",
@@ -956,6 +971,21 @@
       "bytes": 4826,
       "at": "2026-12-09",
       "alias": "mercimek çorbası"
+    },
+    "kısır": {
+      "name": "Kısır",
+      "file": "kisir.webp",
+      "kind": "tam",
+      "commons": "File:Kisir.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kisir.jpg",
+      "author": "Noumenon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q1049425",
+      "matched": "kısır",
+      "bytes": 5924,
+      "at": "2026-12-10"
     },
     "kıymalı kol böreği": {
       "name": "Kıymalı Kol Böreği",
@@ -1602,6 +1632,21 @@
       "bytes": 3704,
       "at": "2026-12-08"
     },
+    "supangle": {
+      "name": "Supangle",
+      "file": "supangle.webp",
+      "kind": "tam",
+      "commons": "File:Supangle 2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Supangle_2.jpg",
+      "author": "Lemon tart",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "wikimedia",
+      "via": "wikidata:Q19612571",
+      "matched": "supangle",
+      "bytes": 4346,
+      "at": "2026-12-10"
+    },
     "sütlü irmik tatlısı": {
       "name": "Sütlü İrmik Tatlısı",
       "file": "sutlu-irmik-tatlisi.webp",
@@ -2117,6 +2162,10 @@
       "name": "Etsiz Patates yemeği",
       "checked": "2026-12-08"
     },
+    "etsiz pırasa": {
+      "name": "Etsiz Pırasa",
+      "checked": "2026-12-10"
+    },
     "etsiz pırasa yemeği": {
       "name": "Etsiz Pırasa Yemeği",
       "checked": "2026-12-08"
@@ -2136,6 +2185,10 @@
     "fırın tavuk but pat kızartma": {
       "name": "Fırın Tavuk But/Pat. Kızartma",
       "checked": "2026-12-08"
+    },
+    "gemici çorba": {
+      "name": "Gemici Çorba",
+      "checked": "2026-12-10"
     },
     "hanımağa çorbası": {
       "name": "Hanımağa Çorbası",
@@ -2233,6 +2286,10 @@
       "name": "Nohut Salatası",
       "checked": "2026-12-08"
     },
+    "patates kavurma": {
+      "name": "Patates Kavurma",
+      "checked": "2026-12-10"
+    },
     "pembe sultan": {
       "name": "Pembe Sultan",
       "checked": "2026-12-08"
@@ -2292,6 +2349,10 @@
     "tabuk baget patates kızartması": {
       "name": "Tabuk Baget/Patates Kızartması",
       "checked": "elle-kapali"
+    },
+    "tavuk baget": {
+      "name": "Tavuk Baget",
+      "checked": "2026-12-10"
     },
     "tavuk baget brokoli garnili": {
       "name": "Tavuk Baget/Brokoli Garnili",
