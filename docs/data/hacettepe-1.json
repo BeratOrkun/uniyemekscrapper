@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-11T00:10:32.170Z",
+  "updated": "2026-12-11T15:05:00.964Z",
   "location": {
     "id": 1,
     "name": "Beytepe"
@@ -1365,7 +1365,7 @@
         },
         "ogle": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1533,
+          "totalKcal": 1548,
           "items": [
             {
               "category": "ÇORBA",
@@ -1397,13 +1397,17 @@
               "image": "img/yemek/kategori-tavuk.webp"
             },
             {
-              "category": "KISIR",
-              "name": "Kısır",
-              "kcal": 278,
+              "category": "PİLAV",
+              "name": "Bulgur Pilavı",
+              "kcal": 293,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/kisir.webp",
-              "imageCredit": true
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/bulgur-pilavi-2.webp"
             },
             {
               "category": "TATLI",
@@ -1423,7 +1427,7 @@
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 1533,
+          "totalKcal": 1548,
           "items": [
             {
               "category": "ÇORBA",
@@ -1455,13 +1459,17 @@
               "image": "img/yemek/kategori-tavuk.webp"
             },
             {
-              "category": "KISIR",
-              "name": "Kısır",
-              "kcal": 278,
+              "category": "PİLAV",
+              "name": "Bulgur Pilavı",
+              "kcal": 293,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/kisir.webp",
-              "imageCredit": true
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/bulgur-pilavi-2.webp"
             },
             {
               "category": "TATLI",
@@ -1481,7 +1489,7 @@
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 820,
+          "totalKcal": 695,
           "items": [
             {
               "category": "VEGAN",
@@ -1497,21 +1505,30 @@
               "image": "img/yemek/kategori-sebze.webp"
             },
             {
-              "category": "ZEYTİNYAĞLI",
-              "name": "Patates Kavurma",
-              "kcal": 160,
+              "category": "PİLAV",
+              "name": "Bulgur Pilavı",
+              "kcal": 293,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-et.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/bulgur-pilavi-2.webp"
             },
             {
-              "category": "KISIR",
-              "name": "Kısır",
-              "kcal": 278,
+              "category": "SALATA",
+              "name": "Turşu",
+              "kcal": 20,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/kisir.webp",
-              "imageCredit": true
+              "allergens": [
+                {
+                  "code": "L",
+                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
+                }
+              ],
+              "image": "img/yemek/tursu.webp"
             },
             {
               "category": "MEYVE",
@@ -1614,12 +1631,12 @@
         },
         "ogle": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1109,
+          "totalKcal": 1451,
           "items": [
             {
               "category": "ÇORBA",
-              "name": "Tarhana Çorbası",
-              "kcal": 208,
+              "name": "Mercimek Çorbası",
+              "kcal": 230,
               "description": null,
               "allergens": [
                 {
@@ -1627,50 +1644,67 @@
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANAYEMEK",
-              "name": "Etli Nohut",
-              "kcal": 428,
-              "description": null,
+              "name": "Dana Tandır",
+              "kcal": 510,
+              "description": "pilav garni",
               "allergens": [
                 {
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/kategori-nohut.webp"
+              "image": "img/yemek/dana-tandir.webp"
             },
             {
-              "category": "PİLAV",
-              "name": "Pirinç Pilavı",
-              "kcal": 343,
+              "category": "SALATA",
+              "name": "Kırmızı Lahana Havuç Salatası",
+              "kcal": 184,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
+              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "TATLI",
+              "name": "Revani",
+              "kcal": 527,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                },
+                {
+                  "code": "C",
+                  "description": "Yumurta ve yumurta ürünleri"
+                },
+                {
+                  "code": "D",
+                  "description": "Süt ve süt ürünleri (laktoz dahil)"
+                },
+                {
+                  "code": "N",
+                  "description": "Susam tohumu ve susam tohumu ürünleri"
+                }
+              ],
+              "image": "img/yemek/revani.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 1109,
+          "totalKcal": 1451,
           "items": [
             {
               "category": "ÇORBA",
-              "name": "Tarhana Çorbası",
-              "kcal": 208,
+              "name": "Mercimek Çorbası",
+              "kcal": 230,
               "description": null,
               "allergens": [
                 {
@@ -1678,53 +1712,77 @@
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/tarhana-corbasi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/mercimek-corbasi.webp"
             },
             {
               "category": "ANAYEMEK",
-              "name": "Etli Nohut",
-              "kcal": 428,
-              "description": null,
+              "name": "Dana Tandır",
+              "kcal": 510,
+              "description": "pilav garni",
               "allergens": [
                 {
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
                 }
               ],
-              "image": "img/yemek/kategori-nohut.webp"
+              "image": "img/yemek/dana-tandir.webp"
             },
             {
-              "category": "PİLAV",
-              "name": "Pirinç Pilavı",
-              "kcal": 343,
+              "category": "SALATA",
+              "name": "Kırmızı Lahana Havuç Salatası",
+              "kcal": 184,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
+              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "TATLI",
+              "name": "Revani",
+              "kcal": 527,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                },
+                {
+                  "code": "C",
+                  "description": "Yumurta ve yumurta ürünleri"
+                },
+                {
+                  "code": "D",
+                  "description": "Süt ve süt ürünleri (laktoz dahil)"
+                },
+                {
+                  "code": "N",
+                  "description": "Susam tohumu ve susam tohumu ürünleri"
+                }
+              ],
+              "image": "img/yemek/revani.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 793,
+          "totalKcal": 917,
           "items": [
             {
               "category": "VEGAN",
-              "name": "Etsiz Nohut",
-              "kcal": 300,
+              "name": "Etsiz Kuru Fasulye",
+              "kcal": 260,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-nohut.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/etsiz-kuru-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "PİLAV",
@@ -1736,16 +1794,11 @@
             },
             {
               "category": "SALATA",
-              "name": "Turşu",
-              "kcal": 20,
+              "name": "Kırmızı Lahana Havuç Salatası",
+              "kcal": 184,
               "description": null,
-              "allergens": [
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ],
-              "image": "img/yemek/tursu.webp"
+              "allergens": [],
+              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
               "category": "MEYVE",

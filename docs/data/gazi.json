@@ -307,7 +307,9 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp"
+              "image": "img/yemek/etsiz-kuru-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -789,7 +791,9 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp"
+              "image": "img/yemek/etsiz-kuru-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1643,7 +1647,9 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp"
+              "image": "img/yemek/etsiz-kuru-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -2015,7 +2021,9 @@
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/etli-kuru-fasulye.webp"
+              "image": "img/yemek/etsiz-kuru-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/etli-kuru-fasulye.webp"
             },
             {
               "category": "YARDIMCI YEMEK",

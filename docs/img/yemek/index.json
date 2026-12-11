@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T00:10:45.436Z",
+  "updated": "2026-12-11T15:05:12.673Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -268,6 +268,21 @@
       "at": "2026-12-09",
       "alias": "tepsi köfte"
     },
+    "dana tandır": {
+      "name": "Dana Tandır",
+      "file": "dana-tandir.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/g%C4%B1da-tand%C4%B1r-ekmek-et-lezzetli-3978609/",
+      "author": "word_life_saurab",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 3978609,
+      "via": "pixabay-arama",
+      "matched": "tandır",
+      "bytes": 3220,
+      "at": "2026-12-11"
+    },
     "domates": {
       "name": "Domates",
       "file": "domates.webp",
@@ -430,6 +445,21 @@
       "matched": "kapuska",
       "bytes": 4348,
       "at": "2026-12-08"
+    },
+    "etsiz kuru fasulye": {
+      "name": "Etsiz Kuru Fasulye",
+      "file": "etsiz-kuru-fasulye.webp",
+      "kind": "genel",
+      "commons": "File:Etli kuru fasulye.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Etli_kuru_fasulye.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q16906849",
+      "matched": "kuru fasulye",
+      "bytes": 6470,
+      "at": "2026-12-11"
     },
     "etsiz taze fasülye": {
       "name": "Etsiz Taze Fasülye",
@@ -1243,6 +1273,21 @@
       "at": "2026-12-08",
       "alias": "bulgur pilavı"
     },
+    "mevsim salata": {
+      "name": "Mevsim Salata",
+      "file": "mevsim-salata.webp",
+      "kind": "tam",
+      "commons": "File:Mevsim salata.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mevsim_salata.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "commons-arama",
+      "matched": "mevsim salata",
+      "bytes": 6056,
+      "at": "2026-12-11"
+    },
     "mevsim türlü": {
       "name": "Mevsim Türlü",
       "file": "mevsim-turlu.webp",
@@ -1526,6 +1571,21 @@
       "matched": "tepsi kebabı",
       "bytes": 8844,
       "at": "2026-12-08"
+    },
+    "revani": {
+      "name": "Revani",
+      "file": "revani.webp",
+      "kind": "tam",
+      "commons": "File:Basboosa.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Basboosa.jpg",
+      "author": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q2317875",
+      "matched": "revani",
+      "bytes": 3534,
+      "at": "2026-12-11"
     },
     "sade erişte": {
       "name": "Sade Erişte",
