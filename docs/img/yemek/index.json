@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-10T06:53:25.954Z",
+  "updated": "2026-12-11T00:10:45.436Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -16,6 +16,21 @@
       "matched": "ankara tava",
       "bytes": 5050,
       "at": "2026-12-08"
+    },
+    "arpa şehriye çorbası": {
+      "name": "Arpa Şehriye Çorbası",
+      "file": "arpa-sehriye-corbasi.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/%C5%9Fehriye-%C3%A7orbas%C4%B1-sokak-yeme%C4%9Fi-5205293/",
+      "author": "spaway",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 5205293,
+      "via": "pixabay-arama",
+      "matched": "şehriye çorbası",
+      "bytes": 3812,
+      "at": "2026-12-11"
     },
     "aşure": {
       "name": "Aşure",
@@ -1137,6 +1152,37 @@
       "at": "2026-12-09",
       "alias": "tepsi köfte"
     },
+    "mantarlı çoban kavurma": {
+      "name": "Mantarlı Çoban Kavurma",
+      "file": "coban-kavurma.webp",
+      "source": "wikimedia",
+      "commons": "File:Çoban kavurma in a sahan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87oban_kavurma_in_a_sahan.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q18755741",
+      "kind": "tam",
+      "matched": "çoban kavurma",
+      "bytes": 7520,
+      "at": "2026-12-08",
+      "alias": "çoban kavurma"
+    },
+    "mantarlı pilav": {
+      "name": "Mantarlı Pilav",
+      "file": "pirinc-pilavi-2.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/photos/fried-rice-exotic-food-philippines-2098037/",
+      "author": "jonathanvalencia5",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 2098037,
+      "via": "elle",
+      "bytes": 6452,
+      "at": "2026-12-08",
+      "alias": "pilav"
+    },
     "mantı": {
       "name": "Mantı",
       "file": "manti.webp",
@@ -2226,6 +2272,10 @@
       "name": "Kış Salatası",
       "checked": "2026-12-08"
     },
+    "kıymalı bezelye": {
+      "name": "Kıymalı Bezelye",
+      "checked": "2026-12-11"
+    },
     "kıymalı ıspanak yoğurt": {
       "name": "Kıymalı Ispanak-Yoğurt",
       "checked": "2026-12-08"
@@ -2259,7 +2309,7 @@
       "checked": "2026-12-08"
     },
     "magnolia": {
-      "name": "Magnolia",
+      "name": "magnolia",
       "checked": "elle-kapali"
     },
     "mahluta çorba": {
@@ -2349,6 +2399,10 @@
     "tabuk baget patates kızartması": {
       "name": "Tabuk Baget/Patates Kızartması",
       "checked": "elle-kapali"
+    },
+    "tavuk bag kabak havuç garn": {
+      "name": "Tavuk Bag/Kabak-Havuç Garn.",
+      "checked": "2026-12-11"
     },
     "tavuk baget": {
       "name": "Tavuk Baget",

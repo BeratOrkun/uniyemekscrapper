@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-07T21:48:21.897Z",
+  "updated": "2026-12-11T00:10:45.300Z",
   "days": {
     "2026-11-02": {
       "date": "2026-11-02",
@@ -1577,7 +1577,7 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "KıymalıBezelye",
+              "name": "Kıymalı Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -1951,7 +1951,7 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Tavuk Baget/Brokoli Garnili",
+              "name": "Tavuk Bag/Kabak-Havuç Garn.",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -1995,13 +1995,11 @@
           "items": [
             {
               "category": "ÇORBA",
-              "name": "Şehriye Çorbası",
+              "name": "Arpa Şehriye Çorbası",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/sehriye-corbasi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-corba.webp"
+              "image": "img/yemek/arpa-sehriye-corbasi.webp"
             },
             {
               "category": "ANA YEMEK",
@@ -2013,7 +2011,7 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kuru fasülye",
+              "name": "Etsiz Kuru Fasülye",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2021,7 +2019,7 @@
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Makarna",
+              "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2167,7 +2165,7 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Etsiz Bezelye",
+              "name": "Kıymalı Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2175,19 +2173,19 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Patatesli Kol Böreği",
+              "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/patatesli-kol-boregi.webp"
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Kıymalı Kol Böreği",
+              "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kiymali-kol-boregi.webp"
+              "image": "img/yemek/makarna-2.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2235,7 +2233,7 @@
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Kuru fasülye Piyazı",
+              "name": "Kuru Fasülye Piyazı",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2327,27 +2325,29 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Körili Tavuk/ Patates Kızartması",
+              "name": "Mantarlı Çoban Kavurma",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-tavuk.webp"
+              "image": "img/yemek/coban-kavurma.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kabak",
+              "name": "Mantar Kavurma",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-sebze.webp"
+              "image": "img/yemek/kategori-mantar.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Soslu Makarna",
+              "name": "Melek Pilavı",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/makarna-2.webp"
+              "image": "img/yemek/pirinc-pilavi-2.webp"
             },
             {
               "category": "TATLI / YANINDA",
@@ -2394,7 +2394,7 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Nohut yemeği",
+              "name": "Etsiz Nohut Yemeği",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2438,17 +2438,17 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Çoban Kavurma",
+              "name": "Tas Kebabı",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/coban-kavurma.webp",
+              "image": "img/yemek/tas-kebabi.webp",
               "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-et.webp"
+              "imageAlt": "img/yemek/kategori-kebap.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Patates yemeği",
+              "name": "Etsiz Patates Yemeği",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2556,7 +2556,7 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kuru Fasülye yemeği",
+              "name": "Etsiz Kuru Fasülye Yemeği",
               "kcal": null,
               "description": null,
               "allergens": [],
@@ -2610,7 +2610,7 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Taze Fasülye yemeği",
+              "name": "Etsiz Taze Fasülye Yemeği",
               "kcal": null,
               "description": null,
               "allergens": [],

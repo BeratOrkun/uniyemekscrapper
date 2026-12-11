@@ -2,301 +2,12 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-10T06:53:21.459Z",
+  "updated": "2026-12-11T00:10:42.104Z",
   "location": {
     "id": 2,
     "name": "Sıhhiye"
   },
   "days": {
-    "2026-12-10": {
-      "date": "2026-12-10",
-      "location": {
-        "id": 2,
-        "name": "Sıhhiye"
-      },
-      "meals": {
-        "sabah": {
-          "time": "08:00-09:15",
-          "totalKcal": null,
-          "items": [
-            {
-              "category": "KAHVALTI",
-              "name": "Çay",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/cay.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Simit",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/simit.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Haşlanmış Yumurta",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/haslanmis-yumurta.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Kaşar Peynir",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kasar-peynir.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Domates",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/domates.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Salatalık",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/salatalik.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Yeşil Zeytin",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/yesil-zeytin.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Fındık Ezmesi",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-kahvalti.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Ekmek (50 gr)",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/ekmek.webp"
-            }
-          ],
-          "text": null
-        },
-        "ogle": {
-          "time": "11:30 - 14:00",
-          "totalKcal": 1269,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": 230,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANAYEMEK",
-              "name": "Akdeniz Usulü Hindi",
-              "kcal": 326,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ],
-              "image": "img/yemek/kategori-tavuk.webp"
-            },
-            {
-              "category": "PİLAV",
-              "name": "Bulgur Pilavı",
-              "kcal": 293,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/bulgur-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI",
-              "name": "Magnolia",
-              "kcal": 420,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "C",
-                  "description": "Yumurta ve yumurta ürünleri"
-                },
-                {
-                  "code": "D",
-                  "description": "Süt ve süt ürünleri (laktoz dahil)"
-                }
-              ],
-              "image": "img/yemek/kategori-tatli.webp"
-            }
-          ],
-          "text": null
-        },
-        "aksam": {
-          "time": "17:00 - 19:00",
-          "totalKcal": 1269,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": 230,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANAYEMEK",
-              "name": "Akdeniz Usulü Hindi",
-              "kcal": 326,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ],
-              "image": "img/yemek/kategori-tavuk.webp"
-            },
-            {
-              "category": "PİLAV",
-              "name": "Bulgur Pilavı",
-              "kcal": 293,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/bulgur-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI",
-              "name": "Magnolia",
-              "kcal": 420,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "C",
-                  "description": "Yumurta ve yumurta ürünleri"
-                },
-                {
-                  "code": "D",
-                  "description": "Süt ve süt ürünleri (laktoz dahil)"
-                }
-              ],
-              "image": "img/yemek/kategori-tatli.webp"
-            }
-          ],
-          "text": null
-        },
-        "vegan": {
-          "time": "11:30 - 14:00",
-          "totalKcal": 893,
-          "items": [
-            {
-              "category": "VEGAN",
-              "name": "Etsiz Mantar Sote",
-              "kcal": 155,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/kategori-mantar.webp"
-            },
-            {
-              "category": "PİLAV",
-              "name": "Bulgur Pilavı",
-              "kcal": 293,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/bulgur-pilavi-2.webp"
-            },
-            {
-              "category": "SALATA",
-              "name": "Turşu",
-              "kcal": 20,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "L",
-                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
-                }
-              ],
-              "image": "img/yemek/tursu.webp"
-            },
-            {
-              "category": "TATLI",
-              "name": "Tahin Helvası",
-              "kcal": 425,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "N",
-                  "description": "Susam tohumu ve susam tohumu ürünleri"
-                }
-              ],
-              "image": "img/yemek/tahin-helvasi.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-12-11": {
       "date": "2026-12-11",
       "location": {
@@ -1795,6 +1506,240 @@
               "allergens": [],
               "image": "img/yemek/kisir.webp",
               "imageCredit": true
+            },
+            {
+              "category": "MEYVE",
+              "name": "Meyve",
+              "kcal": 130,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "location": {
+        "id": 2,
+        "name": "Sıhhiye"
+      },
+      "meals": {
+        "sabah": {
+          "time": "08:00-09:15",
+          "totalKcal": null,
+          "items": [
+            {
+              "category": "KAHVALTI",
+              "name": "Çay",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/cay.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Simit",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/simit.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Haşlanmış Yumurta",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/haslanmis-yumurta.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Kaşar Peynir",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kasar-peynir.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Domates",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/domates.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Salatalık",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/salatalik.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Yeşil Zeytin",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/yesil-zeytin.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Fındık Ezmesi",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-kahvalti.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Ekmek (50 gr)",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/ekmek.webp"
+            }
+          ],
+          "text": null
+        },
+        "ogle": {
+          "time": "11:30 - 14:00",
+          "totalKcal": 1119,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Tarhana Çorbası",
+              "kcal": 208,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/tarhana-corbasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
+            },
+            {
+              "category": "ANAYEMEK",
+              "name": "Etli Nohut",
+              "kcal": 428,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/kategori-nohut.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Mantarlı Pilav",
+              "kcal": 353,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "MEYVE",
+              "name": "Meyve",
+              "kcal": 130,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
+            }
+          ],
+          "text": null
+        },
+        "aksam": {
+          "time": "17:00 - 19:00",
+          "totalKcal": 1119,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Tarhana Çorbası",
+              "kcal": 208,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/tarhana-corbasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-corba.webp"
+            },
+            {
+              "category": "ANAYEMEK",
+              "name": "Etli Nohut",
+              "kcal": 428,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/kategori-nohut.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Mantarlı Pilav",
+              "kcal": 353,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "MEYVE",
+              "name": "Meyve",
+              "kcal": 130,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/meyve.webp"
+            }
+          ],
+          "text": null
+        },
+        "vegan": {
+          "time": "11:30 - 14:00",
+          "totalKcal": 803,
+          "items": [
+            {
+              "category": "VEGAN",
+              "name": "Etsiz Nohut",
+              "kcal": 300,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-nohut.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Mantarlı Pilav",
+              "kcal": 353,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "SALATA",
+              "name": "Turşu",
+              "kcal": 20,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "L",
+                  "description": "Kükürt dioksit ve sülfitler (tüketime hazır veya üreticilerin talimatlarına göre hazırlanan ürünler için, toplam SO2 cinsinden hesaplanan konsantrasyonu 10 mg/kg veya 10 mg/L’den daha fazla olanlar)"
+                }
+              ],
+              "image": "img/yemek/tursu.webp"
             },
             {
               "category": "MEYVE",
