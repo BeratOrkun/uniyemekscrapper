@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T15:05:12.673Z",
+  "updated": "2026-12-12T07:43:34.044Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2107,6 +2107,21 @@
       "matched": "yoğurt",
       "bytes": 5474,
       "at": "2026-12-08"
+    },
+    "yoğurtsuz kereviz salata": {
+      "name": "Yoğurtsuz Kereviz Salata",
+      "file": "yogurtsuz-kereviz-salata.webp",
+      "kind": "genel",
+      "commons": "File:Selderijsalade op knäckebröd 2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Selderijsalade_op_kn%C3%A4ckebr%C3%B6d_2025.jpg",
+      "author": "JopkeB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q21418938",
+      "matched": "kereviz salata",
+      "bytes": 3482,
+      "at": "2026-12-12"
     },
     "zeytinyağlı taze fasulye": {
       "name": "Zeytinyağlı Taze Fasulye",
