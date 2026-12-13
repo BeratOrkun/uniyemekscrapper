@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12T07:43:34.044Z",
+  "updated": "2026-12-13T00:07:57.456Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -1031,6 +1031,21 @@
       "matched": "kısır",
       "bytes": 5924,
       "at": "2026-12-10"
+    },
+    "kıymalı kapuska": {
+      "name": "Kıymalı Kapuska",
+      "file": "kiymali-kapuska.webp",
+      "kind": "genel",
+      "commons": "File:Kapuska.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kapuska.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q13569730",
+      "matched": "kapuska",
+      "bytes": 4348,
+      "at": "2026-12-13"
     },
     "kıymalı kol böreği": {
       "name": "Kıymalı Kol Böreği",
@@ -2167,6 +2182,10 @@
       "name": "Ayvalı Portakallı Kereviz",
       "checked": "2026-12-08"
     },
+    "bahçıvan çorbası": {
+      "name": "Bahçıvan Çorbası",
+      "checked": "2026-12-13"
+    },
     "barbekü soslu tavuk": {
       "name": "Barbekü Soslu Tavuk",
       "checked": "2026-12-08"
@@ -2254,6 +2273,10 @@
     "etsiz kereviz": {
       "name": "Etsiz Kereviz",
       "checked": "2026-12-08"
+    },
+    "etsiz kış türlüsü": {
+      "name": "Etsiz Kış Türlüsü",
+      "checked": "2026-12-13"
     },
     "etsiz kuru fasülye": {
       "name": "Etsiz Kuru Fasülye",
@@ -2450,6 +2473,10 @@
     "sebze çorba": {
       "name": "Sebze Çorba",
       "checked": "2026-12-08"
+    },
+    "sebze ögreten": {
+      "name": "Sebze Ögreten",
+      "checked": "2026-12-13"
     },
     "soslu biber tava": {
       "name": "Soslu Biber Tava",
