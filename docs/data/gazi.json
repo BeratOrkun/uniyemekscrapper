@@ -2,62 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-11T00:10:45.300Z",
+  "updated": "2026-12-14T22:39:18.699Z",
   "days": {
-    "2026-11-02": {
-      "date": "2026-11-02",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1150,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Tas Kebabı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/tas-kebabi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-kebap.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Patates",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-patates.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Bulgur Pilavı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/bulgur-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Yoğurt",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/yogurt.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-03": {
       "date": "2026-11-03",
       "meals": {
@@ -2027,19 +1973,19 @@
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Soslu Makarna",
+              "name": "Ispanaklı Kol Böreği",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/makarna-2.webp"
+              "image": "img/yemek/ispanakli-kol-boregi.webp"
             },
             {
               "category": "TATLI / YANINDA",
-              "name": "Baklava",
+              "name": "Sup",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/baklava.webp"
+              "image": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null

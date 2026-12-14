@@ -2,255 +2,12 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-14T05:04:41.776Z",
+  "updated": "2026-12-14T22:39:07.123Z",
   "location": {
     "id": 1,
     "name": "Beytepe"
   },
   "days": {
-    "2026-12-14": {
-      "date": "2026-12-14",
-      "location": {
-        "id": 1,
-        "name": "Beytepe"
-      },
-      "meals": {
-        "sabah": {
-          "time": "08:00-09:15",
-          "totalKcal": null,
-          "items": [
-            {
-              "category": "KAHVALTI",
-              "name": "Çay",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/cay.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Kek",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kek.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Haşlanmış Yumurta",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/haslanmis-yumurta.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Beyaz Peynir",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/beyaz-peynir.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Domates",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/domates.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Salatalık",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/salatalik.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Siyah Zeytin",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/siyah-zeytin.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Tahin Pekmez",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-kahvalti.webp"
-            },
-            {
-              "category": "KAHVALTI",
-              "name": "Ekmek (50 gr)",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/ekmek.webp"
-            }
-          ],
-          "text": null
-        },
-        "ogle": {
-          "time": "11:30 - 14:00",
-          "totalKcal": 1034,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": 230,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANAYEMEK",
-              "name": "Mantı",
-              "kcal": 490,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "D",
-                  "description": "Süt ve süt ürünleri (laktoz dahil)"
-                }
-              ],
-              "image": "img/yemek/manti.webp"
-            },
-            {
-              "category": "SALATA",
-              "name": "Kırmızı Lahana Havuç Salatası",
-              "kcal": 184,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
-            },
-            {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        },
-        "aksam": {
-          "time": "17:00 - 19:00",
-          "totalKcal": 1034,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": 230,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANAYEMEK",
-              "name": "Mantı",
-              "kcal": 490,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                },
-                {
-                  "code": "D",
-                  "description": "Süt ve süt ürünleri (laktoz dahil)"
-                }
-              ],
-              "image": "img/yemek/manti.webp"
-            },
-            {
-              "category": "SALATA",
-              "name": "Kırmızı Lahana Havuç Salatası",
-              "kcal": 184,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
-            },
-            {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        },
-        "vegan": {
-          "time": "11:30 - 14:00",
-          "totalKcal": 704,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": 230,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "VEGAN",
-              "name": "Etsiz Karnabahar",
-              "kcal": 160,
-              "description": null,
-              "allergens": [
-                {
-                  "code": "A",
-                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
-                }
-              ],
-              "image": "img/yemek/kategori-sebze.webp"
-            },
-            {
-              "category": "SALATA",
-              "name": "Kırmızı Lahana Havuç Salatası",
-              "kcal": 184,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
-            },
-            {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-12-15": {
       "date": "2026-12-15",
       "location": {
@@ -1772,6 +1529,238 @@
               "description": null,
               "allergens": [],
               "image": "img/yemek/meyve.webp"
+            }
+          ],
+          "text": null
+        }
+      }
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "location": {
+        "id": 1,
+        "name": "Beytepe"
+      },
+      "meals": {
+        "sabah": {
+          "time": "08:00-09:15",
+          "totalKcal": null,
+          "items": [
+            {
+              "category": "KAHVALTI",
+              "name": "Çay",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/cay.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Kek",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kek.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Haşlanmış Yumurta",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/haslanmis-yumurta.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Beyaz Peynir",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/beyaz-peynir.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Domates",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/domates.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Salatalık",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/salatalik.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Siyah Zeytin",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/siyah-zeytin.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Tahin Pekmez",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-kahvalti.webp"
+            },
+            {
+              "category": "KAHVALTI",
+              "name": "Ekmek (50 gr)",
+              "kcal": null,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/ekmek.webp"
+            }
+          ],
+          "text": null
+        },
+        "ogle": {
+          "time": "11:30 - 14:00",
+          "totalKcal": 1076,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Maraş Çorbası",
+              "kcal": 248,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
+            },
+            {
+              "category": "ANAYEMEK",
+              "name": "Etli Taze Fasulye",
+              "kcal": 298,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/etli-taze-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/zeytinyagli-taze-fasulye.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Pirinç Pilavı",
+              "kcal": 343,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "SALATA",
+              "name": "Yoğ. Kereviz Salata",
+              "kcal": 187,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/yog-kereviz-salata.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
+            }
+          ],
+          "text": null
+        },
+        "aksam": {
+          "time": "17:00 - 19:00",
+          "totalKcal": 1076,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Maraş Çorbası",
+              "kcal": 248,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
+            },
+            {
+              "category": "ANAYEMEK",
+              "name": "Etli Taze Fasulye",
+              "kcal": 298,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/etli-taze-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/zeytinyagli-taze-fasulye.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Pirinç Pilavı",
+              "kcal": 343,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "SALATA",
+              "name": "Yoğ. Kereviz Salata",
+              "kcal": 187,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/yog-kereviz-salata.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
+            }
+          ],
+          "text": null
+        },
+        "vegan": {
+          "time": "11:30 - 14:00",
+          "totalKcal": 987,
+          "items": [
+            {
+              "category": "ÇORBA",
+              "name": "Maraş Çorbası",
+              "kcal": 248,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/kategori-corba.webp"
+            },
+            {
+              "category": "VEGAN",
+              "name": "Etsiz Taze Fasulye",
+              "kcal": 198,
+              "description": null,
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/etsiz-taze-fasulye.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/zeytinyagli-taze-fasulye.webp"
+            },
+            {
+              "category": "PİLAV",
+              "name": "Pirinç Pilavı",
+              "kcal": 343,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/pirinc-pilavi-2.webp"
+            },
+            {
+              "category": "SALATA",
+              "name": "Yoğurtsuz Kereviz Salata",
+              "kcal": 198,
+              "description": null,
+              "allergens": [],
+              "image": "img/yemek/yogurtsuz-kereviz-salata.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14T05:04:52.969Z",
+  "updated": "2026-12-14T22:39:18.797Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -401,6 +401,21 @@
       "bytes": 6814,
       "at": "2026-12-09"
     },
+    "etli taze fasulye": {
+      "name": "Etli Taze Fasulye",
+      "file": "etli-taze-fasulye.webp",
+      "kind": "genel",
+      "commons": "File:Zeytinyağlı fasulye (restaurant).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_fasulye_(restaurant).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q119167297",
+      "matched": "taze fasulye",
+      "bytes": 5764,
+      "at": "2026-12-14"
+    },
     "etli taze fasülye": {
       "name": "Etli Taze Fasülye",
       "file": "zeytinyagli-taze-fasulye.webp",
@@ -460,6 +475,21 @@
       "matched": "kuru fasulye",
       "bytes": 6470,
       "at": "2026-12-11"
+    },
+    "etsiz taze fasulye": {
+      "name": "Etsiz Taze Fasulye",
+      "file": "etsiz-taze-fasulye.webp",
+      "kind": "genel",
+      "commons": "File:Zeytinyağlı fasulye (restaurant).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_fasulye_(restaurant).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q119167297",
+      "matched": "taze fasulye",
+      "bytes": 5764,
+      "at": "2026-12-14"
     },
     "etsiz taze fasülye": {
       "name": "Etsiz Taze Fasülye",
@@ -685,6 +715,21 @@
       "matched": "börek",
       "bytes": 3704,
       "at": "2026-12-08"
+    },
+    "ıspanaklı kol böreği": {
+      "name": "Ispanaklı Kol Böreği",
+      "file": "ispanakli-kol-boregi.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/t%C3%BCrk-yeme%C4%9Fi-b%C3%B6rek-g%C4%B1da-1379215/",
+      "author": "Alanyadk",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 1379215,
+      "via": "pixabay-arama",
+      "matched": "börek",
+      "bytes": 3718,
+      "at": "2026-12-14"
     },
     "ızgara tavuk biftek patates salata": {
       "name": "Izgara Tavuk Biftek / Patates Salata",
@@ -2123,6 +2168,21 @@
       "bytes": 6146,
       "at": "2026-12-09"
     },
+    "yoğ kereviz salata": {
+      "name": "Yoğ. Kereviz Salata",
+      "file": "yog-kereviz-salata.webp",
+      "kind": "genel",
+      "commons": "File:Selderijsalade op knäckebröd 2025.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Selderijsalade_op_kn%C3%A4ckebr%C3%B6d_2025.jpg",
+      "author": "JopkeB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q21418938",
+      "matched": "kereviz salata",
+      "bytes": 3482,
+      "at": "2026-12-14"
+    },
     "yoğurt": {
       "name": "Yoğurt",
       "file": "yogurt.webp",
@@ -2436,6 +2496,10 @@
     "mantar sote": {
       "name": "Mantar Sote",
       "checked": "2026-12-08"
+    },
+    "maraş çorbası": {
+      "name": "Maraş Çorbası",
+      "checked": "2026-12-14"
     },
     "menekşe salata": {
       "name": "Menekşe Salata",
