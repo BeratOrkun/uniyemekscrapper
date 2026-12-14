@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-13T00:07:57.456Z",
+  "updated": "2026-12-14T05:04:52.969Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -1917,6 +1917,21 @@
       "matched": "tas kebabı",
       "bytes": 3802,
       "at": "2026-12-08"
+    },
+    "tas kebap": {
+      "name": "Tas Kebap",
+      "file": "tas-kebap.webp",
+      "kind": "tam",
+      "commons": "File:Tas kebabi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tas_kebabi.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q18671599",
+      "matched": "tas kebap",
+      "bytes": 3802,
+      "at": "2026-12-14"
     },
     "tavuklu çökertme kebabı": {
       "name": "Tavuklu Çökertme Kebabı",
