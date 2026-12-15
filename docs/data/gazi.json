@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-14T22:39:18.699Z",
+  "updated": "2026-12-15T16:49:35.105Z",
   "days": {
     "2026-11-03": {
       "date": "2026-11-03",
@@ -1645,11 +1645,11 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Mantar Kavurma",
+              "name": "Etsiz Ispanak",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-mantar.webp"
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
@@ -1805,7 +1805,7 @@
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kabak Yemeği",
+              "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
