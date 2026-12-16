@@ -2,62 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-15T16:49:35.105Z",
+  "updated": "2026-12-16T08:04:15.034Z",
   "days": {
-    "2026-11-03": {
-      "date": "2026-11-03",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1200,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Yayla Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/yayla-corbasi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-corba.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Etli Taze Fasülye",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/zeytinyagli-taze-fasulye.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Taze Fasülye",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/zeytinyagli-taze-fasulye.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Patatesli Kol Böreği",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/patatesli-kol-boregi.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Meyve",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-04": {
       "date": "2026-11-04",
       "meals": {

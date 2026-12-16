@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14T22:39:18.797Z",
+  "updated": "2026-12-16T08:04:15.140Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -460,6 +460,21 @@
       "matched": "kapuska",
       "bytes": 4348,
       "at": "2026-12-08"
+    },
+    "etsiz kavata dolma": {
+      "name": "Etsiz Kavata Dolma",
+      "file": "etsiz-kavata-dolma.webp",
+      "kind": "genel",
+      "commons": "File:Etli biber dolma.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Etli_biber_dolma.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q339193",
+      "matched": "dolma",
+      "bytes": 3556,
+      "at": "2026-12-16"
     },
     "etsiz kuru fasulye": {
       "name": "Etsiz Kuru Fasulye",
@@ -2226,6 +2241,21 @@
       "via": "elle",
       "bytes": 8154,
       "at": "2026-12-08"
+    },
+    "zyt brokoli pilaki": {
+      "name": "Zyt. Brokoli Pilaki",
+      "file": "zyt-brokoli-pilaki.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/barbunya-pilaki-garnit%C3%BCr-meze-812664/",
+      "author": "tohma",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 812664,
+      "via": "pixabay-arama",
+      "matched": "pilaki",
+      "bytes": 3198,
+      "at": "2026-12-16"
     }
   },
   "missing": {
@@ -2416,6 +2446,10 @@
     "ıspanak yatağında tavuk": {
       "name": "Ispanak Yatağında Tavuk",
       "checked": "2026-12-08"
+    },
+    "ızgara köfte": {
+      "name": "Izgara Köfte",
+      "checked": "2026-12-16"
     },
     "kabak beğendili tavuk pirzola": {
       "name": "Kabak Beğendili Tavuk Pirzola",
