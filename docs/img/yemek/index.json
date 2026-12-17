@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-16T08:04:15.140Z",
+  "updated": "2026-12-17T00:56:47.385Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -163,6 +163,21 @@
       "matched": "bulgur pilavı",
       "bytes": 7282,
       "at": "2026-12-08"
+    },
+    "cacık": {
+      "name": "Cacık",
+      "file": "cacik.webp",
+      "kind": "tam",
+      "commons": "File:Cacik-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg",
+      "author": "Rainer Zenz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "wikimedia",
+      "via": "wikidata:Q54815990",
+      "matched": "cacık",
+      "bytes": 2402,
+      "at": "2026-12-17"
     },
     "cevizli erişte": {
       "name": "Cevizli Erişte",
@@ -2478,6 +2493,10 @@
     "kış salatası": {
       "name": "Kış Salatası",
       "checked": "2026-12-08"
+    },
+    "kıy karnabahar": {
+      "name": "Kıy. Karnabahar",
+      "checked": "2026-12-17"
     },
     "kıymalı bezelye": {
       "name": "Kıymalı Bezelye",
