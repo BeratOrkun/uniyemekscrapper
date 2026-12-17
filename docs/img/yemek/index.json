@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-17T00:56:47.385Z",
+  "updated": "2026-12-17T23:38:18.431Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -133,6 +133,21 @@
       "via": "elle",
       "bytes": 2634,
       "at": "2026-12-08"
+    },
+    "brownie": {
+      "name": "Brownie",
+      "file": "brownie.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/%C3%A7ikolatal%C4%B1-lav-kek-fincan-10605346/",
+      "author": "MutiaraAryani",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 10605346,
+      "via": "pixabay-arama",
+      "matched": "brownie",
+      "bytes": 6250,
+      "at": "2026-12-17"
     },
     "bulgur pilavı": {
       "name": "Bulgur Pilavı",
@@ -2486,6 +2501,10 @@
       "name": "Kemiksiz Tavuk Pirzola / Patates Garnitür",
       "checked": "2026-12-08"
     },
+    "kırmızı lahana salata": {
+      "name": "Kırmızı Lahana Salata",
+      "checked": "2026-12-17"
+    },
     "kış çorbası": {
       "name": "Kış Çorbası",
       "checked": "2026-12-08"
@@ -2561,6 +2580,14 @@
     "mitit köfteli bezelye": {
       "name": "Mitit Köfteli Bezelye",
       "checked": "2026-12-08"
+    },
+    "mor dünya salatası": {
+      "name": "Mor Dünya Salatası",
+      "checked": "2026-12-17"
+    },
+    "nohut salata": {
+      "name": "Nohut Salata",
+      "checked": "2026-12-17"
     },
     "nohut salatası": {
       "name": "Nohut Salatası",
@@ -2649,6 +2676,10 @@
     "tavuk baget sebze garn": {
       "name": "Tavuk Baget -Sebze Garn.",
       "checked": "2026-12-08"
+    },
+    "tavuk pirzola": {
+      "name": "Tavuk Pirzola",
+      "checked": "2026-12-17"
     },
     "tavuk sote": {
       "name": "Tavuk Sote",

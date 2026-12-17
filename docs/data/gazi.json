@@ -2,60 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-17T00:56:47.266Z",
+  "updated": "2026-12-17T23:38:18.308Z",
   "days": {
-    "2026-11-05": {
-      "date": "2026-11-05",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1150,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Kafkas Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-corba.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Tavuk Baget -Sebze Garn.",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-tavuk.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Mantar Kavurma",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-mantar.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Nohutlu Pirinç Pilavı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Meyve",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-06": {
       "date": "2026-11-06",
       "meals": {
