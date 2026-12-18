@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-17T23:38:18.431Z",
+  "updated": "2026-12-18T21:59:01.191Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -625,6 +625,21 @@
       "bytes": 6624,
       "at": "2026-12-08",
       "alias": "makarna"
+    },
+    "fırın patates": {
+      "name": "Fırın Patates",
+      "file": "firin-patates.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/f%C4%B1r%C4%B1nda-patates-gurme-garlick-sos-2157201/",
+      "author": "Anestiev",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 2157201,
+      "via": "pixabay-arama",
+      "matched": "fırın patates",
+      "bytes": 7032,
+      "at": "2026-12-18"
     },
     "frambuaz soslu muhallebi": {
       "name": "Frambuaz Soslu Muhallebi",
@@ -2473,6 +2488,10 @@
       "name": "Hanımağa Çorbası",
       "checked": "2026-12-08"
     },
+    "havuç salata": {
+      "name": "Havuç Salata",
+      "checked": "2026-12-18"
+    },
     "ıspanak yatağında tavuk": {
       "name": "Ispanak Yatağında Tavuk",
       "checked": "2026-12-08"
@@ -2718,7 +2737,7 @@
       "checked": "2026-12-08"
     },
     "yoğurtlu tire köfte": {
-      "name": "Yoğurtlu Tire Köfte",
+      "name": "yoğurtlu tire köfte",
       "checked": "elle-kapali"
     },
     "yumurtalı ıspanak": {

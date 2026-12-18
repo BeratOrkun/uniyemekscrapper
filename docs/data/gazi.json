@@ -2,64 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-17T23:38:18.308Z",
+  "updated": "2026-12-18T21:59:01.096Z",
   "days": {
-    "2026-11-06": {
-      "date": "2026-11-06",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1250,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Ezogelin Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/ezogelin-corbasi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-corba.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Yoğurtlu Tire Köfte",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/tepsi-kofte.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Peynirli Makarna",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/makarna-2.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Barbunya Piyazı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/barbunya-piyazi.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Sütlü İrmik Tatlısı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/sutlu-irmik-tatlisi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-tatli.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-09": {
       "date": "2026-11-09",
       "meals": {
