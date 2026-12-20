@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18T21:59:01.191Z",
+  "updated": "2026-12-20T22:23:42.293Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2655,6 +2655,10 @@
     "sebze ögreten": {
       "name": "Sebze Ögreten",
       "checked": "2026-12-13"
+    },
+    "sebzeli et kavurma": {
+      "name": "Sebzeli Et Kavurma",
+      "checked": "2026-12-20"
     },
     "soslu biber tava": {
       "name": "Soslu Biber Tava",
