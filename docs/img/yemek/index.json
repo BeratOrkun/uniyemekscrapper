@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-20T22:23:42.293Z",
+  "updated": "2026-12-21T18:56:55.448Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -475,6 +475,21 @@
       "matched": "etli türlü",
       "bytes": 5466,
       "at": "2026-12-08"
+    },
+    "etsiz barbunya": {
+      "name": "Etsiz Barbunya",
+      "file": "etsiz-barbunya.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/barbunya-pilaki-garnit%C3%BCr-meze-812664/",
+      "author": "tohma",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 812664,
+      "via": "pixabay-arama",
+      "matched": "barbunya",
+      "bytes": 3198,
+      "at": "2026-12-21"
     },
     "etsiz kapuska": {
       "name": "Etsiz Kapuska",

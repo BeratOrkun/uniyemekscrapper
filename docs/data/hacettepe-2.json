@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-20T22:23:38.250Z",
+  "updated": "2026-12-21T18:56:51.525Z",
   "location": {
     "id": 2,
     "name": "Sıhhiye"
@@ -454,16 +454,20 @@
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 965,
+          "totalKcal": 995,
           "items": [
             {
-              "category": "ANAYEMEK",
-              "name": "Etsiz Kavata Dolma",
-              "kcal": 290,
+              "category": "VEGAN",
+              "name": "Etsiz Barbunya",
+              "kcal": 320,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/etsiz-kavata-dolma.webp",
-              "imageCredit": true
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/etsiz-barbunya.webp"
             },
             {
               "category": "ZEYTİNYAĞLI",
