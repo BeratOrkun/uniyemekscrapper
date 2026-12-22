@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22T01:24:40.186Z",
+  "updated": "2026-12-22T21:57:34.973Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2514,6 +2514,10 @@
     "ızgara köfte": {
       "name": "Izgara Köfte",
       "checked": "2026-12-16"
+    },
+    "julyen kebap": {
+      "name": "Julyen Kebap (p.patates)",
+      "checked": "2026-12-22"
     },
     "kabak beğendili tavuk pirzola": {
       "name": "Kabak Beğendili Tavuk Pirzola",
