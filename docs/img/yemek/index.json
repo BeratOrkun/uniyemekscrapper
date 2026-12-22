@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-21T18:56:55.448Z",
+  "updated": "2026-12-22T01:24:40.186Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2699,6 +2699,10 @@
       "name": "Tabuk Baget/Patates Kızartması",
       "checked": "elle-kapali"
     },
+    "tandır çorbası": {
+      "name": "Tandır Çorbası",
+      "checked": "2026-12-22"
+    },
     "tavuk bag kabak havuç garn": {
       "name": "Tavuk Bag/Kabak-Havuç Garn.",
       "checked": "2026-12-11"
@@ -2742,6 +2746,10 @@
     "vişneli kup": {
       "name": "Vişneli Kup",
       "checked": "2026-12-08"
+    },
+    "yoğ kıy ıspanak": {
+      "name": "Yoğ. Kıy. Ispanak",
+      "checked": "2026-12-22"
     },
     "yoğ lu pancar salatası": {
       "name": "Yoğ.lu Pancar Salatası",
