@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22T21:57:34.973Z",
+  "updated": "2026-12-23T21:58:25.901Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -1062,6 +1062,21 @@
       "via": "elle",
       "bytes": 8204,
       "at": "2026-12-09"
+    },
+    "kazandibi": {
+      "name": "Kazandibi",
+      "file": "kazandibi.webp",
+      "kind": "tam",
+      "commons": "File:Kazandibi Dessert.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kazandibi_Dessert.jpg",
+      "author": "Garrett Ziegler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q6593882",
+      "matched": "kazandibi",
+      "bytes": 3574,
+      "at": "2026-12-23"
     },
     "kek": {
       "name": "Kek",

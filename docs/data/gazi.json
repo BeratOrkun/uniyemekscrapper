@@ -2,60 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-22T21:57:34.855Z",
+  "updated": "2026-12-23T21:58:25.341Z",
   "days": {
-    "2026-11-11": {
-      "date": "2026-11-11",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1150,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Domates Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/domates-corbasi.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Kabak Beğendili Tavuk Pirzola",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-tavuk.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kabak",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-sebze.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Bulgur Pilavı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/bulgur-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Meyve",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-12": {
       "date": "2026-11-12",
       "meals": {
