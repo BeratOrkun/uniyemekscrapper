@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-23T21:58:20.140Z",
+  "updated": "2026-12-24T10:22:18.399Z",
   "location": {
     "id": 2,
     "name": "Sıhhiye"
@@ -857,7 +857,7 @@
         },
         "ogle": {
           "time": "12:00 - 13:30",
-          "totalKcal": 953,
+          "totalKcal": 1045,
           "items": [
             {
               "category": "ÇORBA",
@@ -884,8 +884,8 @@
             },
             {
               "category": "SALATA",
-              "name": "Buğday Salata",
-              "kcal": 235,
+              "name": "Nohut Salata",
+              "kcal": 327,
               "description": null,
               "allergens": [
                 {
@@ -908,7 +908,7 @@
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 953,
+          "totalKcal": 1045,
           "items": [
             {
               "category": "ÇORBA",
@@ -935,8 +935,8 @@
             },
             {
               "category": "SALATA",
-              "name": "Buğday Salata",
-              "kcal": 235,
+              "name": "Nohut Salata",
+              "kcal": 327,
               "description": null,
               "allergens": [
                 {
@@ -959,7 +959,7 @@
         },
         "vegan": {
           "time": "12:00 - 13:30",
-          "totalKcal": 945,
+          "totalKcal": 1037,
           "items": [
             {
               "category": "VEGAN",
@@ -976,8 +976,8 @@
             },
             {
               "category": "SALATA",
-              "name": "Buğday Salata",
-              "kcal": 235,
+              "name": "Nohut Salata",
+              "kcal": 327,
               "description": null,
               "allergens": [
                 {
