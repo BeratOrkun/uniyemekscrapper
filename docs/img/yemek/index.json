@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-24T17:44:41.232Z",
+  "updated": "2026-12-24T22:54:18.544Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -60,6 +60,21 @@
       "via": "elle",
       "bytes": 4338,
       "at": "2026-12-09"
+    },
+    "ayva tatlısı": {
+      "name": "Ayva Tatlısı",
+      "file": "ayva-tatlisi.webp",
+      "kind": "tam",
+      "commons": "File:Ayva tatlısı (Turkish quince dessert).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ayva_tatl%C4%B1s%C4%B1_(Turkish_quince_dessert).jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "wikimedia",
+      "via": "wikidata:Q7272094",
+      "matched": "ayva tatlısı",
+      "bytes": 2456,
+      "at": "2026-12-24"
     },
     "bahar köfte": {
       "name": "Bahar Köfte",

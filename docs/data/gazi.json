@@ -2,60 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-23T21:58:25.341Z",
+  "updated": "2026-12-24T22:54:18.418Z",
   "days": {
-    "2026-11-12": {
-      "date": "2026-11-12",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1150,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Sebze Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/sebze-corbasi.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "İzmir Köfte",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/tepsi-kofte.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Nohut",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-nohut.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Pirinç Pilavı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Yoğ.lu Pancar Salatası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-salata.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-13": {
       "date": "2026-11-13",
       "meals": {
