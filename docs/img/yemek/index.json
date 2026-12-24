@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23T21:58:25.901Z",
+  "updated": "2026-12-24T17:44:41.232Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2067,6 +2067,21 @@
       "matched": "tas kebap",
       "bytes": 3802,
       "at": "2026-12-14"
+    },
+    "tavuk but": {
+      "name": "Tavuk But",
+      "file": "tavuk-but.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/akdeniz-tavu%C4%9Fu-tabak-g%C4%B1da-tavuk-8178024/",
+      "author": "RitaE",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 8178024,
+      "via": "pixabay-arama",
+      "matched": "tavuk but",
+      "bytes": 9204,
+      "at": "2026-12-24"
     },
     "tavuklu çökertme kebabı": {
       "name": "Tavuklu Çökertme Kebabı",
