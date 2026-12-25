@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-24T22:54:18.544Z",
+  "updated": "2026-12-25T22:54:59.987Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -880,6 +880,21 @@
       "matched": "iskender kebap",
       "bytes": 6706,
       "at": "2026-12-08"
+    },
+    "istanbul pilavı": {
+      "name": "İstanbul Pilavı",
+      "file": "pirinc-pilavi-2.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/photos/fried-rice-exotic-food-philippines-2098037/",
+      "author": "jonathanvalencia5",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 2098037,
+      "via": "elle",
+      "bytes": 6452,
+      "at": "2026-12-08",
+      "alias": "pilav"
     },
     "izmir köfte": {
       "name": "İzmir Köfte",
@@ -1872,6 +1887,22 @@
       "bytes": 6624,
       "at": "2026-12-08",
       "alias": "makarna"
+    },
+    "soslu sebze çorbası": {
+      "name": "Soslu Sebze Çorbası",
+      "file": "sebze-corbasi.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/%C3%A7orba-sebze-%C3%A7orbas%C4%B1-8021566/",
+      "author": "MichWich",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 8021566,
+      "via": "pixabay-arama",
+      "matched": "sebze çorbası",
+      "bytes": 6558,
+      "at": "2026-12-08",
+      "alias": "sebze çorbası"
     },
     "soslu spagetti": {
       "name": "Soslu Spagetti",
