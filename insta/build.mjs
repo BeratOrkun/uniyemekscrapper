@@ -84,7 +84,7 @@ async function buildPost(id, date) {
     title: post.title, kicker: post.kicker, theme: post.theme, date,
     handle: process.env.IG_HANDLE || '@ogrenciyemek.com_',
     footerText: 'Afiyet Olsun!',
-    sourceLine: `Menü: ${ok.map((r) => post.sourceShort[r.part] || r.source.label).join(' · ')}`,
+    hideCredits: true, // kaynaklar görselde değil, açıklamada yazar (kepce.org atıf ister)
     sections,
   });
   const caption = buildCaption(post, { date, sections, sources: ok.map((r) => r.source) });

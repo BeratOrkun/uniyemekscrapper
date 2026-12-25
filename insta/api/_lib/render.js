@@ -384,7 +384,7 @@ export async function renderPost(spec) {
     div({ position: 'absolute', width: 660, height: 660, borderRadius: 330, right: -270, top: -330, backgroundColor: t.accent, opacity: 0.14 }),
     headerNode(spec, t),
     bodyNode(plan, t),
-    footerNode(spec, t, creditLine)
+    footerNode(spec, t, spec.hideCredits ? '' : creditLine)
   );
 
   const svg = await satori(tree, { width: W, height: H, fonts: await loadFonts() });
