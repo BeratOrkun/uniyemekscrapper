@@ -1,7 +1,6 @@
 // Instagram açıklaması (en fazla 2.200 karakter). Fotoğraf kaynakları ve lisansları burada belirtilir.
 import { trDateParts } from './dates.js';
 
-const CAT_EMOJI = { corba: '🥣', ana: '🍛', vejetaryen: '🥗', yardimci: '🍚', tatli: '🍮', kahvalti: '🍳', diger: '▫️' };
 const IG_LIMIT = 2200;
 
 function photoCredits(sections, { detailed = true } = {}) {
@@ -14,28 +13,27 @@ function photoCredits(sections, { detailed = true } = {}) {
     const who = [...new Set(wiki.map((p) => `${p.author || 'Bilinmiyor'} (${p.license})`))];
     parts.push(detailed ? `Wikimedia Commons: ${who.join(', ')}` : 'Wikimedia Commons (CC lisanslı)');
   }
-  return `📷 Görseller: ${parts.join(' · ')}`;
+  return `Görseller: ${parts.join(' · ')}`;
 }
 
 export function buildCaption(post, { date, sections, sources }) {
   const d = trDateParts(date);
   const head = [
-    post.captionTitle.replace('{n}', sections.length), '',
-    'Postu beğenirseniz seviniriz, afiyet olsun <3', '',
+    `${post.captionTitle.replace('{n}', sections.length)} Postu beğenirseniz seviniriz, afiyet olsun <3`, '',
     post.hashtags.slice(0, 5).join(' '), '',
-    `📅 ${d ? d.long : date}`, '',
+    d ? d.long : date, '',
   ];
   if (post.captionIntro) head.push(post.captionIntro, '');
   const body = [];
   for (const s of sections) {
-    if (sections.length > 1) body.push(`${post.sectionEmoji} ${s.label}${s.meta ? ` · ${s.meta}` : ''}`);
+    if (sections.length > 1) body.push(`${s.label}${s.meta ? ` · ${s.meta}` : ''}`);
     for (const it of s.items) {
-      body.push(`${CAT_EMOJI[it.category] || '▫️'} ${it.full}${it.alts?.length ? ` (ya da ${it.alts.join(' / ')})` : ''}`);
+      body.push(`• ${it.full}${it.alts?.length ? ` (ya da ${it.alts.join(' / ')})` : ''}`);
     }
     body.push('');
   }
   const tail = [
-    `📌 Kaynak: ${sources.map((s) => s.label).join(', ')}. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.`,
+    `Kaynak: ${sources.map((s) => s.label).join(', ')}. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.`,
   ];
   if (post.note) tail.push(post.note);
 
