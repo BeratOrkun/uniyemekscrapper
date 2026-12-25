@@ -19,7 +19,12 @@ function photoCredits(sections, { detailed = true } = {}) {
 
 export function buildCaption(post, { date, sections, sources }) {
   const d = trDateParts(date);
-  const head = [post.captionTitle.replace('{n}', sections.length), '', `📅 ${d ? d.long : date}`, ''];
+  const head = [
+    post.captionTitle.replace('{n}', sections.length), '',
+    'Postu beğenirseniz seviniriz, afiyet olsun <3', '',
+    post.hashtags.slice(0, 5).join(' '), '',
+    `📅 ${d ? d.long : date}`, '',
+  ];
   if (post.captionIntro) head.push(post.captionIntro, '');
   const body = [];
   for (const s of sections) {
@@ -30,8 +35,6 @@ export function buildCaption(post, { date, sections, sources }) {
     body.push('');
   }
   const tail = [
-    'Postu beğenirseniz seviniriz, afiyet olsun <3',
-    '',
     `📌 Kaynak: ${sources.map((s) => s.label).join(', ')}. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.`,
   ];
   if (post.note) tail.push(post.note);
@@ -40,7 +43,7 @@ export function buildCaption(post, { date, sections, sources }) {
   // metin uzunsa yemek listesi kısaltılır.
   const join = (lines) => lines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
   const compose = (detailed, bodyLines) =>
-    join([...head, ...bodyLines, ...tail, photoCredits(sections, { detailed }), '', post.hashtags.join(' ')]);
+    join([...head, ...bodyLines, ...tail, photoCredits(sections, { detailed })]);
   let text = compose(true, body);
   if (text.length > IG_LIMIT) text = compose(false, body);
   if (text.length > IG_LIMIT) {
