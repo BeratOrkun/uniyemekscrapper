@@ -1,6 +1,6 @@
 name: Instagram postlarını üret
 
-# Bugünün ve yarının postlarını hazırlar; Make sabah docs/insta/<tarih>.json dosyasını okur.
+# Bugünün ve yarının postlarını hazırlar; Make gün içinde bugünün, akşam yarının docs/insta/<tarih>.json dosyasını okur.
 on:
   schedule:
     # GitHub zamanlayıcısı gecikebildiği için sık denenir; hazır post yeniden üretilmez.

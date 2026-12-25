@@ -173,6 +173,8 @@ for (const date of dates) {
   let changed = false;
   for (const id of Object.keys(POSTS)) {
     const old = prev?.posts?.[id];
+    // "Yarın" postu bir gün önce akşam paylaşılır; kendi gününde yeniden üretilmez.
+    if (POSTS[id].eve && date === today) { if (old) posts[id] = old; continue; }
     // Eksiksiz ve o günün sabahında tazelenmiş post yeniden üretilmez.
     const fresh = old?.ok && !old.missing.length && !old.lowRes && (date !== today || old.builtOn === today);
     if (fresh && !process.env.FORCE) { posts[id] = old; continue; }

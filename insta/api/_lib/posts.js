@@ -38,6 +38,20 @@ export const POSTS = {
   },
 };
 
+// Bir gün önce akşam paylaşılan "yarın ne var?" postları: içerik aynı, başlık farklı.
+POSTS.universiteler_yarin = {
+  ...POSTS.universiteler,
+  eve: true,
+  kicker: 'Yarın ne var? · Ankara',
+  captionTitle: '🌙 Yarın üniversite yemekhanelerinde ne var?',
+};
+POSTS.kyk_yarin = {
+  ...POSTS.kyk,
+  eve: true,
+  kicker: 'Yarın ne var? · Ankara',
+  captionTitle: '🌙 Yarın KYK Ankara yurtlarında ne var?',
+};
+
 const ALIASES = { uni: 'universiteler', universite: 'universiteler', 'gencliksofrasi': 'genclik', gs: 'genclik', yurt: 'kyk' };
 
 /** "universiteler,kyk" -> ['universiteler', 'kyk'] (bilinmeyenler atılır, tekrarlar birleşir) */
