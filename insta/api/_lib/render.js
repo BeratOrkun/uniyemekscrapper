@@ -295,6 +295,7 @@ function footerNode(spec, t, credits) {
     ),
     div(
       { flexDirection: 'column', alignItems: 'flex-end', width: rightW, paddingBottom: 6 },
+      spec.site && div({ fontFamily: DISPLAY, fontWeight: 700, fontSize: 34, lineHeight: 1.2, letterSpacing: '-0.01em', color: t.ink }, spec.site),
       right.map((line) =>
         div(
           { fontFamily: BODY, fontWeight: 500, fontSize: fitSize(line, rightW, { max: 19, min: 14, lines: 1, ratio: 0.54 }), color: t.sub, lineHeight: 1.45, textAlign: 'right' },

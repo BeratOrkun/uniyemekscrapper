@@ -82,7 +82,7 @@ async function buildPost(id, date) {
   const lowRes = sections.some((s) => s.items.some((i) => i.photo?.lowRes));
   const { jpeg, photos, cards } = await renderPost({
     title: post.title, kicker: post.kicker, theme: post.theme, date,
-    handle: process.env.IG_HANDLE || '@ogrenciyemek.com_',
+    site: 'ogrenciyemek.com',
     footerText: 'Afiyet Olsun!',
     hideCredits: true, // kaynaklar görselde değil, açıklamada yazar (kepce.org atıf ister)
     sections,
