@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25T14:05:08.507Z",
+ "posts": {
+  "universiteler": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-25/universiteler-f9232b7d5f.jpg",
+   "caption": "🎓 Ankara üniversite yemekhaneleri | 25 Aralık 2026 Cuma\n\n🏛️ Ankara Üniversitesi · 1142 kcal\n🥣 Akyurt Toyga Çorba\n🍛 Izgara Tavuk Biftek + Patates Salata\n🍚 Cevizli Erişte\n🍮 Meyve\n\n🏛️ Gazi Üniversitesi · 1200 kcal\n🥣 Domates Çorbası\n🍛 Beşamelli Karnabahar\n🥗 Beşamelli Sebze\n🍚 Pirinç Pilavı\n🍮 Meyve\n\n🏛️ Hacettepe Üniversitesi · 1126 kcal\n🥣 Mercimek Çorbası\n🍛 Fırın Patates\n🍚 Havuç Salata\n🍮 Meyve\n\nAfiyet olsun! 😋\n\n📌 Kaynak: Ankara Üniversitesi SKS, Gazi Üniversitesi SKS, Hacettepe Üniversitesi Beslenme. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.\n📷 Görseller: Pixabay\n\n#ankara #yemekhane #ankaraüniversitesi #gaziüniversitesi #hacettepeüniversitesi #gününmenüsü #üniversite",
+   "missing": [],
+   "cards": 13,
+   "photos": 12,
+   "builtOn": "2026-12-25"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "SOURCE_ERROR",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "UPSTREAM",
+     "message": "Gençlik Sofrası sayfası alınamadı (HTTP 403)."
+    }
+   ],
+   "builtOn": "2026-12-25"
+  },
+  "kyk": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-25/kyk-cbce406752.jpg",
+   "caption": "🏠 KYK Ankara yurt menüsü | 25 Aralık 2026 Cuma\n\n🕒 Kahvaltı · 650–850 kcal\n🍳 Sade Omlet\n🍳 Tepsi Kumpir\n🍳 Pişi + Sürülebilir Çikolata\n🍳 Yöresel Peynir\n🍳 Siyah Zeytin (ya da Yeşil Zeytin)\n\n🕒 Akşam Yemeği · 1100–1500 kcal\n🥣 Tarhana Çorba (ya da Etli Düğün Çorbası)\n🥗 Etsiz Kuru Fasulye (ya da Kaşarlı Sebze Graten)\n🍚 Tereyağlı Şehriyeli Pirinç Pilavı\n🍚 Yoğurt\n🍮 Portakallı Revani\n\nAfiyet olsun! 😋\n\n📌 Kaynak: kepce.org. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.\nℹ️ KYK menüleri resmî bir kaynaktan değil, kepce.org topluluk verisinden alınır; yurdunuzdaki liste esastır.\n📷 Görseller: Pixabay\n\n#kyk #kykyurt #ankara #yurtmenüsü #öğrenci #gününmenüsü",
+   "missing": [],
+   "cards": 10,
+   "photos": 9,
+   "builtOn": "2026-12-25"
+  }
+ }
+}
