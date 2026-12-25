@@ -211,7 +211,7 @@ function cardNode(c, t) {
     ? img(c.src, w, photoH, { objectFit: 'cover' })
     : div(
         { width: w, height: photoH, alignItems: 'center', justifyContent: 'center', backgroundImage: `linear-gradient(135deg, ${t.ph1}, ${t.ph2})` },
-        div({ fontFamily: DISPLAY, fontWeight: 800, fontSize: Math.round(Math.min(photoH, w) * 0.36), color: t.initial }, upperTr(item.name[0] || '?'))
+        c.emoji && img(c.emoji, Math.round(Math.min(photoH, w) * 0.62), Math.round(Math.min(photoH, w) * 0.62))
       );
   const note = showNote && item.note ? fitNote(item.note, w - 28, noteSize) : null;
   return div(
@@ -355,6 +355,9 @@ export async function renderPost(spec) {
       c.item.photo = null;
     }
   });
+  for (const c of cards) {
+    if (!c.src && c.item.emoji) c.emoji = `data:image/png;base64,${(await sharp(c.item.emoji).resize(400, 400).png().toBuffer()).toString('base64')}`;
+  }
   // Kartta gösterilmeyen (taşan) yemeklerin fotoğrafı kullanılmadı: kaynakçada da yer almasın.
   const shownItems = new Set(cards.map((c) => c.item));
   for (const s of spec.sections) for (const it of s.items) if (!shownItems.has(it)) it.photo = null;

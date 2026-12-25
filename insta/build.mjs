@@ -11,8 +11,9 @@ import { POSTS } from './api/_lib/posts.js';
 import { SOURCES } from './api/_lib/sources/index.js';
 import { makeItem, noMenu } from './api/_lib/sources/common.js';
 import { searchPixabay } from './api/_lib/photo-search.js';
-import { categoryKey, entryFor, loadImageIndex, needsCredit } from '../src/images.mjs';
+import { categoryKey, dishKey, entryFor, loadImageIndex, mainDish, needsCredit } from '../src/images.mjs';
 import { renderPost } from './api/_lib/render.js';
+import { emojiFile } from './emoji.mjs';
 import { buildCaption } from './api/_lib/caption.js';
 
 const DOCS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs');
@@ -46,7 +47,10 @@ async function load(part, date) {
   if (!meal?.items?.length) return SOURCES[part].load(date);
   const items = meal.items
     .filter((i) => !/^(ekmek|su)$/i.test(i.name.replace(/\(.*\)/, '').trim()))
-    .map((i, n, all) => makeItem(i.name, { category: category(i.category), calories: i.kcal, splitSlash: true, position: n, total: all.length }));
+    .map((i, n, all) => ({
+      ...makeItem(i.name, { category: category(i.category), calories: i.kcal, splitSlash: true, position: n, total: all.length }),
+      menuCategory: /^TATLI/.test(i.category || '') ? 'tatli' : undefined, // adından anlaşılmayan tatlılar ("Pembe Sultan") için
+    }));
   return {
     source: { label: u.source, url: data.officialPage || data.sourceUrl },
     sections: [{ id: part, label: u.label, short: u.short, meta: meal.totalKcal ? `${meal.totalKcal} kcal` : '', items }],
@@ -62,7 +66,7 @@ async function buildPost(id, date) {
   if (ok.length < post.min || !sections.length) {
     return { ok: false, reason: missing.every((m) => m.reason === 'NO_MENU') ? 'NO_MENU' : 'SOURCE_ERROR', missing };
   }
-  for (const it of sections.flatMap((s) => s.items)) it.photo = await photoFor(it.name);
+  for (const it of sections.flatMap((s) => s.items)) { it.photo = await photoFor(it.name); it.emoji = emojiFile(it); }
   const lowRes = sections.some((s) => s.items.some((i) => i.photo?.lowRes));
   const { jpeg, photos, cards } = await renderPost({
     title: post.title, kicker: post.kicker, theme: post.theme, date,
@@ -79,7 +83,7 @@ async function buildPost(id, date) {
 }
 
 // Yalnızca sitenin denetlenmiş yemek görselleri kullanılır (docs/img/yemek/index.json); serbest arama yapılmaz.
-// Listede olmayan yemek fotoğrafsız, sade kartla çizilir. Atıf gerektiren görseller sitede olduğu gibi atlanır.
+// Listede olmayan yemek fotoğrafsız, yemeğe uygun emojiyle çizilir (emoji.mjs). Atıf gerektiren görseller sitede olduğu gibi atlanır.
 const index = await loadImageIndex(DOCS);
 const PHOTO_DIR = path.join(IMAGE_OUT, 'foto'); // Pixabay fotoğrafları bir kez indirilir, burada kalır
 await fs.mkdir(PHOTO_DIR, { recursive: true });
@@ -107,12 +111,35 @@ async function download(id) {
   }
   return null;
 }
+// Yanıltıcı eşleşmeler: bu fotoğraf yalnızca adı koşula uyan yemekte kullanılır, yoksa emoji çizilir.
+const ONLY_IF = {
+  'kategori-tatli.webp': /^$/, // genel pasta fotoğrafı: revani, sütlaç vb. için yanlış
+  'haslanmis-yumurta.webp': /yumurta/,
+  'meyve.webp': /meyve(?! suyu)/, // muz, mandalina vb. için şeftali fotoğrafı konmaz
+  'siyah-zeytin.webp': /zeytin(?!yağ)/,
+  'pirasali-borek.webp': /börek|böreği/,
+  'ekmek.webp': /^(?!.*(balık|tost|döner|köfte)).*ekmek/,
+};
+const usable = (e, name) => e?.file && !needsCredit(e) && (ONLY_IF[e.file]?.test(name.toLocaleLowerCase('tr')) ?? true);
+// Tek başına yemeği anlatmayan kelimeler: "Domates Soslu X" için domates fotoğrafı konmaz.
+const GARNISH = new Set(['domates', 'salatalık', 'turşu', 'ekmek', 'çay', 'meyve', 'yoğurt', 'ayran']);
+const ALIAS = { kumpir: 'kategori patates', böreği: 'pırasalı börek', börek: 'pırasalı börek' };
+/** Önce tam ad, sonra adın sonundan başlayarak kelime grupları ve tek kelimeler; hepsi denetlenmiş listeden. */
+function findEntry(name) {
+  const words = dishKey(mainDish(name)).split(' ').filter(Boolean);
+  const keys = [];
+  for (let len = words.length - 1; len >= 1; len--) {
+    for (let i = words.length - len; i >= 0; i--) {
+      if (len === 1 && i < words.length - 1 && GARNISH.has(words[i])) continue;
+      const k = words.slice(i, i + len).join(' ');
+      keys.push(k, ALIAS[k]);
+    }
+  }
+  return [entryFor(index, name), index.items[categoryKey(name)], ...keys.map((k) => k && index.items[k])].find((e) => usable(e, name));
+}
 async function photoFor(name) {
-  let e = entryFor(index, name);
-  if (e && needsCredit(e)) e = index.items[categoryKey(name)];
-  if (!e?.file || needsCredit(e)) return null;
-  if (e.file === 'kategori-tatli.webp') return null; // genel pasta fotoğrafı: revani, sütlaç vb. için yanıltıcı
-  if (/omlet/i.test(name) && /haslanmis-yumurta/.test(e.file)) return null;
+  const e = findEntry(name);
+  if (!e) return null; // kartta emoji çizilir
   const small = path.join(DOCS, 'img', 'yemek', e.file);
   if (!e.pixabayId) return { id: e.file, source: e.source, render: small };
   if (!downloads.has(e.pixabayId)) downloads.set(e.pixabayId, download(e.pixabayId));
