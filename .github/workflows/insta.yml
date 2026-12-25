@@ -5,6 +5,9 @@ on:
   schedule:
     # GitHub zamanlayıcısı gecikebildiği için sık denenir; hazır post yeniden üretilmez.
     - cron: "43 * * * *"
+  push:
+    branches: [main]
+    paths: ["insta/genclik-menu.txt"]
   workflow_dispatch:
     inputs:
       force:
@@ -43,7 +46,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_KEY }}
           PUBLIC_SITE_URL: https://ogrenciyemek.com
           IMAGE_OUT: ${{ runner.temp }}/gorsel
-          FORCE: ${{ inputs.force && '1' || '' }}
+          FORCE: ${{ (inputs.force || github.event_name == 'push') && '1' || '' }}
         run: node insta/build.mjs
 
       - name: Yayınla

@@ -14,6 +14,8 @@ import { searchPixabay } from './api/_lib/photo-search.js';
 import { categoryKey, dishKey, entryFor, loadImageIndex, mainDish, needsCredit } from '../src/images.mjs';
 import { renderPost } from './api/_lib/render.js';
 import { emojiFile } from './emoji.mjs';
+import { parseGenclikText } from './genclik-metin.mjs';
+import { foldTr } from './js/food-utils.js';
 import { buildCaption } from './api/_lib/caption.js';
 
 const DOCS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs');
@@ -37,7 +39,17 @@ const category = (c = '') => {
   if (/^ANA/.test(c)) return 'ana';
   return undefined; // addan tahmin edilir
 };
+async function loadGenclik(date) {
+  const text = await fs.readFile(new URL('./genclik-menu.txt', import.meta.url), 'utf8').catch(() => '');
+  const list = parseGenclikText(text, todayIstanbul())[date];
+  if (!list) throw noMenu('insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı).');
+  return {
+    source: { label: 'Ankara Büyükşehir Belediyesi Sosyal Hizmetler', url: 'https://sosyalhizmetler.ankara.bel.tr/hizmetler/genclik-sofralari' },
+    sections: [{ id: 'genclik', label: 'Gençlik Sofrası', short: 'GS', meta: 'Akşam 17.00–20.00', items: list.map((n, i) => makeItem(n, { position: i, total: list.length })) }],
+  };
+}
 async function load(part, date) {
+  if (part === 'genclik') return loadGenclik(date);
   const u = UNI[part];
   if (!u) return SOURCES[part].load(date);
   const data = await readJson(path.join(DOCS, 'data', `${u.file}.json`));
@@ -121,21 +133,24 @@ const ONLY_IF = {
   'ekmek.webp': /^(?!.*(balık|tost|döner|köfte)).*ekmek/,
 };
 const usable = (e, name) => e?.file && !needsCredit(e) && (ONLY_IF[e.file]?.test(name.toLocaleLowerCase('tr')) ?? true);
-// Tek başına yemeği anlatmayan kelimeler: "Domates Soslu X" için domates fotoğrafı konmaz.
-const GARNISH = new Set(['domates', 'salatalık', 'turşu', 'ekmek', 'çay', 'meyve', 'yoğurt', 'ayran']);
-const ALIAS = { kumpir: 'kategori patates', böreği: 'pırasalı börek', börek: 'pırasalı börek' };
-/** Önce tam ad, sonra adın sonundan başlayarak kelime grupları ve tek kelimeler; hepsi denetlenmiş listeden. */
+// Yemeğin türü adın sonundadır: "Kadınbudu Köfte" → köfte, "Mantarlı Tavuk Çorbası" → çorba.
+const TYPES = [
+  [/corba/, 'kategori çorba'], [/kofte/, 'tepsi köfte'], [/bulgur/, 'bulgur pilavı'], [/pilav/, 'pirinç pilavı'], [/makarna|eriste|spagetti/, 'makarna'],
+  [/bore[kg]/, 'pırasalı börek'], [/salata|piyaz/, 'kategori salata'], [/keba[pb]|doner|durum/, 'kategori kebap'],
+  [/guvec/, 'kategori güveç'], [/kumpir/, 'kategori patates'],
+];
+const typeOf = (text) => TYPES.find(([re]) => re.test(foldTr(text)))?.[1];
+/**
+ * Baştaki kelime tek başına ASLA aranmaz ("Kadınbudu", "Domates Soslu…"). Sıra:
+ * 1) yemeğin kendisi ya da adın sonundaki bilinen yemek, 2) son kelimenin türü,
+ * 3) adın içinde geçen tür (çorba, köfte…), 4) sitenin ana malzeme kuralı. Hepsi denetlenmiş listeden.
+ */
 function findEntry(name) {
-  const words = dishKey(mainDish(name)).split(' ').filter(Boolean);
-  const keys = [];
-  for (let len = words.length - 1; len >= 1; len--) {
-    for (let i = words.length - len; i >= 0; i--) {
-      if (len === 1 && i < words.length - 1 && GARNISH.has(words[i])) continue;
-      const k = words.slice(i, i + len).join(' ');
-      keys.push(k, ALIAS[k]);
-    }
-  }
-  return [entryFor(index, name), index.items[categoryKey(name)], ...keys.map((k) => k && index.items[k])].find((e) => usable(e, name));
+  const main = mainDish(name);
+  const byRule = index.items[categoryKey(name)];
+  const known = entryFor(index, main); // yan ürün ("… - Yoğurt") fotoğrafı belirlemez
+  const last = dishKey(main).split(' ').pop();
+  return [index.items[dishKey(name)], known !== byRule && known, index.items[typeOf(last)], index.items[typeOf(main)], byRule].find((e) => usable(e, name));
 }
 async function photoFor(name) {
   const e = findEntry(name);
