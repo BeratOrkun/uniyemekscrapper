@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25T14:19:14.828Z",
+ "updated": "2026-12-25T14:23:54.851Z",
  "posts": {
   "universiteler": {
    "ok": true,
@@ -13,15 +13,13 @@
    "builtOn": "2026-12-25"
   },
   "genclik": {
-   "ok": false,
-   "reason": "SOURCE_ERROR",
-   "missing": [
-    {
-     "source": "genclik",
-     "reason": "UPSTREAM",
-     "message": "Gençlik Sofrası sayfası alınamadı (HTTP 403)."
-    }
-   ],
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-25/genclik-c7cf45e357.jpg",
+   "caption": "🍲 Gençlik Sofrası akşam menüsü | 25 Aralık 2026 Cuma\n\n📍 100. Yıl (Kızılay), Sıhhiye, Anıttepe ve Gazi Gençlik Sofraları · hafta içi 17.00–20.00 · üniversite öğrencilerine ücretsiz (başvuru gerekli)\n\n🥣 Etli Lebeniye Çorba\n🍛 Etli Kuru Fasulye\n🍚 Bulgur Pilavı\n🍚 Yoğurt\n🍮 Mandalina\n\nAfiyet olsun! 😋\n\n📌 Kaynak: Ankara Büyükşehir Belediyesi Sosyal Hizmetler. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.\n📷 Görseller: Pixabay\n\n#ankara #gençliksofrası #öğrenci #ankarabüyükşehir #akşamyemeği #gününmenüsü",
+   "missing": [],
+   "cards": 5,
+   "photos": 4,
+   "lowRes": false,
    "builtOn": "2026-12-25"
   },
   "kyk": {

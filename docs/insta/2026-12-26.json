@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-25T14:19:22.430Z",
+ "updated": "2026-12-25T14:24:02.353Z",
  "posts": {
   "universiteler": {
    "ok": false,
@@ -21,12 +21,12 @@
   },
   "genclik": {
    "ok": false,
-   "reason": "SOURCE_ERROR",
+   "reason": "NO_MENU",
    "missing": [
     {
      "source": "genclik",
-     "reason": "UPSTREAM",
-     "message": "Gençlik Sofrası sayfası alınamadı (HTTP 403)."
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
    "builtOn": "2026-12-25"
