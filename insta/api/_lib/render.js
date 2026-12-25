@@ -92,9 +92,13 @@ function cutleryIcon(color) {
 }
 
 // ---------------------------------------------------------------- görseller
-const IMG_HOSTS = [/^beratorkun\.github\.io$/, /^cdn\.pixabay\.com$/, /^pixabay\.com$/, /^upload\.wikimedia\.org$/, /^thumb\.wikimedia\.org$/];
+const IMG_HOSTS = [/^cdn\.pixabay\.com$/, /^pixabay\.com$/, /^upload\.wikimedia\.org$/, /^thumb\.wikimedia\.org$/];
 
 async function loadTile(url, w, h) {
+  if (url.startsWith('/')) {
+    const local = await sharp(url).rotate().resize(w, h, { fit: 'cover', position: sharp.strategy.attention }).jpeg({ quality: 88 }).toBuffer();
+    return `data:image/jpeg;base64,${local.toString('base64')}`;
+  }
   const host = new URL(url).hostname;
   if (!IMG_HOSTS.some((re) => re.test(host))) throw new Error(`İzin verilmeyen görsel adresi: ${host}`);
   const headers = { Accept: 'image/avif,image/webp,image/jpeg,image/*;q=0.8' };
