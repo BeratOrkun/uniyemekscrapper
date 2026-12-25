@@ -8,7 +8,8 @@ import { classifyDish, cleanDishName, foldTr, titleCaseTr } from '../../../js/fo
  *   note : kartta adın altına yazılabilecek ek ("+ Köz Domates, Biber, Soğan" ya da "ya da Tutmaç Çorba")
  */
 export function makeItem(raw, { category, calories = null, alts = [], splitSlash = false, position = -1, total = 0 } = {}) {
-  let full = cleanDishName(titleCaseTr(String(raw))).name;
+  // Uzun tarif notları ("(80-100 gr hamburger ekmeği içerisinde…)") yemeğin adı değildir.
+  let full = cleanDishName(titleCaseTr(String(raw).replace(/\s*\([^)]{20,}\)/g, ''))).name;
   if (splitSlash) full = full.replace(/\s+\/\s+/g, ' + ');
   const [name, ...extras] = full.split(' + ');
   const altNames = alts.map((a) => cleanDishName(titleCaseTr(a)).name.split(' + ')[0]).filter(Boolean);

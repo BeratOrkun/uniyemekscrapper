@@ -19,7 +19,7 @@ function photoCredits(sections, { detailed = true } = {}) {
 
 export function buildCaption(post, { date, sections, sources }) {
   const d = trDateParts(date);
-  const head = [`${post.captionTitle} | ${d ? d.long : date}`, ''];
+  const head = [post.captionTitle.replace('{n}', sections.length), '', `📅 ${d ? d.long : date}`, ''];
   if (post.captionIntro) head.push(post.captionIntro, '');
   const body = [];
   for (const s of sections) {
@@ -30,7 +30,7 @@ export function buildCaption(post, { date, sections, sources }) {
     body.push('');
   }
   const tail = [
-    'Afiyet olsun! 😋',
+    'Postu beğenirseniz seviniriz, afiyet olsun <3',
     '',
     `📌 Kaynak: ${sources.map((s) => s.label).join(', ')}. Menülerde değişiklik olabilir; yemekhanedeki liste esastır.`,
   ];

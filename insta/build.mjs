@@ -130,6 +130,7 @@ const ONLY_IF = {
   'meyve.webp': /meyve(?! suyu)/, // muz, mandalina vb. için şeftali fotoğrafı konmaz
   'siyah-zeytin.webp': /zeytin(?!yağ)/,
   'pirasali-borek.webp': /börek|böreği/,
+  'kategori-patates.webp': /^(?!.*(kızart|cips)).*(patates|kumpir)/, // haşlanmış patates fotoğrafı
   'ekmek.webp': /^(?!.*(balık|tost|döner|köfte)).*ekmek/,
 };
 const usable = (e, name) => e?.file && !needsCredit(e) && (ONLY_IF[e.file]?.test(name.toLocaleLowerCase('tr')) ?? true);
@@ -137,7 +138,7 @@ const usable = (e, name) => e?.file && !needsCredit(e) && (ONLY_IF[e.file]?.test
 const TYPES = [
   [/corba/, 'kategori çorba'], [/kofte/, 'tepsi köfte'], [/bulgur/, 'bulgur pilavı'], [/pilav/, 'pirinç pilavı'], [/makarna|eriste|spagetti/, 'makarna'],
   [/bore[kg]/, 'pırasalı börek'], [/salata|piyaz/, 'kategori salata'], [/keba[pb]|doner|durum/, 'kategori kebap'],
-  [/guvec/, 'kategori güveç'], [/kumpir/, 'kategori patates'],
+  [/hamburger/, 'hamburger turşu'], [/guvec/, 'kategori güveç'], [/patates kavurma|kumpir/, 'kategori patates'],
 ];
 const typeOf = (text) => TYPES.find(([re]) => re.test(foldTr(text)))?.[1];
 /**
@@ -150,13 +151,14 @@ function findEntry(name) {
   const byRule = index.items[categoryKey(name)];
   const known = entryFor(index, main); // yan ürün ("… - Yoğurt") fotoğrafı belirlemez
   const last = dishKey(main).split(' ').pop();
+  if (/patates kavurma/.test(foldTr(main))) return index.items['kategori patates']; // "kavurma" burada et değil
   return [index.items[dishKey(name)], known !== byRule && known, index.items[typeOf(last)], index.items[typeOf(main)], byRule].find((e) => usable(e, name));
 }
 async function photoFor(name) {
   const e = findEntry(name);
   if (!e) return null; // kartta emoji çizilir
   const small = path.join(DOCS, 'img', 'yemek', e.file);
-  if (!e.pixabayId) return { id: e.file, source: e.source, render: small };
+  if (!e.pixabayId) return { id: e.file, source: e.source, author: e.author, license: e.license, render: small };
   if (!downloads.has(e.pixabayId)) downloads.set(e.pixabayId, download(e.pixabayId));
   const file = await downloads.get(e.pixabayId);
   // İndirilemezse sitedeki 192 px kopya kullanılır; post sonraki çalıştırmada yenilenir (lowRes).

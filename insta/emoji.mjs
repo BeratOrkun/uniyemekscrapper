@@ -33,6 +33,8 @@ export const RULES = [
   [/pisi|bazlama|lavas|pide|lahmacun/, 'flatbread'],
   [/pizza/, 'pizza'],
   [/hamburger|burger/, 'hamburger'],
+  [/sosis/, 'hot-dog'],
+  [/patates.*kizart|parmak patates|patates cips/, 'french-fries'],
   [/tost|sandvic/, 'sandwich'],
   [/durum|tantuni|doner|wrap/, 'burrito'],
   [/ekmek/, 'bread'],

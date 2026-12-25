@@ -49,7 +49,7 @@ export function parseKepce(json, date) {
     );
     const lo = entry.calorie_range_min;
     const hi = entry.calorie_range_max;
-    const meta = lo && hi ? `${lo}–${hi} kcal` : hi || lo ? `${hi || lo} kcal` : '';
+    const meta = lo && hi && lo !== hi ? `${lo}–${hi} kcal` : hi || lo ? `${hi || lo} kcal` : '';
     if (items.length) sections.push({ id: meal.id, label: meal.label, short: meal.label[0], meta, items });
   }
   return sections;
