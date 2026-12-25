@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sıradaki Instagram postları</title>
+<style>
+body{margin:0;background:#f4f5f7;color:#16202c;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:28px 0 12px}p{margin:0;color:#556}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;align-items:start}
+.k{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e2e5ea}
+.k img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}.i{padding:12px 14px}
+.i b{display:block}.gecti{opacity:.5}summary{cursor:pointer;color:#0b5cad;margin-top:6px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.45 inherit;font-family:inherit;margin:8px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Sıradaki Instagram postları</h1>
+<p id="d" role="status">Yükleniyor…</p>
+<div id="l"></div>
+</main>
+<script>
+// Make'in okuduğu dosyaların aynısını gösterir. Saatler Make'teki zamanlamayla aynı tutulmalıdır.
+(async function () {
+  var ist = function (n) { return new Date(Date.now() + n * 864e5).toLocaleDateString("en-CA", { timeZone: "Europe/Istanbul" }); };
+  var saat = Number(new Date().toLocaleString("en-GB", { timeZone: "Europe/Istanbul", hour: "2-digit", hour12: false }));
+  var oku = function (g) { return fetch(g + ".json?" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); };
+  var bugun = await oku(ist(0)), yarin = await oku(ist(1)), l = document.getElementById("l");
+  var el = function (t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  var plan = [
+    ["Bugün", [[9, "KYK", bugun, "kyk"], [10, "Üniversiteler", bugun, "universiteler"], [15, "Gençlik Sofrası", bugun, "genclik"], [21, "Üniversiteler (yarının menüsü)", yarin, "universiteler_yarin"], [23, "KYK (yarının menüsü)", yarin, "kyk_yarin"]]],
+    ["Yarın", [[9, "KYK", yarin, "kyk"], [10, "Üniversiteler", yarin, "universiteler"], [15, "Gençlik Sofrası", yarin, "genclik"]]]
+  ];
+  plan.forEach(function (b, gun) {
+    l.append(el("h2", "", b[0])); var g = el("div", "g"); l.append(g);
+    b[1].forEach(function (p) {
+      var post = p[2] && p[2].posts[p[3]], gecti = gun === 0 && saat > p[0], k = el("div", "k" + (gecti ? " gecti" : "")), i = el("div", "i");
+      if (post && post.ok) { var im = el("img"); im.src = post.imageUrl; im.alt = p[1] + " postu"; im.loading = "lazy"; k.append(im); }
+      i.append(el("b", "", String(p[0]).padStart(2, "0") + ":00 · " + p[1]));
+      i.append(el("p", "", post && post.ok ? (gecti ? "Saati geçti" : "Hazır") : post && post.reason === "NO_MENU" ? "Menü yok, paylaşılmaz" : "Henüz hazır değil"));
+      if (post && post.ok) { var d = el("details"); d.append(el("summary", "", "Açıklamayı göster"), el("pre", "", post.caption)); i.append(d); }
+      k.append(i); g.append(k);
+    });
+  });
+  document.getElementById("d").textContent = "Make bu görselleri ve açıklamaları paylaşır. Yarın akşamın postları gece hazırlanır.";
+})();
+</script>
+</body>
+</html>
