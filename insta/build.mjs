@@ -111,6 +111,7 @@ async function photoFor(name) {
   let e = entryFor(index, name);
   if (e && needsCredit(e)) e = index.items[categoryKey(name)];
   if (!e?.file || needsCredit(e)) return null;
+  if (e.file === 'kategori-tatli.webp') return null; // genel pasta fotoğrafı: revani, sütlaç vb. için yanıltıcı
   if (/omlet/i.test(name) && /haslanmis-yumurta/.test(e.file)) return null;
   const small = path.join(DOCS, 'img', 'yemek', e.file);
   if (!e.pixabayId) return { id: e.file, source: e.source, render: small };
