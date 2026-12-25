@@ -1,0 +1,64 @@
+name: Instagram postlarını üret
+
+# Bugünün ve yarının postlarını hazırlar; Make sabah docs/insta/<tarih>.json dosyasını okur.
+on:
+  schedule:
+    # GitHub zamanlayıcısı gecikebildiği için sık denenir; hazır post yeniden üretilmez.
+    - cron: "43 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Hazır postları da yeniden üret"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insta
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: insta/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: insta
+
+      - name: Önceki görselleri al
+        run: |
+          mkdir -p "$RUNNER_TEMP/gorsel"
+          if git fetch --depth 1 origin insta-gorsel; then git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/gorsel"; fi
+
+      - name: Postları üret
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_KEY }}
+          PUBLIC_SITE_URL: https://ogrenciyemek.com
+          IMAGE_OUT: ${{ runner.temp }}/gorsel
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: node insta/build.mjs
+
+      - name: Yayınla
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/insta
+          if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git commit -q -m "Instagram postları güncellendi"
+          # Önce görseller: tek commit'lik dal, geçmiş tutulmaz.
+          tree=$(GIT_INDEX_FILE="$RUNNER_TEMP/idx" GIT_WORK_TREE="$RUNNER_TEMP/gorsel" sh -c 'cd "$GIT_WORK_TREE" && GIT_DIR="$GITHUB_WORKSPACE/.git" git add -A . && GIT_DIR="$GITHUB_WORKSPACE/.git" git write-tree')
+          git push -f origin "$(git commit-tree "$tree" -m 'Instagram görselleri'):refs/heads/insta-gorsel"
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase -X theirs origin main || git rebase --abort
+            sleep $((i * 5))
+          done
+          echo "::error::Push 3 denemede başarısız oldu."; exit 1
