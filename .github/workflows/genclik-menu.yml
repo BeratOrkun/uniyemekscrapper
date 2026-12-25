@@ -1,0 +1,47 @@
+name: Gençlik Sofrası menüsünü kaydet
+
+# ogrenciyemek.com/genclik-aktar/ sayfasından açılan kaydı işler. Yalnızca depo sahibinin kaydı kabul edilir.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: genclik-menu
+  cancel-in-progress: false
+
+jobs:
+  kaydet:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Gençlik Sofrası menüsü')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NO: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+      - name: Menüyü yaz
+        env:
+          MENU: ${{ github.event.issue.body }}
+        run: node insta/genclik-kaydet.mjs
+      - name: Kaydet ve görselleri başlat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add insta/genclik-menu.txt
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Gençlik Sofrası menüsü güncellendi"
+            for i in 1 2 3; do git push origin HEAD:main && break; git pull --rebase origin main; done
+            test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          fi
+          gh workflow run insta.yml -f force=true
+          gh issue close "$NO" -c "Menü kaydedildi, görseller hazırlanıyor."
+      - name: Hata bildir
+        if: failure()
+        run: gh issue comment "$NO" -b "Menü kaydedilemedi. Metinde tarih ve yemekler okunamadı ya da GitHub'a yazılamadı."
