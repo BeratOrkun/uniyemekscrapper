@@ -87,7 +87,7 @@ async function buildPost(id, date) {
     hideCredits: true, // kaynaklar görselde değil, açıklamada yazar (kepce.org atıf ister)
     sections,
   });
-  const caption = buildCaption(post, { date, sections, sources: ok.map((r) => r.source) });
+  const caption = buildCaption(post, { date, sections });
   const file = `${date}/${id}-${crypto.createHash('sha256').update(jpeg).digest('hex').slice(0, 10)}.jpg`;
   await fs.mkdir(path.join(IMAGE_OUT, date), { recursive: true });
   await fs.writeFile(path.join(IMAGE_OUT, file), jpeg);

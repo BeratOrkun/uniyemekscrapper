@@ -31,7 +31,7 @@ export const POSTS = {
     kicker: 'Ankara · Kahvaltı & Akşam',
     sourceShort: { kyk: 'kepce.org' },
     captionTitle: 'KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç?',
-    note: 'KYK menüleri resmî bir kaynaktan değil, kepce.org topluluk verisinden alınır; yurdunuzdaki liste esastır.',
+    note: 'Menü: kepce.org', // kepce.org API'si adının görünür yazılmasını şart koşar; kaldırmayın
     hashtags: ['#kyk', '#kykyemek', '#kykankara', '#kykyurt', '#yurtyemekleri'],
   },
 };
