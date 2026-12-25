@@ -10,10 +10,10 @@ import { todayIstanbul } from './api/_lib/dates.js';
 import { POSTS } from './api/_lib/posts.js';
 import { SOURCES } from './api/_lib/sources/index.js';
 import { makeItem, noMenu } from './api/_lib/sources/common.js';
-import { createPhotoPicker } from './api/_lib/photo-pick.js';
+import { searchPixabay } from './api/_lib/photo-search.js';
+import { categoryKey, entryFor, loadImageIndex, needsCredit } from '../src/images.mjs';
 import { renderPost } from './api/_lib/render.js';
 import { buildCaption } from './api/_lib/caption.js';
-import { foldTr } from './js/food-utils.js';
 
 const DOCS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'docs');
 const JSON_DIR = path.join(DOCS, 'insta');
@@ -53,7 +53,7 @@ async function load(part, date) {
   };
 }
 
-async function buildPost(id, date, picker) {
+async function buildPost(id, date) {
   const post = POSTS[id];
   const res = await Promise.all(post.parts.map((part) => load(part, date).then((r) => ({ part, ...r }), (error) => ({ part, error }))));
   const ok = res.filter((r) => !r.error);
@@ -62,7 +62,7 @@ async function buildPost(id, date, picker) {
   if (ok.length < post.min || !sections.length) {
     return { ok: false, reason: missing.every((m) => m.reason === 'NO_MENU') ? 'NO_MENU' : 'SOURCE_ERROR', missing };
   }
-  await picker.assign(sections.flatMap((s) => s.items));
+  for (const it of sections.flatMap((s) => s.items)) it.photo = await photoFor(it.name);
   const { jpeg, photos, cards } = await renderPost({
     title: post.title, kicker: post.kicker, theme: post.theme, date,
     handle: process.env.IG_HANDLE || '@ogrenciyemek.com_',
@@ -77,11 +77,24 @@ async function buildPost(id, date, picker) {
   return { ok: true, imageUrl: `${IMAGE_BASE}/${file}`, caption, missing, cards, photos };
 }
 
-// Sitede kullanılan, elle denetlenmiş Pixabay fotoğrafları öncelikli gelir.
-const index = await readJson(path.join(DOCS, 'img', 'yemek', 'index.json'));
-const seeds = {};
-for (const e of Object.values(index?.items || {})) {
-  if (e.pixabayId && e.name) seeds[foldTr(e.name)] = { at: e.at, photo: { id: `pixabay:${e.pixabayId}`, source: 'pixabay', score: 1 } };
+// Yalnızca sitenin denetlenmiş yemek görselleri kullanılır (docs/img/yemek/index.json); serbest arama yapılmaz.
+// Listede olmayan yemek fotoğrafsız, sade kartla çizilir. Atıf gerektiren görseller sitede olduğu gibi atlanır.
+const SITE_IMG = 'https://beratorkun.github.io/uniyemekscrapper/img/yemek/';
+const index = await loadImageIndex(DOCS);
+const pixabay = new Map(); // id -> Promise (aynı fotoğraf bir kez istenir)
+async function photoFor(name) {
+  let e = entryFor(index, name);
+  if (e && needsCredit(e)) e = index.items[categoryKey(name)];
+  if (!e?.file || needsCredit(e)) return null;
+  if (/omlet/i.test(name) && /haslanmis-yumurta/.test(e.file)) return null;
+  const own = { id: e.file, source: e.source, render: SITE_IMG + e.file };
+  if (!e.pixabayId) return own;
+  // Listedeki dosya 192 px; afiş için aynı fotoğrafın büyüğü Pixabay'den alınır.
+  if (!pixabay.has(e.pixabayId)) {
+    pixabay.set(e.pixabayId, searchPixabay({ id: String(e.pixabayId) }).then((r) => r.hits[0], (err) => { console.log('pixabay', e.pixabayId, err.message); }));
+  }
+  const hit = await pixabay.get(e.pixabayId);
+  return hit ? { id: hit.id, source: 'pixabay', render: hit.render } : own;
 }
 
 const today = todayIstanbul();
@@ -92,14 +105,13 @@ for (const date of dates) {
   const prev = await readJson(file);
   const posts = {};
   let changed = false;
-  const picker = createPhotoPicker({ deadline: Date.now() + 240_000, log: console.log, memory: { items: structuredClone(seeds) } });
   for (const id of Object.keys(POSTS)) {
     const old = prev?.posts?.[id];
     // Eksiksiz ve o günün sabahında tazelenmiş post yeniden üretilmez.
     const fresh = old?.ok && !old.missing.length && (date !== today || old.builtOn === today);
     if (fresh && !process.env.FORCE) { posts[id] = old; continue; }
     let r;
-    try { r = await buildPost(id, date, picker); } catch (e) { console.error(id, e); r = { ok: false, reason: 'ERROR', message: e.message }; }
+    try { r = await buildPost(id, date); } catch (e) { console.error(id, e); r = { ok: false, reason: 'ERROR', message: e.message }; }
     // Kaynak geçici olarak okunamazsa önceden hazırlanmış post korunur; "menü yok" ise korunmaz.
     if (!r.ok && r.reason !== 'NO_MENU' && old?.ok) { posts[id] = old; continue; }
     posts[id] = { ...r, builtOn: today };
@@ -107,7 +119,6 @@ for (const date of dates) {
     console.log(date, id, r.ok ? `ok (${r.photos}/${r.cards} fotoğraf)` : r.reason, JSON.stringify(r.missing || r.message));
   }
   if (changed) await fs.writeFile(file, JSON.stringify({ date, updated: new Date().toISOString(), posts }, null, 1));
-  console.log(date, picker.stats(), [...picker.notes]);
 }
 
 const limit = addDays(today, -KEEP_DAYS);

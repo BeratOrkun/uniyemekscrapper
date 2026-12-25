@@ -92,7 +92,7 @@ function cutleryIcon(color) {
 }
 
 // ---------------------------------------------------------------- görseller
-const IMG_HOSTS = [/^cdn\.pixabay\.com$/, /^pixabay\.com$/, /^upload\.wikimedia\.org$/, /^thumb\.wikimedia\.org$/];
+const IMG_HOSTS = [/^beratorkun\.github\.io$/, /^cdn\.pixabay\.com$/, /^pixabay\.com$/, /^upload\.wikimedia\.org$/, /^thumb\.wikimedia\.org$/];
 
 async function loadTile(url, w, h) {
   const host = new URL(url).hostname;
