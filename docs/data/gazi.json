@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-24T22:54:18.418Z",
+  "updated": "2026-12-25T17:45:14.217Z",
   "days": {
     "2026-11-13": {
       "date": "2026-11-13",
@@ -1687,35 +1687,37 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Kıymalı Bezelye",
+              "name": "Çoban Kavurma",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-sebze.webp"
+              "image": "img/yemek/coban-kavurma.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-et.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Bezelye",
+              "name": "Etsiz Patates",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-sebze.webp"
+              "image": "img/yemek/kategori-patates.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Soslu Makarna",
+              "name": "Melek Pilavı",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/makarna-2.webp"
+              "image": "img/yemek/pirinc-pilavi-2.webp"
             },
             {
               "category": "TATLI / YANINDA",
-              "name": "Yoğurt",
+              "name": "Meyve",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/yogurt.webp"
+              "image": "img/yemek/meyve.webp"
             }
           ],
           "text": null
@@ -1847,37 +1849,35 @@
             },
             {
               "category": "ANA YEMEK",
-              "name": "Mantarlı Çoban Kavurma",
+              "name": "Kıymalı Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/coban-kavurma.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-mantar.webp"
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "ETSİZ ALTERNATİF",
-              "name": "Mantar Kavurma",
+              "name": "Etsiz Bezelye",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-mantar.webp"
+              "image": "img/yemek/kategori-sebze.webp"
             },
             {
               "category": "YARDIMCI YEMEK",
-              "name": "Melek Pilavı",
+              "name": "Soslu Makarna",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
+              "image": "img/yemek/makarna-2.webp"
             },
             {
               "category": "TATLI / YANINDA",
-              "name": "Meyve",
+              "name": "Yoğurt",
               "kcal": null,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "image": "img/yemek/yogurt.webp"
             }
           ],
           "text": null
