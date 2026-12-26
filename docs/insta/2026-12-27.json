@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-27",
+ "updated": "2026-12-26T00:36:25.332Z",
+ "posts": {
+  "universiteler": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2026-12-26"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
+    }
+   ],
+   "builtOn": "2026-12-26"
+  },
+  "kyk": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-27/kyk-b3417e6de4.jpg",
+   "caption": "KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n27 Aralık 2026 Pazar\n\nKahvaltı · 895 kcal\n• Peynirli Omlet\n• Patates Salatası\n• Çikolatalı Milföy Börek\n• Kaşar Peyniri\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 1100–1500 kcal\n• Mercimek Çorbası (ya da Terbiyeli Şehriye Çorba)\n• Macar Gulaş (ya da Mevsim Türlü / Fırın Tavuk But)\n• Tereyağlı Pirinç Pilavı\n• Mısırlı Havuçlu Aysberg Salata\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 9,
+   "photos": 8,
+   "lowRes": false,
+   "builtOn": "2026-12-26"
+  },
+  "universiteler_yarin": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2026-12-26"
+  },
+  "kyk_yarin": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-27/kyk_yarin-b588e2ddf5.jpg",
+   "caption": "KYK Ankara yurtlarında yarın bunlar var, menüyü beğendiniz mi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n27 Aralık 2026 Pazar\n\nKahvaltı · 895 kcal\n• Peynirli Omlet\n• Patates Salatası\n• Çikolatalı Milföy Börek\n• Kaşar Peyniri\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 1100–1500 kcal\n• Mercimek Çorbası (ya da Terbiyeli Şehriye Çorba)\n• Macar Gulaş (ya da Mevsim Türlü / Fırın Tavuk But)\n• Tereyağlı Pirinç Pilavı\n• Mısırlı Havuçlu Aysberg Salata\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 9,
+   "photos": 8,
+   "lowRes": false,
+   "builtOn": "2026-12-26"
+  }
+ }
+}

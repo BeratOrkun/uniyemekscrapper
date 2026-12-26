@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-25T17:30:26.879Z",
+ "updated": "2026-12-26T00:36:10.111Z",
  "posts": {
   "universiteler": {
    "ok": false,
@@ -17,7 +17,7 @@
      "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
     }
    ],
-   "builtOn": "2026-12-25"
+   "builtOn": "2026-12-26"
   },
   "genclik": {
    "ok": false,
@@ -29,7 +29,7 @@
      "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
-   "builtOn": "2026-12-25"
+   "builtOn": "2026-12-26"
   },
   "kyk": {
    "ok": true,
@@ -39,7 +39,7 @@
    "cards": 9,
    "photos": 7,
    "lowRes": false,
-   "builtOn": "2026-12-25"
+   "builtOn": "2026-12-26"
   },
   "universiteler_yarin": {
    "ok": false,
