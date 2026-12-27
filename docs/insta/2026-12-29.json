@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-29",
+ "updated": "2026-12-27T21:36:51.165Z",
+ "posts": {
+  "universiteler": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/universiteler-3cc1b6c5e3.jpg",
+   "caption": "3 üniversitenin bugünkü yemek menüleri, sizce hangisi daha iyi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nAnkara Üniversitesi · 1416 kcal\n• Beypazarı Tarhana Çorba\n• Etli Nohut\n• Bulgur Pilavı + Turşu\n• Çikolatalı Brownie\n\nGazi Üniversitesi · 1250 kcal\n• Domates Çorbası\n• Özbek Pilavı\n• Pirinç Pilavı\n• Kuru Fasülye Piyazı\n• Limonlu İrmik Tatlısı\n\nHacettepe Üniversitesi · 1136 kcal\n• Tarhana Çorbası\n• Julyen Kebap (p.patates)\n• Kırmızı Lahana Havuç Salatası\n• Meyve\n\n#ankaraüniversitesiyemek #gaziüniversitesiyemek #hacettepeüniversitesiyemek #yemekhane #ankara",
+   "missing": [],
+   "cards": 13,
+   "photos": 12,
+   "lowRes": false,
+   "builtOn": "2026-12-28"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
+    }
+   ],
+   "builtOn": "2026-12-28"
+  },
+  "kyk": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/kyk-f29d2b5c20.jpg",
+   "caption": "KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nKahvaltı · 781 kcal\n• Sucuklu Omlet\n• Patates Kavurması\n• Dere Otlu Poğaça\n• Beyaz Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 1100–1500 kcal\n• Şehriye Çorbası (ya da Etli Düğün Çorbası)\n• Etsiz Nohut Yemeği (ya da İmam Bayıldı)\n• Garnitürlü Pirinç Pilavı\n• Cevizli Baklava (ya da Kadayıf)\n• Turşu\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 10,
+   "photos": 8,
+   "lowRes": false,
+   "builtOn": "2026-12-28"
+  },
+  "universiteler_yarin": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/universiteler_yarin-d626e30ed2.jpg",
+   "caption": "3 üniversitenin yarınki yemek menüleri, sizce yarın en iyisi hangisi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nAnkara Üniversitesi · 1416 kcal\n• Beypazarı Tarhana Çorba\n• Etli Nohut\n• Bulgur Pilavı + Turşu\n• Çikolatalı Brownie\n\nGazi Üniversitesi · 1250 kcal\n• Domates Çorbası\n• Özbek Pilavı\n• Pirinç Pilavı\n• Kuru Fasülye Piyazı\n• Limonlu İrmik Tatlısı\n\nHacettepe Üniversitesi · 1136 kcal\n• Tarhana Çorbası\n• Julyen Kebap (p.patates)\n• Kırmızı Lahana Havuç Salatası\n• Meyve\n\n#ankaraüniversitesiyemek #gaziüniversitesiyemek #hacettepeüniversitesiyemek #yemekhane #ankara",
+   "missing": [],
+   "cards": 13,
+   "photos": 12,
+   "lowRes": false,
+   "builtOn": "2026-12-28"
+  },
+  "kyk_yarin": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/kyk_yarin-f41e4eec37.jpg",
+   "caption": "KYK Ankara yurtlarında yarın bunlar var, menüyü beğendiniz mi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nKahvaltı · 781 kcal\n• Sucuklu Omlet\n• Patates Kavurması\n• Dere Otlu Poğaça\n• Beyaz Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 1100–1500 kcal\n• Şehriye Çorbası (ya da Etli Düğün Çorbası)\n• Etsiz Nohut Yemeği (ya da İmam Bayıldı)\n• Garnitürlü Pirinç Pilavı\n• Cevizli Baklava (ya da Kadayıf)\n• Turşu\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 10,
+   "photos": 8,
+   "lowRes": false,
+   "builtOn": "2026-12-28"
+  }
+ }
+}

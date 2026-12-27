@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-26T23:01:36.695Z",
+ "updated": "2026-12-27T21:36:24.518Z",
  "posts": {
   "universiteler": {
    "ok": true,
@@ -10,7 +10,7 @@
    "cards": 13,
    "photos": 13,
    "lowRes": false,
-   "builtOn": "2026-12-27"
+   "builtOn": "2026-12-28"
   },
   "genclik": {
    "ok": false,
@@ -22,7 +22,7 @@
      "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
-   "builtOn": "2026-12-27"
+   "builtOn": "2026-12-28"
   },
   "kyk": {
    "ok": true,
@@ -32,7 +32,7 @@
    "cards": 9,
    "photos": 6,
    "lowRes": false,
-   "builtOn": "2026-12-27"
+   "builtOn": "2026-12-28"
   },
   "universiteler_yarin": {
    "ok": true,
