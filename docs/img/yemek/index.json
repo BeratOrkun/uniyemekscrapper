@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25T22:54:59.987Z",
+  "updated": "2026-12-27T00:47:35.220Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2378,6 +2378,21 @@
       "bytes": 8154,
       "at": "2026-12-08"
     },
+    "zyt barbunya pilaki": {
+      "name": "Zyt.Barbunya Pilaki",
+      "file": "zyt-barbunya-pilaki.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/barbunya-pilaki-garnit%C3%BCr-meze-812664/",
+      "author": "tohma",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 812664,
+      "via": "pixabay-arama",
+      "matched": "pilaki",
+      "bytes": 3198,
+      "at": "2026-12-27"
+    },
     "zyt brokoli pilaki": {
       "name": "Zyt. Brokoli Pilaki",
       "file": "zyt-brokoli-pilaki.webp",
@@ -2574,6 +2589,10 @@
     "gemici çorba": {
       "name": "Gemici Çorba",
       "checked": "2026-12-10"
+    },
+    "hamburger köfte": {
+      "name": "Hamburger Köfte",
+      "checked": "2026-12-27"
     },
     "hanımağa çorbası": {
       "name": "Hanımağa Çorbası",
