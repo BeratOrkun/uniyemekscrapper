@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27T00:47:35.220Z",
+  "updated": "2026-12-27T23:52:32.350Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2143,6 +2143,22 @@
       "matched": "çökertme kebabı",
       "bytes": 4668,
       "at": "2026-12-08"
+    },
+    "tel şehriye çorba": {
+      "name": "Tel Şehriye Çorba",
+      "file": "sehriye-corba.webp",
+      "source": "wikimedia",
+      "commons": "File:Tavuklu şehriye çorbası.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tavuklu_%C5%9Fehriye_%C3%A7orbas%C4%B1.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "commons-arama",
+      "kind": "tam",
+      "matched": "şehriye çorba",
+      "bytes": 4772,
+      "at": "2026-12-08",
+      "alias": "şehriye çorba"
     },
     "tepsi köfte": {
       "name": "Tepsi Köfte",
