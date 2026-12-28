@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "source": "beslenme.hacettepe.edu.tr",
   "sourceUrl": "https://beslenme.hacettepe.edu.tr/",
-  "updated": "2026-12-27T23:52:19.416Z",
+  "updated": "2026-12-28T17:48:27.579Z",
   "location": {
     "id": 1,
     "name": "Beytepe"
@@ -372,20 +372,28 @@
         },
         "ogle": {
           "time": "11:30 - 14:00",
-          "totalKcal": 1136,
+          "totalKcal": 1618,
           "items": [
             {
               "category": "ÇORBA",
-              "name": "Tarhana Çorbası",
-              "kcal": 208,
+              "name": "Yayla Çorbası",
+              "kcal": 220,
               "description": null,
               "allergens": [
                 {
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                },
+                {
+                  "code": "C",
+                  "description": "Yumurta ve yumurta ürünleri"
+                },
+                {
+                  "code": "D",
+                  "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
               ],
-              "image": "img/yemek/tarhana-corbasi.webp",
+              "image": "img/yemek/yayla-corbasi.webp",
               "imageCredit": true,
               "imageAlt": "img/yemek/kategori-corba.webp"
             },
@@ -406,32 +414,47 @@
               "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "TATLI",
+              "name": "İrmik Helvası-Sütsüz",
+              "kcal": 600,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/irmik-helvasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 1136,
+          "totalKcal": 1618,
           "items": [
             {
               "category": "ÇORBA",
-              "name": "Tarhana Çorbası",
-              "kcal": 208,
+              "name": "Yayla Çorbası",
+              "kcal": 220,
               "description": null,
               "allergens": [
                 {
                   "code": "A",
                   "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                },
+                {
+                  "code": "C",
+                  "description": "Yumurta ve yumurta ürünleri"
+                },
+                {
+                  "code": "D",
+                  "description": "Süt ve süt ürünleri (laktoz dahil)"
                 }
               ],
-              "image": "img/yemek/tarhana-corbasi.webp",
+              "image": "img/yemek/yayla-corbasi.webp",
               "imageCredit": true,
               "imageAlt": "img/yemek/kategori-corba.webp"
             },
@@ -452,19 +475,26 @@
               "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "TATLI",
+              "name": "İrmik Helvası-Sütsüz",
+              "kcal": 600,
               "description": null,
-              "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "allergens": [
+                {
+                  "code": "A",
+                  "description": "Gluten içeren tahıllar: buğday (ör. kılçıksız buğday ve kamut), çavdar, arpa, yulaf veya bunların hibrit türleri ve bunların ürünleri"
+                }
+              ],
+              "image": "img/yemek/irmik-helvasi.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-tatli.webp"
             }
           ],
           "text": null
         },
         "vegan": {
           "time": "11:30 - 14:00",
-          "totalKcal": 766,
+          "totalKcal": 827,
           "items": [
             {
               "category": "VEGAN",
@@ -496,11 +526,11 @@
             },
             {
               "category": "SALATA",
-              "name": "Kış Salatası",
-              "kcal": 123,
+              "name": "Kırmızı Lahana Havuç Salatası",
+              "kcal": 184,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/kategori-salata.webp"
+              "image": "img/yemek/kirmizi-lahana-havuc-salatasi.webp"
             },
             {
               "category": "KUMANYA",
@@ -1148,7 +1178,7 @@
         },
         "ogle": {
           "time": "11:30 - 14:00",
-          "totalKcal": 918,
+          "totalKcal": 979,
           "items": [
             {
               "category": "ÇORBA",
@@ -1194,19 +1224,21 @@
               "image": "img/yemek/pirinc-pilavi-2.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "CACIK",
+              "name": "Cacık",
+              "kcal": 191,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "image": "img/yemek/cacik.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null
         },
         "aksam": {
           "time": "17:00 - 19:00",
-          "totalKcal": 918,
+          "totalKcal": 979,
           "items": [
             {
               "category": "ÇORBA",
@@ -1252,12 +1284,14 @@
               "image": "img/yemek/pirinc-pilavi-2.webp"
             },
             {
-              "category": "MEYVE",
-              "name": "Meyve",
-              "kcal": 130,
+              "category": "CACIK",
+              "name": "Cacık",
+              "kcal": 191,
               "description": null,
               "allergens": [],
-              "image": "img/yemek/meyve.webp"
+              "image": "img/yemek/cacik.webp",
+              "imageCredit": true,
+              "imageAlt": "img/yemek/kategori-salata.webp"
             }
           ],
           "text": null

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27T23:52:32.350Z",
+  "updated": "2026-12-28T17:48:39.835Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -865,6 +865,22 @@
       "matched": "irmik helvası",
       "bytes": 4116,
       "at": "2026-12-08"
+    },
+    "irmik helvası sütsüz": {
+      "name": "İrmik Helvası-Sütsüz",
+      "file": "irmik-helvasi.webp",
+      "source": "wikimedia",
+      "commons": "File:Dondurmalı irmik.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dondurmal%C4%B1_irmik.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "via": "wikidata:Q26212501",
+      "kind": "tam",
+      "matched": "irmik helvası",
+      "bytes": 4116,
+      "at": "2026-12-08",
+      "alias": "irmik helvası"
     },
     "iskender kebap": {
       "name": "İskender Kebap",
