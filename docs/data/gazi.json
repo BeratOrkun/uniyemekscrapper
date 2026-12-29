@@ -2,64 +2,8 @@
   "schemaVersion": 2,
   "source": "Gazi Üniversitesi resmi yemek listesi sayfası",
   "officialPage": "https://mediko.gazi.edu.tr/view/page/20412/yemek-listesi",
-  "updated": "2026-12-29T09:35:01.635Z",
+  "updated": "2026-12-29T23:37:51.598Z",
   "days": {
-    "2026-11-17": {
-      "date": "2026-11-17",
-      "meals": {
-        "ogle": {
-          "time": null,
-          "totalKcal": 1250,
-          "items": [
-            {
-              "category": "ÇORBA",
-              "name": "Mercimek Çorbası",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/mercimek-corbasi.webp"
-            },
-            {
-              "category": "ANA YEMEK",
-              "name": "Tavuklu Çökertme Kebabı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/tavuklu-cokertme-kebabi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-tavuk.webp"
-            },
-            {
-              "category": "ETSİZ ALTERNATİF",
-              "name": "Etsiz Kabak Yemeği",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kategori-sebze.webp"
-            },
-            {
-              "category": "YARDIMCI YEMEK",
-              "name": "Nohutlu Pirinç Pilavı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/pirinc-pilavi-2.webp"
-            },
-            {
-              "category": "TATLI / YANINDA",
-              "name": "Kemal Paşa Tatlısı",
-              "kcal": null,
-              "description": null,
-              "allergens": [],
-              "image": "img/yemek/kemal-pasa-tatlisi.webp",
-              "imageCredit": true,
-              "imageAlt": "img/yemek/kategori-tatli.webp"
-            }
-          ],
-          "text": null
-        }
-      }
-    },
     "2026-11-18": {
       "date": "2026-11-18",
       "meals": {

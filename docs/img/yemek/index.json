@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29T09:35:01.744Z",
+  "updated": "2026-12-29T23:37:51.696Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2562,6 +2562,10 @@
     "çikolatalı brownie": {
       "name": "Çikolatalı Brownie",
       "checked": "2026-12-08"
+    },
+    "etli bezelye": {
+      "name": "Etli Bezelye",
+      "checked": "2026-12-29"
     },
     "etli kuru fasülye": {
       "name": "Etli Kuru Fasülye",
