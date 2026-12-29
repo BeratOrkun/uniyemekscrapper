@@ -1,16 +1,16 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-27T21:36:51.165Z",
+ "updated": "2026-12-29T03:15:00.303Z",
  "posts": {
   "universiteler": {
    "ok": true,
-   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/universiteler-3cc1b6c5e3.jpg",
-   "caption": "3 üniversitenin bugünkü yemek menüleri, sizce hangisi daha iyi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nAnkara Üniversitesi · 1416 kcal\n• Beypazarı Tarhana Çorba\n• Etli Nohut\n• Bulgur Pilavı + Turşu\n• Çikolatalı Brownie\n\nGazi Üniversitesi · 1250 kcal\n• Domates Çorbası\n• Özbek Pilavı\n• Pirinç Pilavı\n• Kuru Fasülye Piyazı\n• Limonlu İrmik Tatlısı\n\nHacettepe Üniversitesi · 1136 kcal\n• Tarhana Çorbası\n• Julyen Kebap (p.patates)\n• Kırmızı Lahana Havuç Salatası\n• Meyve\n\n#ankaraüniversitesiyemek #gaziüniversitesiyemek #hacettepeüniversitesiyemek #yemekhane #ankara",
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2026-12-29/universiteler-3038f42461.jpg",
+   "caption": "3 üniversitenin bugünkü yemek menüleri, sizce hangisi daha iyi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n29 Aralık 2026 Salı\n\nAnkara Üniversitesi · 1416 kcal\n• Beypazarı Tarhana Çorba\n• Etli Nohut\n• Bulgur Pilavı + Turşu\n• Çikolatalı Brownie\n\nGazi Üniversitesi · 1250 kcal\n• Domates Çorbası\n• Özbek Pilavı\n• Pirinç Pilavı\n• Kuru Fasülye Piyazı\n• Limonlu İrmik Tatlısı\n\nHacettepe Üniversitesi · 1618 kcal\n• Yayla Çorbası\n• Julyen Kebap (p.patates)\n• Kırmızı Lahana Havuç Salatası\n• İrmik Helvası - Sütsüz\n\n#ankaraüniversitesiyemek #gaziüniversitesiyemek #hacettepeüniversitesiyemek #yemekhane #ankara",
    "missing": [],
    "cards": 13,
-   "photos": 12,
+   "photos": 11,
    "lowRes": false,
-   "builtOn": "2026-12-28"
+   "builtOn": "2026-12-29"
   },
   "genclik": {
    "ok": false,
@@ -22,7 +22,7 @@
      "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
-   "builtOn": "2026-12-28"
+   "builtOn": "2026-12-29"
   },
   "kyk": {
    "ok": true,
@@ -32,7 +32,7 @@
    "cards": 10,
    "photos": 8,
    "lowRes": false,
-   "builtOn": "2026-12-28"
+   "builtOn": "2026-12-29"
   },
   "universiteler_yarin": {
    "ok": true,
