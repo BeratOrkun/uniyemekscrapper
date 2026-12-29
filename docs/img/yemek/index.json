@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-28T17:48:39.835Z",
+  "updated": "2026-12-29T09:35:01.744Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -401,6 +401,21 @@
       "matched": "erişte",
       "bytes": 6240,
       "at": "2026-12-08"
+    },
+    "et sote": {
+      "name": "Et Sote",
+      "file": "et-sote.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/ac%C4%B1-biber-baharat-plaka-yemek-5893826/",
+      "author": "hejing17",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 5893826,
+      "via": "pixabay-arama",
+      "matched": "et sote",
+      "bytes": 8110,
+      "at": "2026-12-29"
     },
     "et tantuni": {
       "name": "Et Tantuni",
@@ -1185,6 +1200,21 @@
     },
     "kırmızı mercimek çorba": {
       "name": "Kırmızı Mercimek Çorba",
+      "file": "mercimek-corbasi.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/photos/soup-food-dish-lemon-lentils-pita-6196901/",
+      "author": "ha11ok",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 6196901,
+      "via": "elle",
+      "bytes": 4826,
+      "at": "2026-12-09",
+      "alias": "mercimek çorbası"
+    },
+    "kırmızı mercimek çorbası": {
+      "name": "Kırmızı Mercimek Çorbası",
       "file": "mercimek-corbasi.webp",
       "kind": "tam",
       "source": "pixabay",
@@ -2130,6 +2160,21 @@
       "bytes": 3802,
       "at": "2026-12-14"
     },
+    "tavuk baget pat kız": {
+      "name": "Tavuk Baget/Pat Kız.",
+      "file": "tavuk-baget-pat-kiz.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/tavuk-k%C4%B1zarm%C4%B1%C5%9F-g%C4%B1da-lezzetli-4505976/",
+      "author": "Engin_Akyurt",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 4505976,
+      "via": "pixabay-arama",
+      "matched": "tavuk baget",
+      "bytes": 6216,
+      "at": "2026-12-29"
+    },
     "tavuk but": {
       "name": "Tavuk But",
       "file": "tavuk-but.webp",
@@ -2578,6 +2623,10 @@
       "name": "Etsiz Mantar Sote",
       "checked": "2026-12-08"
     },
+    "etsiz mantar yemeği": {
+      "name": "Etsiz mantar Yemeği",
+      "checked": "2026-12-29"
+    },
     "etsiz nohut": {
       "name": "Etsiz Nohut",
       "checked": "2026-12-08"
@@ -2827,7 +2876,7 @@
       "checked": "2026-12-08"
     },
     "tabuk baget patates kızartması": {
-      "name": "Tabuk Baget/Patates Kızartması",
+      "name": "tabuk baget patates kızartması",
       "checked": "elle-kapali"
     },
     "tandır çorbası": {
