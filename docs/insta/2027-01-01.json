@@ -1,0 +1,76 @@
+{
+ "date": "2027-01-01",
+ "updated": "2026-12-30T22:30:19.827Z",
+ "posts": {
+  "universiteler": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi: Tatil"
+    }
+   ],
+   "builtOn": "2026-12-31"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
+    }
+   ],
+   "builtOn": "2026-12-31"
+  },
+  "kyk": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "kyk",
+     "reason": "NO_MENU",
+     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
+    }
+   ],
+   "builtOn": "2026-12-31"
+  },
+  "universiteler_yarin": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi: Tatil"
+    }
+   ],
+   "builtOn": "2026-12-31"
+  },
+  "kyk_yarin": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "kyk",
+     "reason": "NO_MENU",
+     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
+    }
+   ],
+   "builtOn": "2026-12-31"
+  }
+ }
+}
