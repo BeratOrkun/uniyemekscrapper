@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29T23:37:51.696Z",
+  "updated": "2026-12-30T21:23:22.554Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -2763,6 +2763,10 @@
       "name": "Köylü Çorbası",
       "checked": "2026-12-08"
     },
+    "kuru fasulye piyaz": {
+      "name": "Kuru Fasulye Piyaz",
+      "checked": "2026-12-30"
+    },
     "limonlu irmik tatlısı": {
       "name": "Limonlu İrmik Tatlısı",
       "checked": "2026-12-08"
@@ -2827,6 +2831,10 @@
       "name": "Pilav üstü Et Kavurması",
       "checked": "2026-12-08"
     },
+    "piyaz": {
+      "name": "Piyaz",
+      "checked": "2026-12-30"
+    },
     "püreli kebap": {
       "name": "Püreli Kebap",
       "checked": "2026-12-08"
@@ -2838,6 +2846,10 @@
     "red velvet": {
       "name": "Red Velvet",
       "checked": "elle-kapali"
+    },
+    "rosto köfte": {
+      "name": "Rosto Köfte (püreli)",
+      "checked": "2026-12-30"
     },
     "salata": {
       "name": "Salata",
