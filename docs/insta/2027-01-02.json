@@ -1,0 +1,76 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-01T00:56:57.606Z",
+ "posts": {
+  "universiteler": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-01"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
+    }
+   ],
+   "builtOn": "2027-01-01"
+  },
+  "kyk": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "kyk",
+     "reason": "NO_MENU",
+     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-01"
+  },
+  "universiteler_yarin": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-01"
+  },
+  "kyk_yarin": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "kyk",
+     "reason": "NO_MENU",
+     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-01"
+  }
+ }
+}

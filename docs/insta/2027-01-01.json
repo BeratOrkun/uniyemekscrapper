@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "2026-12-30T22:30:19.827Z",
+ "updated": "2027-01-01T00:56:52.750Z",
  "posts": {
   "universiteler": {
    "ok": false,
@@ -17,7 +17,7 @@
      "message": "Gazi Üniversitesi: Tatil"
     }
    ],
-   "builtOn": "2026-12-31"
+   "builtOn": "2027-01-01"
   },
   "genclik": {
    "ok": false,
@@ -29,7 +29,7 @@
      "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
-   "builtOn": "2026-12-31"
+   "builtOn": "2027-01-01"
   },
   "kyk": {
    "ok": false,
@@ -41,7 +41,7 @@
      "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
     }
    ],
-   "builtOn": "2026-12-31"
+   "builtOn": "2027-01-01"
   },
   "universiteler_yarin": {
    "ok": false,
