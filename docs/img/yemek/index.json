@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2027-01-01T00:34:31.066Z",
+  "updated": "2027-01-01T23:37:18.157Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -535,6 +535,21 @@
       "matched": "kapuska",
       "bytes": 4348,
       "at": "2026-12-08"
+    },
+    "etsiz kavata biber dolma": {
+      "name": "Etsiz Kavata Biber Dolma",
+      "file": "etsiz-kavata-biber-dolma.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/kuru-dolma-biber-meze-so%C4%9Fuk-meze-812665/",
+      "author": "tohma",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 812665,
+      "via": "pixabay-arama",
+      "matched": "dolma",
+      "bytes": 3092,
+      "at": "2027-01-01"
     },
     "etsiz kavata dolma": {
       "name": "Etsiz Kavata Dolma",
@@ -1859,6 +1874,21 @@
       "at": "2026-12-08",
       "alias": "pirinç pilavı"
     },
+    "sakızlı muhallebi": {
+      "name": "Sakızlı Muhallebi",
+      "file": "sakizli-muhallebi.webp",
+      "kind": "genel",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/karamel-krem-vanilyal%C4%B1-puding-tatl%C4%B1-1958386/",
+      "author": "RitaE",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 1958386,
+      "via": "pixabay-arama",
+      "matched": "muhallebi",
+      "bytes": 4624,
+      "at": "2027-01-01"
+    },
     "salatalık": {
       "name": "Salatalık",
       "file": "salatalik.webp",
@@ -2204,6 +2234,21 @@
       "matched": "tavuk but",
       "bytes": 9204,
       "at": "2026-12-24"
+    },
+    "tavuk şinitzel": {
+      "name": "Tavuk Şinitzel (parmak patates)",
+      "file": "tavuk-sinitzel.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/tr/photos/%C5%9Finitzel-tavuk-%C5%9Finitzel-tavuk-biyo-3779726/",
+      "author": "RitaE",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 3779726,
+      "via": "pixabay-arama",
+      "matched": "tavuk şinitzel",
+      "bytes": 6128,
+      "at": "2027-01-01"
     },
     "tavuklu çökertme kebabı": {
       "name": "Tavuklu Çökertme Kebabı",
