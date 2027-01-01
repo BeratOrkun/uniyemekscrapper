@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01T00:56:52.750Z",
+ "updated": "2027-01-01T17:44:32.437Z",
  "posts": {
   "universiteler": {
    "ok": false,
@@ -32,15 +32,13 @@
    "builtOn": "2027-01-01"
   },
   "kyk": {
-   "ok": false,
-   "reason": "NO_MENU",
-   "missing": [
-    {
-     "source": "kyk",
-     "reason": "NO_MENU",
-     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
-    }
-   ],
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2027-01-01/kyk-e4dd448994.jpg",
+   "caption": "KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n1 Ocak 2027 Cuma\n\nKahvaltı · 650–850 kcal\n• Haşlanmış Yumurta\n• Mevsim Sebzeleri Söğüş\n• Simit + Sürülebilir Çikolata\n• Kaşar Peyniri\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 1000 kcal\n• Tarhana Çorba (ya da Kremalı Mantar Çorba)\n• Tavuk Şiş + Köz Domates Biber Soğan (ya da Soslu Karışık Kızartma)\n• Arpa Şehriye Pilavı\n• Havuç Tarator\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 9,
+   "photos": 9,
+   "lowRes": false,
    "builtOn": "2027-01-01"
   },
   "universiteler_yarin": {

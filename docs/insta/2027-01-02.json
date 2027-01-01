@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-01T00:56:57.606Z",
+ "updated": "2027-01-01T17:45:00.885Z",
  "posts": {
   "universiteler": {
    "ok": false,
-   "reason": "NO_MENU",
+   "reason": "SOURCE_ERROR",
    "missing": [
     {
      "source": "ankara",
-     "reason": "NO_MENU",
-     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+     "reason": "FETCH_FAIL",
+     "message": "Sayfaya bağlanılamadı."
     },
     {
      "source": "gazi",
@@ -32,25 +32,23 @@
    "builtOn": "2027-01-01"
   },
   "kyk": {
-   "ok": false,
-   "reason": "NO_MENU",
-   "missing": [
-    {
-     "source": "kyk",
-     "reason": "NO_MENU",
-     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
-    }
-   ],
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2027-01-02/kyk-a44313faa9.jpg",
+   "caption": "KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n2 Ocak 2027 Cumartesi\n\nKahvaltı · 1074 kcal\n• Sade Omlet\n• Karışık Kızartma\n• Zeytinli Açma (ya da Peynirli Açma)\n• Beyaz Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 850 kcal\n• Ezogelin Çorba (ya da Köz Biber Çorba)\n• İzmir Köfte (ya da Pırasa Yemeği / Tavuk Baget)\n• Peynirli Makarna\n• Karışık Salata\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 9,
+   "photos": 7,
+   "lowRes": false,
    "builtOn": "2027-01-01"
   },
   "universiteler_yarin": {
    "ok": false,
-   "reason": "NO_MENU",
+   "reason": "SOURCE_ERROR",
    "missing": [
     {
      "source": "ankara",
-     "reason": "NO_MENU",
-     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+     "reason": "FETCH_FAIL",
+     "message": "Sayfaya bağlanılamadı."
     },
     {
      "source": "gazi",
@@ -61,15 +59,13 @@
    "builtOn": "2027-01-01"
   },
   "kyk_yarin": {
-   "ok": false,
-   "reason": "NO_MENU",
-   "missing": [
-    {
-     "source": "kyk",
-     "reason": "NO_MENU",
-     "message": "kepce.org bu gün için onaylı KYK menüsü yayınlamamış."
-    }
-   ],
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2027-01-02/kyk_yarin-cee8ddf017.jpg",
+   "caption": "KYK Ankara yurtlarında yarın bunlar var, menüyü beğendiniz mi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n2 Ocak 2027 Cumartesi\n\nKahvaltı · 1074 kcal\n• Sade Omlet\n• Karışık Kızartma\n• Zeytinli Açma (ya da Peynirli Açma)\n• Beyaz Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 850 kcal\n• Ezogelin Çorba (ya da Köz Biber Çorba)\n• İzmir Köfte (ya da Pırasa Yemeği / Tavuk Baget)\n• Peynirli Makarna\n• Karışık Salata\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 9,
+   "photos": 7,
+   "lowRes": false,
    "builtOn": "2027-01-01"
   }
  }
