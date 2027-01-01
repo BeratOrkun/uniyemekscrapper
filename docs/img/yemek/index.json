@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-30T21:23:22.554Z",
+  "updated": "2027-01-01T00:34:31.066Z",
   "items": {
     "ankara tava": {
       "name": "Ankara Tava",
@@ -640,6 +640,21 @@
       "matched": "ezogelin çorbası",
       "bytes": 4998,
       "at": "2026-12-08"
+    },
+    "ezogelin pilavı": {
+      "name": "Ezogelin Pilavı",
+      "file": "pirinc-pilavi-2.webp",
+      "kind": "tam",
+      "source": "pixabay",
+      "page": "https://pixabay.com/photos/fried-rice-exotic-food-philippines-2098037/",
+      "author": "jonathanvalencia5",
+      "license": "Pixabay İçerik Lisansı",
+      "licenseUrl": "https://pixabay.com/service/license-summary/",
+      "pixabayId": 2098037,
+      "via": "elle",
+      "bytes": 6452,
+      "at": "2026-12-08",
+      "alias": "pilav"
     },
     "fındıklı keşkül": {
       "name": "Fındıklı Keşkül",
