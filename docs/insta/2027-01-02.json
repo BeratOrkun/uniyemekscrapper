@@ -1,15 +1,15 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-01T17:45:00.885Z",
+ "updated": "2027-01-02T00:13:20.900Z",
  "posts": {
   "universiteler": {
    "ok": false,
-   "reason": "SOURCE_ERROR",
+   "reason": "NO_MENU",
    "missing": [
     {
      "source": "ankara",
-     "reason": "FETCH_FAIL",
-     "message": "Sayfaya bağlanılamadı."
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
     },
     {
      "source": "gazi",
@@ -17,7 +17,7 @@
      "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
     }
    ],
-   "builtOn": "2027-01-01"
+   "builtOn": "2027-01-02"
   },
   "genclik": {
    "ok": false,
@@ -29,7 +29,7 @@
      "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
     }
    ],
-   "builtOn": "2027-01-01"
+   "builtOn": "2027-01-02"
   },
   "kyk": {
    "ok": true,
@@ -39,7 +39,7 @@
    "cards": 9,
    "photos": 7,
    "lowRes": false,
-   "builtOn": "2027-01-01"
+   "builtOn": "2027-01-02"
   },
   "universiteler_yarin": {
    "ok": false,

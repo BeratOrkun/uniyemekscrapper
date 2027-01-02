@@ -1,0 +1,72 @@
+{
+ "date": "2027-01-03",
+ "updated": "2027-01-02T00:13:40.336Z",
+ "posts": {
+  "universiteler": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-02"
+  },
+  "genclik": {
+   "ok": false,
+   "reason": "NO_MENU",
+   "missing": [
+    {
+     "source": "genclik",
+     "reason": "NO_MENU",
+     "message": "insta/genclik-menu.txt dosyasında bu gün yok (hafta sonu ya da menü henüz yapıştırılmadı)."
+    }
+   ],
+   "builtOn": "2027-01-02"
+  },
+  "kyk": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2027-01-03/kyk-6cf3f042f9.jpg",
+   "caption": "KYK Ankara yurtlarının bugünkü menüsü, sizce 10 üzerinden kaç? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n3 Ocak 2027 Pazar\n\nKahvaltı · 846 kcal\n• Haşlanmış Yumurta\n• Patates Salatası\n• Sosisli Milföy Böreği\n• Yöresel Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 960 kcal\n• Mercimek Çorbası (ya da Kremalı Sebze Çorbası)\n• Kuşbaşı Tavuk Tava (ya da Bezelye Yemeği)\n• Tereyağlı Bulgur Pilavı\n• Yoğurt\n• Mandalina\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 10,
+   "photos": 9,
+   "lowRes": false,
+   "builtOn": "2027-01-02"
+  },
+  "universiteler_yarin": {
+   "ok": false,
+   "reason": "SOURCE_ERROR",
+   "missing": [
+    {
+     "source": "ankara",
+     "reason": "FETCH_FAIL",
+     "message": "Sayfaya bağlanılamadı."
+    },
+    {
+     "source": "gazi",
+     "reason": "NO_MENU",
+     "message": "Gazi Üniversitesi bu gün için menü yayınlamamış."
+    }
+   ],
+   "builtOn": "2027-01-02"
+  },
+  "kyk_yarin": {
+   "ok": true,
+   "imageUrl": "https://raw.githubusercontent.com/BeratOrkun/uniyemekscrapper/insta-gorsel/2027-01-03/kyk_yarin-0c6fb740e9.jpg",
+   "caption": "KYK Ankara yurtlarında yarın bunlar var, menüyü beğendiniz mi? Postu beğenirseniz seviniriz, afiyet olsun <3\n\n3 Ocak 2027 Pazar\n\nKahvaltı · 846 kcal\n• Haşlanmış Yumurta\n• Patates Salatası\n• Sosisli Milföy Böreği\n• Yöresel Peynir\n• Siyah Zeytin (ya da Yeşil Zeytin)\n\nAkşam Yemeği · 960 kcal\n• Mercimek Çorbası (ya da Kremalı Sebze Çorbası)\n• Kuşbaşı Tavuk Tava (ya da Bezelye Yemeği)\n• Tereyağlı Bulgur Pilavı\n• Yoğurt\n• Mandalina\n\n#kyk #kykyemek #kykankara #kykyurt #yurtyemekleri",
+   "missing": [],
+   "cards": 10,
+   "photos": 9,
+   "lowRes": false,
+   "builtOn": "2027-01-02"
+  }
+ }
+}
