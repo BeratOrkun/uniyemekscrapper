@@ -1,6 +1,6 @@
 {
  "date": "2027-01-03",
- "updated": "2027-01-02T00:13:40.336Z",
+ "updated": "2027-01-02T07:11:48.065Z",
  "posts": {
   "universiteler": {
    "ok": false,
@@ -43,12 +43,12 @@
   },
   "universiteler_yarin": {
    "ok": false,
-   "reason": "SOURCE_ERROR",
+   "reason": "NO_MENU",
    "missing": [
     {
      "source": "ankara",
-     "reason": "FETCH_FAIL",
-     "message": "Sayfaya bağlanılamadı."
+     "reason": "NO_MENU",
+     "message": "Ankara Üniversitesi bu gün için menü yayınlamamış."
     },
     {
      "source": "gazi",
